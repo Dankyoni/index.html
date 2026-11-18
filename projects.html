@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dan Xu · Projects</title>
+<title>Dan Xu · Work</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
@@ -193,6 +193,21 @@ body :where(table,.cs-table,.sit-grid,.situation,.callout,.cs-disclaimer,.tag,.a
 body :where(.cs-disclaimer){border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
 body :where(hr){border-color:rgba(94,107,47,.15)}
 body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--olive)}
+
+/* work-page 2026-11-18 */
+.wf-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.wf{font-family:var(--sans);font-size:12.5px;padding:.5rem 1rem;border:1px solid rgba(94,107,47,.35);border-radius:999px;background:#fff;color:var(--olive);cursor:pointer;transition:all .15s}
+.wf:hover{background:rgba(94,107,47,.06)}
+.wf.on{background:var(--olive);color:#fff;border-color:var(--olive)}
+.sw-caps{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.sw-caps span{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--olive);background:rgba(94,107,47,.07);border:1px solid rgba(94,107,47,.18);border-radius:999px;padding:.15rem .6rem}
+.sw-team{font-size:14px;color:#3d3a35;line-height:1.75;max-width:600px;margin:.1rem 0 1rem;padding:.6rem .9rem;background:rgba(94,107,47,.05);border-radius:8px}
+.sw-team b,.dteam b{color:var(--olive);font-weight:500}
+.dteam{font-size:14px;color:#3d3a35;line-height:1.8;max-width:660px;margin-top:1.4rem;padding:.8rem 1rem;background:rgba(94,107,47,.06);border-radius:8px}
+.sw-tool{margin:2.4rem 0 0;padding:1.4rem 1.6rem;border:1px dashed rgba(94,107,47,.35);border-radius:10px;max-width:760px}
+.sw-tool-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:.5rem}
+.sw-tool p{font-size:14px;color:#4a4640;line-height:1.8}
+@media(max-width:760px){.wf{font-size:12px;padding:.45rem .8rem}.sw-item{grid-template-columns:1fr!important;gap:.6rem!important}.sw-left{display:flex;align-items:center;gap:.8rem}.sw-bar{margin-top:0;width:20px;height:2px}.sw-bottom{flex-wrap:wrap;gap:.8rem}}
 </style>
 </head>
 <body>
@@ -202,116 +217,201 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     <a href="index.html" class="tab">About</a>
     <a href="experience.html" class="tab">Experience</a>
     <a href="journey.html" class="tab">Journey</a>
-    <a href="projects.html" class="tab on">Projects</a>
-    <a href="casestudy.html" class="tab">Case Study</a>
+    <a href="projects.html" class="tab on">Work</a>
     <a href="articles.html" class="tab">Articles</a>
     <a href="contact.html" class="tab">Contact</a>
   </nav>
 </header>
 
 <div class="page-head">
-  <h2>Work I'm proud of</h2>
-  <p>Six pieces of work from Rakuten and Nomura, and what each one taught me about markets, partners and people. Click any of them for the full story.</p>
+  <h2>Work</h2>
+  <p>Ten pieces of work from consulting, e-commerce and B2B SaaS, grouped by what they prove. Pick the capability you are hiring for, then open any piece for the full story.</p>
+  <div class="wf-bar" role="tablist">
+    <button class="wf on" data-f="all">All</button>
+    <button class="wf" data-f="bd">Partnerships &amp; Business Development</button>
+    <button class="wf" data-f="gtm">Market Entry &amp; Go-to-Market</button>
+    <button class="wf" data-f="plan">Strategy &amp; Business Planning</button>
+  </div>
 </div>
 
 <div class="work-sec">
   <div class="sw-list">
-    <div class="sw-item" onclick="od(0)">
+
+    <div class="sw-item" data-cat="bd gtm" onclick="location.href='cs-kam-entry.html'">
       <div class="sw-left"><div class="sw-num">01</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-tag">Methodology · Consulting</div>
-        <h3 class="sw-title">Market Entry Evaluation Framework</h3>
-        <p class="sw-desc">A structured 5-stage approach used across NRI consulting engagements — from market sizing and regulatory scan through competitor mapping to financial scenario planning.</p>
-        <p class="sw-why">A framework is a conversation starter, not a verdict. The sharpest insights always came from the client teams who knew their market.</p>
+        <div class="sw-caps"><span>Partnerships &amp; BD</span><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">Exclusive Distributor Win: Consumer Brand Market Entry</h3>
+        <p class="sw-desc">Won a three-way competitive bid for the exclusive distribution rights of a Japanese consumer brand: market and regulatory scan, route-to-market, price control and a three-year P&amp;L, negotiated directly with the brand's leadership.</p>
+        <p class="sw-team"><b>For your team:</b> I can build the commercial case for a new partner, negotiate it and take it through to the first order.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>4</strong><span>Sectors Applied</span></div>
-            <div class="sw-fact"><strong>NRI</strong><span>Consulting</span></div>
+            <div class="sw-fact"><strong>2</strong><span>Agencies beaten</span></div>
+            <div class="sw-fact"><strong>6 mo.</strong><span>Into the role</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="bd plan" onclick="od(0)">
+      <div class="sw-left"><div class="sw-num">02</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Partnerships &amp; BD</span><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">Partner Portfolio: 8 Brands, Tiered and Grown Together</h3>
+        <p class="sw-desc">Main contact for 8 consumer brands: a 2×2 tiering of revenue potential against relationship depth, joint business plans, quarterly reviews and growth proposals for each partner.</p>
+        <p class="sw-team"><b>For your team:</b> I manage partners differently by potential, and keep long-term relationships while hitting the numbers.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>8</strong><span>Brand partners</span></div>
+            <div class="sw-fact"><strong>132%</strong><span>GMV &amp; GP target</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
-    <div class="sw-item" onclick="od(1)">
-      <div class="sw-left"><div class="sw-num">02</div><div class="sw-bar"></div></div>
+
+    <div class="sw-item" data-cat="gtm bd" onclick="od(1)">
+      <div class="sw-left"><div class="sw-num">03</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-tag">E-commerce · Channel Launch</div>
-        <h3 class="sw-title">TikTok Commerce Incubation — Japanese Brands</h3>
-        <p class="sw-desc">Built business cases, 3-year roadmaps, and ROI analyses for TikTok go-live across 3 Japanese brands at Rakuten Group. First brand hit ~20% sales growth on launch.</p>
-        <p class="sw-why">Starting a channel nobody had tested yet. I learned how to make a cautious client comfortable with a small first step, then grow from there.</p>
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
+        <h3 class="sw-title">New Sales Channel: From Business Case to Launch</h3>
+        <p class="sw-desc">Launched a cross-border social commerce channel nobody in the team had run before: three-scenario business case, a 20+ step operating model with owners and approval gates, and roll-out with sales, logistics, finance and legal.</p>
+        <p class="sw-team"><b>For your team:</b> I can take a new channel or market from a first business case to a running process.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>3</strong><span>Brands Launched</span></div>
+            <div class="sw-fact"><strong>3</strong><span>Brands launched</span></div>
             <div class="sw-fact"><strong>~20%</strong><span>First-brand growth</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
-    <div class="sw-item" onclick="od(2)">
-      <div class="sw-left"><div class="sw-num">03</div><div class="sw-bar"></div></div>
-      <div class="sw-right">
-        <div class="sw-tag">Methodology · Account Management</div>
-        <h3 class="sw-title">KAM Account Tiering &amp; Portfolio Prioritisation</h3>
-        <p class="sw-desc">A 2×2 framework mapping revenue potential against relationship depth — used to manage an 8-brand portfolio to 132% of GMV target at Rakuten Group.</p>
-        <p class="sw-why">Eight brands meant eight different relationships. Treating them differently was the fairest way to serve them all well.</p>
-        <div class="sw-bottom">
-          <div class="sw-facts">
-            <div class="sw-fact"><strong>8</strong><span>Brand partners</span></div>
-            <div class="sw-fact"><strong>132%</strong><span>Of target</span></div>
-          </div>
-          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
-        </div>
-      </div>
-    </div>
-    <div class="sw-item" onclick="od(3)">
+
+    <div class="sw-item" data-cat="plan" onclick="od(2)">
       <div class="sw-left"><div class="sw-num">04</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-tag">Market Research · Consulting</div>
-        <h3 class="sw-title">Japan-to-China Consumer Portfolio Assessment</h3>
-        <p class="sw-desc">Evaluated 20+ product concepts for China market entry at NRI Shanghai. Shortlisted 10 with competitor benchmarks, consumer insights, and commercialisation roadmaps.</p>
-        <p class="sw-why">Saying no to ten good ideas so that ten others could get a real chance in a new market.</p>
+        <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">Planning Rhythm: Forecasts, KPI Tree &amp; Monthly Variance Reviews</h3>
+        <p class="sw-desc">Set one- and three-year plans and budgets with brand headquarters, tracked forecasts against stock and delivery lead times, and found why revenue grew while margin fell, then fixed it with pricing guardrails.</p>
+        <p class="sw-team"><b>For your team:</b> I build a planning rhythm people trust, and I turn variances into actions.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>20+</strong><span>Concepts reviewed</span></div>
-            <div class="sw-fact"><strong>10</strong><span>Shortlisted</span></div>
+            <div class="sw-fact"><strong>1 + 3</strong><span>Year plans</span></div>
+            <div class="sw-fact"><strong>Monthly</strong><span>Variance review</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
-    <div class="sw-item" onclick="od(4)">
+
+    <div class="sw-item" data-cat="plan gtm" onclick="location.href='cs-cosmetics-steering.html'">
       <div class="sw-left"><div class="sw-num">05</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-tag">Healthcare · Strategic Review</div>
-        <h3 class="sw-title">China Home Medical Device — Market Intelligence & Competitive Audit</h3>
-        <p class="sw-desc">Full-stack strategic review for a medical device manufacturer: market sizing, Tmall channel analysis, EC-native competitor benchmarking, and org / after-sales gap analysis for mid-term plan steering.</p>
-        <p class="sw-why">Listening to what customers struggled with after purchase showed where the business was really losing trust.</p>
+        <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">Beauty Portfolio: Mid-Term Plan &amp; Growth Priorities</h3>
+        <p class="sw-desc">Two executive steering cycles for a global personal care manufacturer: market data by price segment, category and channel, strategic options, and portfolio, channel and resource priorities for the investment plan.</p>
+        <p class="sw-team"><b>For your team:</b> I turn market data into clear growth priorities that leadership can decide on.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>Healthcare</strong><span>Medtech</span></div>
-            <div class="sw-fact"><strong>Mid-term</strong><span>Plan input</span></div>
+            <div class="sw-fact"><strong>2×</strong><span>Steering cycles</span></div>
+            <div class="sw-fact"><strong>Leadership</strong><span>Decision pack</span></div>
           </div>
-          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
-    <div class="sw-item" onclick="od(5)">
+
+    <div class="sw-item" data-cat="plan" onclick="location.href='cs-pap.html'">
       <div class="sw-left"><div class="sw-num">06</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-tag">Business Development · Competitive Bid</div>
-        <h3 class="sw-title">Exclusive Distributor Win — Japanese Consumer Brand</h3>
-        <p class="sw-desc">Won an exclusive-distributor mandate against two competing agencies within six months — built the market entry case, commercial model, P&L simulation, and negotiated with senior Japanese executives for internal approval.</p>
-        <p class="sw-why">Six months into a new industry and a new city, my manager trusted me to lead it. Earning trust first is still how I start every partnership.</p>
+        <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">Home Medical Device: Mid-Term Plan Review</h3>
+        <p class="sw-desc">Market sizing, online channel structure and a three-brand benchmark of commercial models and KPIs, plus a diagnosis of the client's sales, e-commerce and after-sales set-up, for the mid-term plan.</p>
+        <p class="sw-team"><b>For your team:</b> I can review a business end to end and show where growth is really blocked.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>2</strong><span>Agencies in the bid</span></div>
-            <div class="sw-fact"><strong>6 mo.</strong><span>Into the role</span></div>
+            <div class="sw-fact"><strong>3</strong><span>Brands benchmarked</span></div>
+            <div class="sw-fact"><strong>Mid-term</strong><span>Plan input</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="gtm" onclick="od(3)">
+      <div class="sw-left"><div class="sw-num">07</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">Medical Device Launch: One Go-to-Market Process</h3>
+        <p class="sw-desc">Online and offline teams launched products separately, with long lead times and price conflicts. Interviewed department leaders, benchmarked a market leader, and designed a standard launch process with decision gates.</p>
+        <p class="sw-team"><b>For your team:</b> I connect product, sales and marketing in one launch process.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>Gates</strong><span>Decision process</span></div>
+            <div class="sw-fact"><strong>Adopted</strong><span>By the client</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
+
+    <div class="sw-item" data-cat="gtm plan" onclick="location.href='npd.html'">
+      <div class="sw-left"><div class="sw-num">08</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">New Product Programme: From 20+ Concepts to a Launch Range</h3>
+        <p class="sw-desc">A six-month programme for a global household and personal care manufacturer: concepts rated on market potential and channel fit, weekly steering, and a final range with pricing, route and listing plans for the fiscal-year plan.</p>
+        <p class="sw-team"><b>For your team:</b> I can run a launch programme across teams and say no to good ideas so the best ones get a real chance.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>20+ → ~10</strong><span>Concepts → SKUs</span></div>
+            <div class="sw-fact"><strong>6 mo.</strong><span>Programme</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="gtm bd" onclick="location.href='nev-europe.html'">
+      <div class="sw-left"><div class="sw-num">09</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
+        <h3 class="sw-title">Asian EV Makers Entering Europe: Market &amp; Partner Map</h3>
+        <p class="sw-desc">Market intelligence and partnership mapping for a global trading house: how EV makers, charging operators and equipment suppliers enter Europe, across three ecosystem layers and four entry models.</p>
+        <p class="sw-team"><b>For your team:</b> I can map a new market, its entry routes and the partners worth talking to.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>3</strong><span>Ecosystem layers</span></div>
+            <div class="sw-fact"><strong>4</strong><span>Entry models</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="plan gtm" onclick="od(4)">
+      <div class="sw-left"><div class="sw-num">10</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">B2B SaaS Marketing Analytics: Which Channels Really Sell</h3>
+        <p class="sw-desc">At a marketing SaaS company, combined campaign, email, download, event and media data with sales data to see which channels produced leads and deals, and made it trackable in Power BI dashboards.</p>
+        <p class="sw-team"><b>For your team:</b> I link marketing activity to sales results, so budgets go where they work.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>123%</strong><span>Of lead target</span></div>
+            <div class="sw-fact"><strong>Power BI</strong><span>Dashboards</span></div>
+          </div>
+          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-tool">
+      <div class="sw-tool-label">How I work</div>
+      <p>Behind most of this work is one simple <a href="#" onclick="od(5);return false;">market entry evaluation framework</a> from consulting: size the market, scan the rules, map competitors, choose the channel model, then model the P&amp;L. A framework starts the conversation; the people who know the market finish it.</p>
+    </div>
+
   </div>
 </div>
 
@@ -322,6 +422,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     <h2 class="dtitle" id="dd-title"></h2>
     <p class="dbody" id="dd-body"></p>
     <div class="dphases" id="dd-phases"></div>
+    <p class="dteam" id="dd-team"></p>
   </div>
 </div>
 
@@ -333,12 +434,12 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 
 <script>
 const drawerData=[
-  {tag:"Methodology · Market Entry Consulting",title:"Market Entry Evaluation Framework",body:"A structured 5-stage framework developed and applied across 4+ concurrent consulting engagements at Nomura Research Institute Shanghai. Used to assess new market opportunities end-to-end — from initial sizing through financial scenario modelling — for C-level decision-making in financial services, healthcare, consumer goods, and NEV sectors.",phases:["Market Sizing & Opportunity Scoping — TAM/SAM/SOM modelling, category growth trends, addressable segment definition","Regulatory & Entry Barrier Scan — licensing requirements, distribution restrictions, compliance landscape, local partnership needs","Competitor Positioning Map — market share analysis, pricing strategy, channel architecture, key brand differentiators","Go-to-Market Channel Model — online vs. offline split, platform selection (Tmall/JD/TikTok), distributor vs. direct options","Financial Scenario Planning — Year 1–3 P&L modelling, investment phasing, break-even analysis, sensitivity testing"]},
-  {tag:"E-commerce · TikTok Commerce",title:"TikTok Commerce Incubation — Japanese Brands in China",body:"Led TikTok incubation for three Japanese brands at Rakuten Group, from zero to live. Built business cases, three-year roadmaps, and ROI analyses, then coordinated cross-functional teams through go-live. The first activated brand achieved about 20% sales growth at launch — validating the incubation model for the remaining two brands.",phases:["Business Case & ROI Modelling — investment scenarios, payback period, Year 1–3 projections per brand","Platform Strategy — content architecture, KOL seeding plan, livestream cadence, hero product selection","Cross-functional Coordination — aligning sales, operations, content, and business management teams","Launch Execution — go-live playbook, performance dashboard setup, post-launch optimisation loops"]},
-  {tag:"Methodology · Account Management",title:"KAM Account Tiering & Portfolio Prioritisation",body:"A practical account prioritisation framework applied across an 8-brand portfolio at Rakuten Group, driving GMV and gross profit to 132% of target. The 2×2 matrix maps Revenue Potential against Relationship Depth to assign differentiated management strategies.",phases:["Tier A — Grow: High potential + strong relationship. Primary investment: deep advisory, co-planning, joint campaigns.","Tier B — Protect: High potential + developing relationship. Goal: build trust, increase share of wallet incrementally.","Tier C — Develop: Lower potential + strong relationship. Leverage trust to identify adjacent or upsell opportunities.","Tier D — Monitor: Lower potential + thin relationship. Maintain service efficiently; deprioritise active resource spend."]},
-  {tag:"Market Research · China Market Entry",title:"Japan-to-China Consumer Portfolio Assessment",body:"At Nomura Research Institute Shanghai, led the prioritisation of a Japanese consumer goods portfolio for China market entry. Assessed 20+ product concepts across market attractiveness, competitive intensity, and consumer fit — shortlisting 10 with full competitor benchmarks, consumer insights, and commercialisation roadmaps delivered to the client's China leadership team.",phases:["Portfolio Scoping — 20+ concepts screened against market size, competitive density, and regulatory feasibility","Consumer & Competitor Benchmarking — category analysis, brand positioning map, pricing architecture, channel strategy","Shortlist Evaluation — 10 concepts ranked by entry difficulty, revenue potential, and strategic fit with client capabilities","Commercialisation Roadmap — go-to-market sequencing, platform prioritisation, Year 1 KPIs, resource requirements"]},
-  {tag:"Healthcare · Strategic Review",title:"China Home Medical Device — Market Intelligence & Competitive Audit",body:"Delivered a strategic review for a medical device manufacturer navigating China's home PAP category as EC-native competitors scaled. Covered market sizing, Tmall channel structure, competitor benchmarking, and internal gap analysis — enabling leadership to align on mid-term plan priorities.",phases:["Market Sizing & Category Structure — market growth path, APAP vs alternative device mix, Tmall monthly scale, price-band distribution","Competitive Benchmark — EC-native domestic players vs global leader: channel split, margin stack, after-sales economics and service model","Gap Analysis — org structure, EC traffic mix, customer-journey pain points from awareness through adherence stages","Executive Recommendation — brand positioning, Tmall operations priorities, cross-functional KPI visibility, after-sales capacity improvements"]},
-  {tag:"Business Development · Competitive Bid",title:"Exclusive Distributor Win — Japanese Consumer Brand",body:"Within six months of joining Rakuten Group, led and won an exclusive general-distributor mandate for a Japanese consumer brand against two competing agencies. Built the complete entry and commercial case from market investigation through P&L scenario modelling and executive negotiation.",phases:["Market & Regulatory Investigation — category sizing, competitor landscape, regulatory scope and go-to-market constraints","Brand & Commercial Positioning — brand strategy, pricing architecture, distribution model, marketing execution plan","Business Case & P&L Modelling — joint business model with revenue scenarios, margin simulation, multi-year P&L","Executive Negotiation — presented and negotiated with senior Japanese client leadership through to internal approval and contract award"]}
+  {tag:"Partnerships & BD · Strategy & Planning",title:"Partner Portfolio: 8 Brands, Tiered and Grown Together",body:"As the main contact for 8 consumer brands at an e-commerce company, I managed each partner differently by potential and relationship, built joint business plans with their headquarters, and ran quarterly reviews. The portfolio reached 132% of its GMV and gross-profit targets, and all 8 partnerships continued long term.",phases:["Tier A · Grow — High potential + strong relationship: co-planning, joint campaigns, launches","Tier B · Protect — High potential + developing relationship: build trust, grow share step by step","Tier C · Develop — Lower potential + strong relationship: use trust to find new products and channels","Tier D · Monitor — Lower potential + thin relationship: efficient service, limited active resource"],team:"I manage partners by potential, not by habit, and I keep long-term relationships while delivering the numbers."},
+  {tag:"Market Entry & GTM · Partnerships & BD",title:"New Sales Channel: From Business Case to Launch",body:"Existing channels were flattening, and we wanted to open a cross-border social commerce channel that nobody in the team had run before. I built the business case, convinced cautious partners step by step with clear numbers on investment and return, and broke the launch into a 20+ step operating model from onboarding to settlement, with an owner for each step and approval gates where money or stock was committed.",phases:["Business case — three scenarios (aggressive, base, safe); recommended starting small, then scaling","Partner negotiation — step-by-step talks with brands on investment, expected return and launch plan","Operating model — 20+ steps across onboarding, compliance, ordering, logistics, sales, settlement and inventory","Roll-out — one plan for sales, logistics, finance and legal; three brands launched, the first grew sales ~20%"],team:"I can take a new channel, partner or market from the first business case to a running process."},
+  {tag:"Strategy & Business Planning",title:"Planning Rhythm: Forecasts, KPI Tree & Monthly Variance Reviews",body:"For 8 consumer brands I set one- and three-year plans, sales targets and budgets with brand headquarters, and ran a fixed rhythm: a daily sheet, weekly reviews with the sales team and monthly reviews with headquarters. When revenue kept growing but margin weakened, I traced it to price gaps between channels and fixed it with pricing guardrails, promotion caps and a new KPI: revenue plus margin by product group.",phases:["Plans & budgets — one- and three-year plans agreed with brand headquarters","Forecast vs reality — sales forecasts tracked against stock and delivery lead times in SAP","Variance review — monthly review of KPIs: revenue, profit and margin in one table","Corrective action — pricing guardrails, promotion caps and margin by product group added to the KPIs"],team:"I build a planning rhythm that sales and headquarters both trust, and I turn variances into actions."},
+  {tag:"Market Entry & Go-to-Market",title:"Medical Device Launch: One Go-to-Market Process",body:"A medical device maker launched new blood pressure monitors with separate online and offline line-ups, long lead times and price conflicts between channels. I interviewed the department leaders, benchmarked how a market leader coordinates launches, and designed a standard launch process with decision gates that the client adopted.",phases:["Diagnosis — separate line-ups, top-down launches, price gaps causing channel conflict","Benchmark — weekly and monthly cross-functional meetings and dealer management of a market leader","Standard process — decision gates, clear proposal and approval rules, one shared line-up","KPIs & training — new KPIs for strategic products and a training plan for the sales teams"],team:"I connect product, sales and marketing in one launch process, so new products reach the market faster and without price conflicts."},
+  {tag:"Strategy & Planning · Market Entry & GTM",title:"B2B SaaS Marketing Analytics: Which Channels Really Sell",body:"At a marketing SaaS company in Tokyo, I combined marketing data from campaigns, promotions, email, website downloads, conferences and external media with sales data. The question was simple: which marketing activity actually produces leads and deals? I made the answer visible and trackable in Power BI dashboards, which linked marketing to sales.",phases:["Data — marketing activity and sales pipeline data in one model","Attribution — leads and conversions by channel and activity","Dashboards — Power BI views that marketing and sales used every week","Result — contributed to 123% of the lead target, 50% conversion and revenue at 110% of the previous year"],team:"I link marketing activity to sales results, so budgets go to what works."},
+  {tag:"How I work · Market Entry",title:"Market Entry Evaluation Framework",body:"A five-stage approach I used across consulting projects in consumer goods, healthcare, financial services and automotive, to help leadership decide where and how to enter a market.",phases:["Market sizing — addressable market, growth, segments","Rules & barriers — regulation, licences, distribution limits, partner needs","Competitor map — share, pricing, channels, positioning","Channel model — online vs offline, platforms, distributors vs direct","P&L scenarios — Year 1–3 P&L, investment phasing, break-even, sensitivity"],team:"A framework starts the conversation; the people who know the market finish it."}
 ];
 function od(i){
   const d=drawerData[i];
@@ -346,9 +447,17 @@ function od(i){
   document.getElementById('dd-title').textContent=d.title;
   document.getElementById('dd-body').textContent=d.body;
   document.getElementById('dd-phases').innerHTML=d.phases.map((p,n)=>{const[t,s]=p.split(' — ');return'<div class="dph"><div class="dph-n">'+(n+1)+'</div><div><div class="dph-title">'+t+'</div><div class="dph-sub">'+(s||'')+'</div></div></div>';}).join('');
+  document.getElementById('dd-team').innerHTML='<b>For your team:</b> '+d.team;
   document.getElementById('ov').classList.add('open');
 }
 function cd(){document.getElementById('ov').classList.remove('open')}
+function setFilter(f){
+  document.querySelectorAll('.wf').forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+  document.querySelectorAll('.sw-item').forEach(it=>{it.style.display=(f==='all'||it.dataset.cat.split(' ').includes(f))?'':'none';});
+  try{history.replaceState(null,'',f==='all'?location.pathname:location.pathname+'#'+f);}catch(e){}
+}
+document.querySelectorAll('.wf').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.f)));
+(function(){const h=(location.hash||'').slice(1);if(['bd','gtm','plan'].includes(h))setFilter(h);})();
 </script>
 </body>
 </html>
