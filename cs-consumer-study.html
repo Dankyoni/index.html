@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dan Xu · Japan–China Consumer Study</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#111;--muted:#777;--light:#f8f7f5;--white:#fff;
+  --border:#e5e1db;--tag:#eeebe6;--accent:#5E6B2F;--navy:#3a4228;
+  --serif:'Playfair Display',serif;--sans:'DM Sans',sans-serif;
+}
+body{font-family:var(--sans);background:var(--light);color:var(--ink);font-size:14px;line-height:1.65;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:stretch;padding:0 2.8rem;background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:30;height:58px}
+.logo{font-family:var(--serif);font-size:1.1rem;font-weight:400;display:flex;align-items:center;text-decoration:none;color:var(--ink);flex-shrink:0}
+.logo span{color:var(--muted);font-style:italic;font-size:.95rem}
+.header-nav{display:flex;align-items:stretch;overflow-x:auto}
+.tab{font-family:var(--sans);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:0 1.1rem;border:none;background:none;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;text-decoration:none;display:flex;align-items:center}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:500}
+
+.cs-hero{padding:3.5rem 2.8rem 3rem;border-bottom:1px solid var(--border);background:var(--white);border-top:3px solid var(--navy)}
+.cs-back{display:inline-flex;align-items:center;gap:.5rem;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;background:none;border:none;font-family:var(--sans);text-decoration:none}
+.cs-back:hover{color:var(--ink)}
+.cs-eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:.75rem;opacity:.7}
+.cs-hero h1{font-family:var(--serif);font-size:2.6rem;font-weight:400;line-height:1.15;max-width:720px;margin-bottom:1rem;color:var(--ink)}
+.cs-hero h1 em{font-style:italic;color:var(--accent)}
+.cs-meta{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.cs-meta-item{font-size:12px;color:var(--muted)}
+.cs-meta-item strong{color:#aaa;display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.25rem}
+.cs-disclaimer{display:inline-block;margin-top:1.5rem;font-size:11px;padding:.45rem 1rem;border:1px solid var(--border);color:var(--muted);letter-spacing:.06em}
+
+.cs-body{max-width:900px;margin:0 auto;padding:3rem 2.8rem}
+.cs-section{margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border)}
+.cs-section:last-child{border-bottom:none}
+.cs-section-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem;display:flex;align-items:center;gap:.6rem}
+.cs-section-label::after{content:'';width:24px;height:.5px;background:var(--border);display:inline-block}
+.cs-section h2{font-family:var(--serif);font-size:1.55rem;font-weight:400;margin-bottom:1.2rem;line-height:1.25}
+
+/* CONTEXT STRIP */
+.ctx-strip{border:1px solid var(--border);margin:1.2rem 0 1.6rem}
+.ctx-row{display:grid;grid-template-columns:96px 1fr;border-bottom:1px solid var(--border)}
+.ctx-row:last-child{border-bottom:none}
+.ctx-key{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:.9rem 1.1rem;background:var(--tag);border-right:1px solid var(--border);display:flex;align-items:center;line-height:1.4}
+.ctx-val{font-size:13px;color:#333;padding:.9rem 1.3rem;line-height:1.75}
+
+/* TWO-CHAPTER FLOW */
+.chapter-flow{display:flex;gap:1px;background:var(--border);margin:1.5rem 0}
+.ch-block{flex:1;background:var(--white);padding:1.2rem 1.3rem}
+.ch-block.active{background:var(--navy)}
+.ch-num{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+.ch-block.active .ch-num{color:rgba(255,255,255,.5)}
+.ch-title{font-family:var(--serif);font-size:1rem;color:var(--ink);margin-bottom:.3rem}
+.ch-block.active .ch-title{color:var(--white)}
+.ch-sub{font-size:11px;color:var(--muted);line-height:1.55}
+.ch-block.active .ch-sub{color:rgba(255,255,255,.55)}
+
+/* PRICE BAND BAR */
+.bar-section{margin:1.5rem 0;border:1px solid var(--border);background:var(--white);overflow:hidden}
+.bar-header{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.9rem 1.3rem;border-bottom:1px solid var(--border);background:var(--tag)}
+.bar-wrap{padding:1.4rem 1.3rem}
+.price-bar{height:38px;display:flex;border-radius:1px;overflow:hidden;margin-bottom:1rem}
+.pb-seg{display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.06em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.2)}
+.pb-seg:last-child{border-right:none}
+.pb-seg.s1{background:#e8e4de;color:#999;flex:1}
+.pb-seg.s2{background:#c5bfb5;color:#666;flex:3}
+.pb-seg.s3{background:#3a4228;color:rgba(255,255,255,.9);flex:5.5}
+.pb-seg.s4{background:#2e4a62;color:rgba(255,255,255,.85);flex:3.5}
+.pb-seg.s5{background:#5E6B2F;color:rgba(255,255,255,.85);flex:2.5}
+.pb-seg.s6{background:#8a9466;color:rgba(255,255,255,.8);flex:2}
+.pb-legend{display:flex;gap:1.2rem;flex-wrap:wrap}
+.leg-item{display:flex;align-items:center;gap:.4rem;font-size:11px;color:var(--muted)}
+.leg-dot{width:10px;height:10px;border-radius:1px;flex-shrink:0}
+.bar-note{font-size:11px;color:var(--muted);margin-top:.8rem;font-style:italic}
+
+/* BRAND ARCHETYPE GRID */
+.arch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin:1.5rem 0}
+.arch-card{background:var(--white);overflow:hidden}
+.arch-head{padding:1rem 1.2rem;background:var(--tag)}
+.arch-head.premium{background:var(--navy)}
+.arch-head.ec-native{background:#264870}
+.arch-head.value{background:#4a5568}
+.arch-label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:.3rem}
+.arch-head:not(.premium):not(.ec-native):not(.value) .arch-label{color:var(--muted)}
+.arch-name{font-family:var(--serif);font-size:.95rem;color:var(--white)}
+.arch-head:not(.premium):not(.ec-native):not(.value) .arch-name{color:var(--ink)}
+.arch-body{padding:.85rem 1.2rem;display:flex;flex-direction:column;gap:.55rem}
+.arch-row{font-size:11.5px;color:#444;line-height:1.6;padding-left:.8rem;border-left:2px solid var(--border)}
+.arch-row.highlight{border-left-color:var(--accent);color:var(--ink);font-weight:500}
+
+/* GAP CARDS */
+.gap-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.5rem 0}
+.gap-card{padding:1.1rem 1.2rem 1.1rem 1.5rem;border:1px solid var(--border);background:var(--white);border-left:3px solid var(--accent)}
+.gap-cat{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
+.gap-title{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:.35rem}
+.gap-desc{font-size:11.5px;color:var(--muted);line-height:1.7}
+
+/* JOURNEY */
+.journey-flow{display:flex;gap:1px;background:var(--border);margin:1.5rem 0}
+.jnode{flex:1;background:var(--white);padding:1rem 1.1rem}
+.jnode.active{background:#f1f2ea}
+.jnum{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.jtitle{font-size:12px;font-weight:500;color:var(--ink);margin-bottom:.25rem}
+.jsub{font-size:11px;color:var(--muted);line-height:1.55}
+
+/* INSIGHT */
+.insight-box{background:var(--light);border-left:3px solid var(--navy);padding:1rem 1.3rem;margin:1.2rem 0;font-size:13px;color:#333;line-height:1.75}
+.insight-box.accent{border-left-color:var(--accent)}
+
+.skills-used{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.su{font-size:11px;padding:.3rem .8rem;background:var(--tag)}
+.btn1{font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:.65rem 1.5rem;background:var(--ink);color:var(--white);border:none;cursor:pointer;transition:background .2s;text-decoration:none;display:inline-block;margin-top:1.5rem}
+.btn1:hover{background:#333}
+
+footer{padding:1.4rem 2.8rem;border-top:1px solid var(--border);background:var(--white);display:flex;justify-content:space-between;align-items:center}
+.fcopy{font-size:12px;color:var(--muted)}
+.ftop{background:none;border:none;font-size:12px;color:var(--muted);cursor:pointer;font-family:var(--sans)}
+
+@media(max-width:760px){
+  .cs-body{padding:2rem 1.4rem}
+  .cs-hero{padding:2.5rem 1.4rem 2rem}
+  .chapter-flow,.arch-grid,.gap-grid,.journey-flow{flex-direction:column;display:block}
+  .arch-grid{display:flex;flex-direction:column}
+  header{padding:0 1.4rem}
+  .cs-hero h1{font-size:1.9rem}
+}
+
+/* mobile-fix 2026-11-12 */
+img{max-width:100%;height:auto}
+@media(max-width:760px){
+  html,body{max-width:100%;overflow-x:hidden}
+  header{flex-wrap:wrap;height:auto;padding:.55rem 1.1rem 0;gap:.1rem}
+  .logo{font-size:1rem}
+  .header-nav{width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -.4rem}
+  .header-nav::-webkit-scrollbar{display:none}
+  .tab{height:42px;padding:0 .65rem;font-size:11px}
+  .btns{flex-wrap:wrap;gap:.6rem}
+  .btns a{flex:1 1 auto;justify-content:center;text-align:center}
+  .nr-inner{flex-wrap:wrap;gap:.5rem}
+  .nr-title{flex-basis:100%}
+  p,li,h1,h2,h3,.lead{overflow-wrap:break-word;word-break:normal}
+  table{display:block;max-width:100%;overflow-x:auto}
+  section,.section,.page-head,.about,.hero-panel{max-width:100vw}
+}
+
+/* readability + olive accent 2026-11-12 */
+:root{--olive:#5E6B2F;--muted:#625d55}
+body{font-size:15px}
+.hero-lead{font-size:16px;color:#2f2f2f;max-width:420px}
+.hero-sub,.hero-desc{font-size:14.5px;color:#5a554d;max-width:420px}
+.hero-origin{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--olive);margin:-0.6rem 0 1.4rem;max-width:420px;line-height:1.6}
+.about-p{font-size:15.5px;color:#333;line-height:1.95;max-width:500px}
+.page-head p{font-size:15px;color:#5a554d}
+.exp-right .desc{font-size:14.5px;color:#4a4640}
+.exp-right ul li{font-size:14.5px;color:#3d3a35}
+.exp-left .company{font-size:15px}
+.stop p{font-size:15.5px;color:#333}
+.step-d{font-size:13.5px;color:#5a554d}
+.takeaway{font-size:14px;border-left-color:var(--olive)}
+.takeaway b{color:var(--olive)}
+.lead{color:#222}
+.role-desc,.sw-desc,.dbody,.csg-desc,.div-band p,.ph-desc p{font-size:14.5px;color:#4a4640}
+.fact,.quote-box{border-left-color:var(--olive)}
+.fact-num{color:var(--olive)}
+.quote-text{font-size:1.05rem;color:#3d3a35}
+.lang-lv,.lang-level{font-size:12.5px}
+.about-p a,.exp-right a,.stop a,.foot-links a:hover{color:var(--olive)}
+.hero{min-height:min(100vh,860px)}
+footer{flex-wrap:wrap;gap:.8rem}
+.foot-links{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:12.5px}
+.foot-links a{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
+.foot-links a:hover{border-bottom-color:var(--olive)}
+
+/* art-pass-global 2026-11-12 */
+.btn1,.btn2,.btn{border-radius:999px!important}
+.sec-label,.about-label,.lang-title{font-family:var(--serif);font-style:italic;font-size:1rem!important;letter-spacing:0!important;text-transform:none!important;color:var(--olive)!important}
+.sec-label::after{background:var(--olive)!important;opacity:.35;width:60px!important}
+.page-head{background:linear-gradient(180deg,#fff 0%,var(--light) 100%)!important;border-bottom:none!important}
+.page-head h2{font-size:2.6rem!important}
+.page-head p{font-family:var(--serif);font-style:italic;font-size:1.1rem!important;line-height:1.7}
+.quote-box{border-left:none!important;background:rgba(94,107,47,.06)!important;border-radius:10px;padding:1.3rem 1.5rem!important}
+.quote-text{font-size:1.12rem!important}
+.fact{border-left:1px solid rgba(94,107,47,.45)!important}
+.exp-item{border-bottom-color:rgba(94,107,47,.12)!important}
+.exp-right .role{font-size:1.25rem!important}
+.exp-met{border-radius:999px;background:rgba(94,107,47,.07)!important;border-color:rgba(94,107,47,.18)!important}
+.lang-box{border-radius:0}
+img{border-radius:4px}
+.hero-photo img,.logo img{border-radius:0}
+
+/* unified-type 2026-11-12 (Journey = reference) */
+body :where(p,li,figcaption,blockquote,td,th,small,label,button,input){font-family:var(--sans)!important}
+body :where(h1,h2,h3,h4){font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.005em}
+body *:not(.verse):not(.hero-panel h1 em):not(.hero-panel h1 em *){font-style:normal!important}
+body :where(.sec-label,.about-label,.lang-title,.ph-label,.div-label,.place,.csg-eyebrow,.sw-tag,.dtag,.ci-label,.hi-eyebrow,.art-meta,.ameta){font-family:var(--sans)!important;font-size:11px!important;letter-spacing:.18em!important;text-transform:uppercase!important;color:var(--olive)!important}
+body :where(p,li){line-height:1.8}
+
+/* unified-design 2026-11-12 */
+:root{--accent:#5E6B2F}
+body :where(table,.cs-table,.sit-grid,.situation,.callout,.cs-disclaimer,.tag,.art-tag,.atag,.chip){border-radius:10px}
+body :where(.cs-disclaimer){border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
+body :where(hr){border-color:rgba(94,107,47,.15)}
+body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--olive)}
+
+/* detail-pass 2026-11-12 */
+.npd-disclaimer,.cs-disclaimer{border-radius:999px!important;border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
+.cs-why{max-width:none!important}
+body :where([class*=chip],[class*=pill],[class*=cat-],[class*=skill]){border-radius:999px}
+.cs-why{margin-top:1.4rem;max-width:640px;padding:1rem 1.2rem;background:rgba(94,107,47,.06);border-radius:10px;font-size:15px;line-height:1.7;color:#3a3a32}
+.cs-why b{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive);font-weight:500;margin-bottom:.3rem}
+
+@media(min-width:761px){.cs-hero,.npd-hero{padding-left:max(2.8rem,calc((100% - 810px)/2))!important;padding-right:max(2.8rem,calc((100% - 810px)/2))!important}}
+.cs-hero,.npd-hero{background:linear-gradient(180deg,#fff 0%,var(--light) 100%)!important;border-bottom:none!important}
+body :where(table){border-collapse:separate!important;border-spacing:0;overflow:hidden;border:1px solid rgba(94,107,47,.15)!important;border-radius:10px}
+body :where(th){background:rgba(94,107,47,.08)!important;color:var(--olive)!important}
+body :where(th) *{color:var(--olive)!important}
+body :where(td,th){border-color:rgba(94,107,47,.12)!important}
+.btn1{background:var(--olive)!important;border-color:var(--olive)!important;color:#fff!important;border-radius:999px!important}
+.btn1:hover{background:#4a5525!important}
+
+/* team-block 2026-11-18 */
+.team-block{max-width:810px;margin:0 auto 3.5rem;padding:1.6rem 1.8rem;background:rgba(94,107,47,.06);border-radius:12px;border-left:3px solid #5E6B2F}
+.team-block .tb-label{font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#5E6B2F;margin-bottom:.4rem}
+.team-block h3{font-size:1.35rem;margin-bottom:.8rem}
+.team-block ul{margin:0;padding-left:1.1rem}
+.team-block li{font-size:15px;color:#3d3a35;line-height:1.8;margin:.25rem 0}
+.team-block .tb-more{display:inline-block;margin-top:1rem;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:760px){.team-block{margin:2rem 1rem;padding:1.2rem 1.2rem}}
+.cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.opt-table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:12.5px;min-width:520px}
+.opt-table th,.opt-table td{border:1px solid var(--border);padding:.75rem 1rem;text-align:left;vertical-align:top;line-height:1.65}
+.opt-table th{background:var(--tag);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.opt-table td{color:#444}
+.opt-table td:first-child{width:22%}
+.opt-table tr.highlight td{background:#f1f2ea}
+@media(max-width:640px){.opt-table{font-size:11.5px}.opt-table th,.opt-table td{padding:.6rem .7rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">Dan Xu <span>· Personal Site</span></a>
+  <nav class="header-nav">
+    <a href="index.html" class="tab">About</a>
+    <a href="experience.html" class="tab">Experience</a>
+    <a href="journey.html" class="tab">Journey</a>
+    <a href="projects.html" class="tab on">Work</a>
+    <a href="articles.html" class="tab">Articles</a>
+    <a href="contact.html" class="tab">Contact</a>
+  </nav>
+</header>
+
+<div class="cs-hero">
+  <a class="cs-back" href="projects.html"><i class="ti ti-arrow-left"></i> Back to Case Studies</a>
+  <div class="cs-eyebrow">Case Study · Consumer Goods · Skincare · Japan &amp; China</div>
+  <h1>Two Markets, One Brand:<br><em>Japan–China Consumer Study for a Global Brand Strategy</em></h1>
+  <div class="cs-meta">
+    <div class="cs-meta-item"><strong>Sector</strong>Consumer Goods / Skincare</div>
+    <div class="cs-meta-item"><strong>Client</strong>Japanese Skincare Brand (anonymized)</div>
+    <div class="cs-meta-item"><strong>Markets</strong>Japan · China (5 Tier 1–2 cities)</div>
+    <div class="cs-meta-item"><strong>Method</strong>Two-stage online survey · ~25,000 respondents</div>
+    <div class="cs-meta-item"><strong>Format</strong>Final report to client leadership</div>
+    <div class="cs-meta-item"><strong>Role</strong>Survey design, analysis &amp; report · NRI Shanghai</div>
+  </div>
+  <div class="cs-disclaimer">🔒 Client identity, brand names and all commercial results anonymized. Method and findings are shown directionally only.</div>
+  <div class="cs-why"><b>What it taught me</b>The same brand can mean something different in two countries. Before you plan a channel or a price, ask what the customer believes the brand gives her.</div>
+</div>
+
+<div class="cs-body">
+
+  <!-- SITUATION -->
+  <div class="cs-section">
+    <div class="cs-section-label">Situation</div>
+    <h2>One Global Brand, Two Very Different Markets</h2>
+
+    <div class="ctx-strip">
+      <div class="ctx-row">
+        <div class="ctx-key">Background</div>
+        <div class="ctx-val">A Japanese skincare brand known for safe, additive-free products wanted to build one global brand strategy for its two most important markets, Japan and China. Leadership needed facts on how consumers in each market think, search and buy, how they see the brand against competitors, and where the brand was losing customers.</div>
+      </div>
+      <div class="ctx-row">
+        <div class="ctx-key">My Role</div>
+        <div class="ctx-val">I worked on the project from start to finish: designed the questionnaire for both stages, analysed the results across both markets, and wrote the final report with the strategic recommendations for the client's leadership.</div>
+      </div>
+      <div class="ctx-row">
+        <div class="ctx-key">Deliverable</div>
+        <div class="ctx-val">A final report in four parts: consumer findings for both markets, the post-COVID China market, the direction for the global brand, and a strategy per country covering target, value proposition, products, channels and pricing.</div>
+      </div>
+    </div>
+
+    <div class="chapter-flow">
+      <div class="ch-block active">
+        <div class="ch-num">Stage 01</div>
+        <div class="ch-title">Broad Market Survey</div>
+        <div class="ch-sub">All target consumers, women aged 20–50 · ~15,000 in Japan · ~10,000 in China (5 cities) · skin concerns, buying factors, information sources, channels, brand image vs competitors</div>
+      </div>
+      <div class="ch-block">
+        <div class="ch-num">Stage 02</div>
+        <div class="ch-title">Deep Dive: Current Users</div>
+        <div class="ch-sub">~1,400 users in Japan · ~1,000 in China, split by purchase channel · usage by category, loyalty, reasons for leaving, price perception, willingness to pay</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINDINGS -->
+  <div class="cs-section">
+    <div class="cs-section-label">Findings — Consumers</div>
+    <h2>Same Need for Safety, Different Ways to Buy</h2>
+
+    <p style="font-size:13px;color:#444;line-height:1.9;margin-bottom:1.2rem">In both markets, consumers with sensitive or unstable skin wanted products that feel safe and calm their skin. But how they find, judge and buy skincare was very different.</p>
+
+    <div class="cmp-wrap">
+    <table class="opt-table">
+      <tr><th></th><th>Japan</th><th>China</th></tr>
+      <tr><td><b>What matters most</b></td><td>Safety, calming irritated skin, <b>low price</b> and easy to buy</td><td>Safety and calming, plus <b>specific effects</b> (anti-ageing, brightening) and the brand's <b>technology</b></td></tr>
+      <tr><td><b>Where they learn</b></td><td><b>In store</b> is still the first source; review sites and social media next</td><td>Almost fully <b>digital</b>: review platforms, e-commerce platforms, short video, social media</td></tr>
+      <tr><td><b>Where they buy</b></td><td>Mostly <b>drugstores</b> and other retail; e-commerce is a minority</td><td><b>E-commerce</b> for nearly everyone; brand stores chosen for counselling and authenticity</td></tr>
+      <tr class="highlight"><td><b>Brand's main gap</b></td><td>High awareness, but <b>too few aware consumers become users</b>: they know "additive-free" but not what it does for their skin</td><td>Users stay, but <b>awareness is low</b> against dermocosmetic and prestige brands</td></tr>
+    </table>
+    </div>
+
+    <div class="insight-box">The brand had the same strength in both countries, "safe and additive-free", but a different bottleneck: in Japan the problem was conversion, in China it was awareness. One global message would not fix both.</div>
+  </div>
+
+  <!-- FINDINGS 2 -->
+  <div class="cs-section">
+    <div class="cs-section-label">Findings — Brand, Products &amp; Channels</div>
+    <h2>Where the Brand Wins, and Where Customers Leave</h2>
+
+    <div class="arch-grid">
+      <div class="arch-card">
+        <div class="arch-head premium">
+          <div class="arch-label">Brand</div>
+          <div class="arch-name">A strong core, a weak promise of results</div>
+        </div>
+        <div class="arch-body">
+          <div class="arch-row highlight">Ahead of competitors on "additive-free", "fresh" and "ingredient care"</div>
+          <div class="arch-row">Behind dermocosmetic brands on "for sensitive skin" and "calms irritation"</div>
+          <div class="arch-row">Behind prestige brands on anti-ageing, brightening and technology</div>
+        </div>
+      </div>
+      <div class="arch-card">
+        <div class="arch-head ec-native">
+          <div class="arch-label">Products</div>
+          <div class="arch-name">One hero product, room to grow in skincare</div>
+        </div>
+        <div class="arch-body">
+          <div class="arch-row highlight">The cleansing product was the hero in both markets: high usage, high repurchase</div>
+          <div class="arch-row">Lotions and serums lost users who wanted stronger anti-ageing or brightening results</div>
+          <div class="arch-row">Users wanted "more stable skin" and better pore cleansing</div>
+        </div>
+      </div>
+      <div class="arch-card">
+        <div class="arch-head premium">
+          <div class="arch-label">Channels</div>
+          <div class="arch-name">Six customer types by channel</div>
+        </div>
+        <div class="arch-body">
+          <div class="arch-row">Japan: brand-store and own-web-shop users were long-term loyal customers; drugstore buyers were younger entry customers buying one product</div>
+          <div class="arch-row">China: store-only users were the most loyal and accepted higher prices; online-only users were young, convenience-driven and price-aware</div>
+          <div class="arch-row highlight">China: grey-import prices online were pulling store customers away</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RECOMMENDATIONS -->
+  <div class="cs-section">
+    <div class="cs-section-label">Recommendations</div>
+    <h2>Keep the Core, Add Proof of Results, Plan Each Market Its Own Way</h2>
+
+    <div class="journey-flow">
+      <div class="jnode active">
+        <div class="jnum">Global</div>
+        <div class="jtitle">One brand direction</div>
+        <div class="jsub">Widen the target from sensitive skin to the much larger group with unstable skin · keep "safe, additive-free, easy to use" · add clear skin benefits · use the cleansing hero to bring in new customers, then cross-sell skincare · own channels as the place to build loyal customers</div>
+      </div>
+      <div class="jnode">
+        <div class="jnum">China</div>
+        <div class="jtitle">Awareness, omnichannel, price</div>
+        <div class="jsub">Full digital marketing across review, video and social platforms · open official e-commerce as the entry point for new customers · O2O services so stores keep loyal customers · price corridor against grey imports and competitors · an ingredient-led story to compete on results</div>
+      </div>
+      <div class="jnode">
+        <div class="jnum">Japan</div>
+        <div class="jtitle">Turn awareness into use</div>
+        <div class="jsub">Explain what "additive-free" does for the skin · lotions as the key category to grow loyal users · brand stores and web shop for counselling and sets · drugstores as the low-cost first contact</div>
+      </div>
+    </div>
+
+    <div class="insight-box">The report gave leadership one shared direction for the global brand, and a separate plan for each market, so each country could fix its own bottleneck.</div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="cs-section">
+    <div class="cs-section-label">Skills Demonstrated</div>
+    <h2>Survey Design · Consumer Insight · Brand &amp; Channel Strategy</h2>
+    <p style="font-size:13px;color:#444;line-height:1.9">I designed the questions, read the answers of about 25,000 people in two languages and two cultures, and turned them into one story leadership could act on. All client and commercial data is anonymized.</p>
+    <div class="skills-used">
+      <span class="su">Questionnaire Design</span>
+      <span class="su">Two-Stage Online Survey</span>
+      <span class="su">Japan &amp; China Consumer Insight</span>
+      <span class="su">Awareness-to-Use Funnel</span>
+      <span class="su">Brand Image vs Competitors</span>
+      <span class="su">Customer Types by Channel</span>
+      <span class="su">Price Perception &amp; Willingness to Pay</span>
+      <span class="su">Omnichannel Strategy</span>
+      <span class="su">Country Strategy</span>
+    </div>
+    <a class="btn1" href="contact.html">Work with Dan →</a>
+  </div>
+
+</div>
+
+
+<section class="team-block" id="for-your-team">
+  <div class="tb-label">Consumer Insight · Market Entry &amp; GTM</div>
+  <h3>What this means for your team</h3>
+  <ul><li>I can design a consumer study and read the results across markets and cultures.</li><li>I find where a brand really loses customers: awareness, conversion or loyalty.</li><li>I turn customer data into a brand, product and channel plan for each market.</li></ul>
+  <a class="tb-more" href="projects.html">← All work</a>
+</section>
+
+<footer>
+  <div class="fcopy">© 2026 Dan Xu</div>
+  <div class="foot-links"><a href="mailto:xudankyotann@gmail.com">Email</a><a href="https://www.linkedin.com/in/xudankyoni/" target="_blank">LinkedIn</a><a href="https://kyoni.substack.com" target="_blank">Substack · Lifewriting</a><a href="journey.html">My Journey</a></div>
+  <button class="ftop" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</button>
+</footer>
+</body>
+</html>
