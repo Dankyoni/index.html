@@ -208,6 +208,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 .sw-tool-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:.5rem}
 .sw-tool p{font-size:14px;color:#4a4640;line-height:1.8}
 @media(max-width:760px){.wf{font-size:12px;padding:.45rem .8rem}.sw-item{grid-template-columns:1fr!important;gap:.6rem!important}.sw-left{display:flex;align-items:center;gap:.8rem}.sw-bar{margin-top:0;width:20px;height:2px}.sw-bottom{flex-wrap:wrap;gap:.8rem}}
+.pf-feature{display:block;margin:1.4rem 0 1.6rem;padding:1.3rem 1.5rem;border:1px solid rgba(94,107,47,.25);border-radius:12px;background:rgba(94,107,47,.06);text-decoration:none;color:var(--ink);transition:border-color .18s}.pf-feature:hover{border-color:var(--accent)}.pf-f-k{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}.pf-feature b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;margin-bottom:.4rem}.pf-f-d{display:block;font-size:.88rem;line-height:1.55;color:#444;margin-bottom:.6rem}.pf-f-cta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -226,6 +227,12 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 <div class="page-head">
   <h2>Work</h2>
   <p>Ten pieces of work from consulting, e-commerce and B2B SaaS, grouped by what they prove. Pick the capability you are hiring for, then open any piece for the full story.</p>
+  <a class="pf-feature" href="sales-portfolio.html">
+    <span class="pf-f-k">Start here · Sales &amp; Business Development</span>
+    <b>How I open a new market, in five moves</b>
+    <span class="pf-f-d">Map the market → win the partner → make it pay → launch through the channel → run and grow the partnerships. One page, with the real work behind each step.</span>
+    <span class="pf-f-cta">View the portfolio <i class="ti ti-arrow-right"></i></span>
+  </a>
   <div class="wf-bar" role="tablist">
     <button class="wf on" data-f="all">All</button>
     <button class="wf" data-f="bd">Partnerships &amp; Business Development</button>
@@ -259,7 +266,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       <div class="sw-right">
         <div class="sw-caps"><span>Partnerships &amp; BD</span></div>
         <h3 class="sw-title">Partner Portfolio: 8 Brands, Tiered and Grown Together</h3>
-        <p class="sw-desc">Main contact for 8 consumer brands: a 2×2 tiering of revenue potential against relationship depth, joint business plans, quarterly reviews and growth proposals for each partner.</p>
+        <p class="sw-desc">Main contact for 8 consumer brands: a 2×2 of revenue &amp; profit potential against relationship depth, Rank A brands checked weekly (ads, sales, stock), and growth proposals for each partner.</p>
         <p class="sw-team"><b>For your team:</b> I manage partners differently by potential, and keep long-term relationships while hitting the numbers.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
@@ -339,7 +346,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="sw-item" data-cat="gtm" onclick="od(3)">
+    <div class="sw-item" data-cat="gtm" onclick="location.href='cs-device-launch.html'">
       <div class="sw-left"><div class="sw-num">07</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span></div>
@@ -351,7 +358,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
             <div class="sw-fact"><strong>Gates</strong><span>Decision process</span></div>
             <div class="sw-fact"><strong>Adopted</strong><span>By the client</span></div>
           </div>
-          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
@@ -451,7 +458,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 
 <script>
 const drawerData=[
-  {tag:"Partnerships & BD",title:"Partner Portfolio: 8 Brands, Tiered and Grown Together",body:"As the main contact for 8 consumer brands at an e-commerce company, I managed each partner differently by potential and relationship, built joint business plans with their headquarters, and ran quarterly reviews. The portfolio reached 132% of its GMV and gross-profit targets, and all 8 partnerships continued long term.",phases:["Tier A · Grow — High potential + strong relationship: co-planning, joint campaigns, launches","Tier B · Protect — High potential + developing relationship: build trust, grow share step by step","Tier C · Develop — Lower potential + strong relationship: use trust to find new products and channels","Tier D · Monitor — Lower potential + thin relationship: efficient service, limited active resource"],team:"I manage partners by potential, not by habit, and I keep long-term relationships while delivering the numbers."},
+  {tag:"Partnerships & BD",title:"Partner Portfolio: 8 Brands, Tiered and Grown Together",body:"As the main contact for 8 consumer brands at an e-commerce company, I ranked partners A / B / C by GMV, gross profit and GP rate, checked Rank A brands weekly (ads, sales, stock) and tracked smaller brands by summary numbers. The portfolio reached 132% of its GMV and gross-profit targets, and all 8 partnerships continued long term.",phases:["Tier A · Grow — High potential + strong relationship: co-planning, joint campaigns, launches","Tier B · Protect — High potential + developing relationship: build trust, grow share step by step","Tier C · Develop — Lower potential + strong relationship: use trust to find new products and channels","Tier D · Monitor — Lower potential + thin relationship: efficient service, limited active resource"],team:"I manage partners by potential, not by habit, and I keep long-term relationships while delivering the numbers."},
   {tag:"Market Entry & GTM · Partnerships & BD",title:"New Sales Channel: From Business Case to Launch",body:"Existing channels were flattening, and we wanted to open a cross-border social commerce channel that nobody in the team had run before. I built the business case, convinced cautious partners step by step with clear numbers on investment and return, and broke the launch into a 20+ step operating model from onboarding to settlement, with an owner for each step and approval gates where money or stock was committed.",phases:["Business case — three scenarios (aggressive, base, safe); recommended starting small, then scaling","Partner negotiation — step-by-step talks with brands on investment, expected return and launch plan","Operating model — 20+ steps across onboarding, compliance, ordering, logistics, sales, settlement and inventory","Roll-out — one plan for sales, logistics, finance and legal; three brands launched; sales up ~20% in the pilot phase"],team:"I can take a new channel, partner or market from the first business case to a running process."},
   {tag:"Strategy & Business Planning",title:"Planning Rhythm: Forecasts, KPI Tree & Monthly Variance Reviews",body:"For 8 consumer brands I set one- and three-year plans, sales targets and budgets with brand headquarters, and ran a fixed rhythm: a daily sheet, weekly reviews with the sales team and monthly reviews with headquarters. When revenue kept growing but margin weakened, I traced it to price gaps between channels and fixed it with pricing guardrails, promotion caps and a new KPI: revenue plus margin by product group.",phases:["Plans & budgets — one- and three-year plans agreed with brand headquarters","Forecast vs reality — sales forecasts tracked against stock and delivery lead times in SAP","Variance review — monthly review of KPIs: revenue, profit and margin in one table","Corrective action — pricing guardrails, promotion caps and margin by product group added to the KPIs"],team:"I build a planning rhythm that sales and headquarters both trust, and I turn variances into actions."},
   {tag:"Market Entry & Go-to-Market",title:"Medical Device Launch: One Go-to-Market Process",body:"A medical device maker launched new blood pressure monitors with separate online and offline line-ups, long lead times and price conflicts between channels. I interviewed the department leaders, benchmarked how a market leader coordinates launches, and designed a standard launch process with decision gates that the client adopted.",phases:["Diagnosis — separate line-ups, top-down launches, price gaps causing channel conflict","Benchmark — weekly and monthly cross-functional meetings and dealer management of a market leader","Standard process — decision gates, clear proposal and approval rules, one shared line-up","KPIs & training — new KPIs for strategic products and a training plan for the sales teams"],team:"I connect product, sales and marketing in one launch process, so new products reach the market faster and without price conflicts."},

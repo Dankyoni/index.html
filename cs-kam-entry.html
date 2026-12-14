@@ -240,7 +240,83 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 .team-block li{font-size:15px;color:#3d3a35;line-height:1.8;margin:.25rem 0}
 .team-block .tb-more{display:inline-block;margin-top:1rem;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 @media(max-width:760px){.team-block{margin:2rem 1rem;padding:1.2rem 1.2rem}}
+/* === WORK ARTEFACTS (slide reproductions) === */
+.art-intro{font-size:13.5px;color:#444;max-width:none;margin-bottom:1.6rem}
+.art-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.art{background:var(--white);border:1px solid var(--border);box-shadow:0 1px 0 rgba(0,0,0,.02),0 10px 24px -18px rgba(0,0,0,.25)}
+.art-bar{display:flex;justify-content:space-between;align-items:center;padding:.55rem 1rem;border-bottom:1px solid var(--border);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.art-bar b{color:var(--navy);font-weight:500}
+.art-slide{padding:1.4rem 1.5rem 1.5rem}
+.art-h{font-family:var(--serif);font-size:1.15rem;font-weight:400;line-height:1.3;margin-bottom:.35rem}
+.art-sub{font-size:12px;color:var(--muted);margin-bottom:1.2rem}
+.art-cap{padding:.75rem 1rem;border-top:1px solid var(--border);background:#fbfaf8;font-size:12.5px;color:#444}
+.art-cap b{color:var(--ink);font-weight:500}
+/* price ladder */
+.ladder{display:grid;grid-template-columns:160px 1fr;row-gap:.7rem;column-gap:1rem;align-items:center}
+.ladder .lk{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right}
+.ladder .lk b{display:block;color:var(--ink);font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:500}
+.ladder .lb{height:26px;background:var(--tag);position:relative}
+.ladder .lf{height:100%;display:flex;align-items:center;padding-left:.6rem;font-size:11px;color:#fff;white-space:nowrap}
+.floor{margin-top:1rem;border-top:2px dashed #b4553a;padding-top:.45rem;font-size:11.5px;color:#b4553a}
+.steps{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.step{flex:1;min-width:150px;border:1px solid var(--border);padding:.6rem .75rem;font-size:12px}
+.step span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.2rem}
+/* P&L waterfall */
+.wf{display:flex;align-items:flex-end;gap:6px;height:170px;border-bottom:1px solid var(--border);padding:0 .2rem}
+.wf-col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
+.wf-gap{flex-shrink:0}
+.wf-bar{position:absolute;left:0;right:0;bottom:0}
+.wf-lbls{display:flex;gap:6px;padding:0 .2rem;margin-top:.45rem}
+.wf-lbls div{flex:1;font-size:10.5px;line-height:1.3;color:var(--muted);text-align:center}
+.scen{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.scen div{flex:1;min-width:150px;padding:.6rem .75rem;font-size:12px;border-left:3px solid var(--navy);background:#f6f5f1}
+.scen div:last-child{border-left-color:#c8a27a}
+.scen span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* control cycle */
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.cyc-n{border:1px solid var(--border);padding:.8rem .75rem;position:relative;font-size:12px;background:#fff}
+.cyc-n span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+.cyc-n b{display:block;font-weight:500;font-size:12.5px;margin-bottom:.2rem}
+.cyc-n:not(:last-child)::after{content:"→";position:absolute;right:-.55rem;top:50%;transform:translateY(-50%);color:var(--muted);background:var(--white);font-size:12px}
+.cyc-loop{margin-top:.8rem;font-size:11.5px;color:var(--muted);text-align:center;border:1px dashed var(--border);padding:.4rem}
+@media(max-width:760px){.cyc{grid-template-columns:1fr 1fr}.cyc-n:nth-child(2)::after{display:none}.ladder{grid-template-columns:96px 1fr}.art-slide{padding:1.1rem 1rem 1.2rem}.wf{height:140px}.wf-lbls div{font-size:9.5px}}
+
+.mini{border:1px solid var(--border);border-radius:12px;background:#fff;padding:1.1rem 1.2rem}
+.mini-h{font-family:var(--serif);font-size:1.05rem;color:var(--ink);margin-bottom:.8rem}
+.mini-h span{display:block;font-family:inherit;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem;font-family:var(--sans,inherit)}
+.pos{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.pos>div,.ops-n{border-radius:10px;background:rgba(94,107,47,.06);padding:.75rem .8rem;font-size:.76rem;line-height:1.45;color:#444}
+.pos span,.ops-n span{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+.pos b,.ops-n b{display:block;font-family:var(--serif);font-weight:400;font-size:.95rem;color:var(--ink);margin-bottom:.2rem}
+.ops{display:grid;grid-template-columns:1fr auto 1fr;gap:.6rem;align-items:center;margin-bottom:.7rem}
+.ops-n.me{background:rgba(94,107,47,.14)}
+.ops-link{text-align:center;color:var(--accent);font-size:1.3rem;line-height:1}
+.ops-link small{display:block;font-size:9px;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;margin-top:.3rem}
+.ops-flow{display:flex;align-items:center;gap:.4rem;margin-bottom:.7rem}
+.ops-flow div{flex:1;border:1px solid var(--border);border-radius:10px;padding:.55rem .7rem;font-size:.74rem;color:#444;line-height:1.4}
+.ops-flow b{display:block;font-family:var(--serif);font-weight:400;font-size:.9rem;color:var(--ink)}
+.ops-flow i{color:var(--accent);font-style:normal}
+@media(max-width:640px){.pos{grid-template-columns:1fr}.ops{grid-template-columns:1fr}.ops-link small br{display:none}.ops-flow{flex-direction:column;align-items:stretch}.ops-flow i{text-align:center;transform:rotate(90deg)}}
+.story{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;margin:0 0 2.6rem}
+.story a{display:block;text-decoration:none;color:var(--ink);font-size:.72rem;line-height:1.4;padding:.7rem .65rem;border:1px solid var(--border);border-radius:12px;background:#fff}
+.story a:hover{border-color:var(--accent)}
+.story span{display:block;font-size:9px;letter-spacing:.14em;color:var(--accent);margin-bottom:.25rem}
+.story b{display:block;font-family:var(--serif);font-weight:400;font-size:.88rem;margin-bottom:.2rem}
+@media(max-width:640px){.story{grid-template-columns:repeat(2,1fr)}}
+.mk{display:flex;flex-direction:column;gap:.45rem;margin:.9rem 0 .8rem}
+.mk-r{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem .8rem;border:1px solid var(--border);border-radius:10px;background:#fff}
+.mk-k{font-size:.82rem;color:var(--ink)}
+.mk-v{font-size:.95rem;font-weight:600;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.mk-v.up{color:var(--accent)}.mk-v.dn{color:#8a8175}
+.mk-c{font-size:.8rem;line-height:1.55;color:var(--ink);background:rgba(94,107,47,.06);border-radius:10px;padding:.6rem .8rem}
+.road{display:flex;align-items:flex-end;gap:.5rem;margin:.9rem 0 .8rem}
+.rd{flex:1;border-radius:10px;padding:.7rem .75rem;font-size:.75rem;line-height:1.45;color:var(--ink);background:rgba(94,107,47,.07);border:1px solid rgba(94,107,47,.18)}
+.rd span{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+.rd b{display:block;font-family:var(--serif);font-weight:400;font-size:.92rem;margin-bottom:.25rem}
+.rd.s1{min-height:150px}.rd.s2{min-height:185px;background:rgba(94,107,47,.12)}.rd.s3{min-height:220px;background:rgba(94,107,47,.18)}
+@media(max-width:640px){.bid-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important}.bid-col{padding:.9rem .3rem!important}.bid-col .bid-label{font-size:8px!important}.bid-col .bid-name{font-size:.85rem!important}.road{flex-direction:column;align-items:stretch}.rd.s1,.rd.s2,.rd.s3{min-height:0}}
 </style>
+<link rel="stylesheet" href="about-theme.css">
 </head>
 <body>
 
@@ -272,24 +348,45 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 </div>
 
 <div class="cs-body">
+  <!-- STORY LINE -->
+  <div class="story">
+    <a href="#s1"><span>01</span><b>The problem</b>The brand was losing share in China</a>
+    <a href="#s2"><span>02</span><b>The question</b>Can the market still be won, and where?</a>
+    <a href="#s3"><span>03</span><b>The plan</b>A 3-year way in that pays both sides</a>
+    <a href="#s4"><span>04</span><b>The hard moment</b>A higher price, the plan re-cut</a>
+    <a href="#s5"><span>05</span><b>After signing</b>One playbook to the first order</a>
+    <a href="#s6"><span>06</span><b>Result</b>Exclusive mandate, then KAM</a>
+  </div>
+
 
   <!-- ── SITUATION ──────────────────────────────── -->
-  <div class="cs-section">
-    <div class="cs-section-label">Situation</div>
-    <h2>A Competitive Bid for Exclusive Distribution Rights in China</h2>
+  <div class="cs-section" id="s1">
+    <div class="cs-section-label">01 · The Problem</div>
+    <h2>A Brand Losing Its Own Market, and Three Bidders</h2>
 
     <div class="ctx-strip">
       <div class="ctx-row">
         <div class="ctx-key">Background</div>
-        <div class="ctx-val">A Japanese specialty consumer brand in the color care category sought an exclusive general-agent to introduce its product line to the China market. Three agencies competed for the mandate — including two established players with existing China distribution networks.</div>
+        <div class="ctx-val">A Japanese color-care brand was losing share in China, from about 26% to 16%, because several distributors were undercutting each other on price. It wanted one partner for all of China. Two established agencies also bid.</div>
       </div>
       <div class="ctx-row">
-        <div class="ctx-key">The Work</div>
-        <div class="ctx-val">Built and presented the complete market entry proposal: category and regulatory investigation, brand positioning for China, commercial architecture (pricing, channel, distribution model), P&L simulation, and negotiation with senior client executives through to internal approval. The proposal answered the brand's biggest problem, channel price disorder, with unified retail and sell-in price control backed by a third-party price monitor, plus a 3-year P&amp;L and risk plan built with sales and legal.</div>
+        <div class="ctx-key">My Role</div>
+        <div class="ctx-val">As project lead, I built the proposal and negotiated it with the brand's leadership in Japanese.</div>
       </div>
       <div class="ctx-row">
         <div class="ctx-key">Outcome</div>
-        <div class="ctx-val">Won the exclusive general-agent mandate within six months of joining the organization. Subsequently built the China commercial architecture from zero — controlled distribution, price floors, channel strategy — and managed the account as KAM.</div>
+        <div class="ctx-val">Won the exclusive mandate six months into the role, took the brand to its first sell-in, then managed it as KAM.</div>
+      </div>
+    </div>
+
+    <!-- TEAM -->
+    <div class="team-map">
+      <div class="tm-h">The bid team · about 7 people</div>
+      <div class="tm-grid">
+        <div class="tm-c"><span>Project owners</span><b>My manager &amp; the CEO</b>Direction and final sign-off</div>
+        <div class="tm-c me"><span>Project lead</span><b>Me</b>Proposal, P&amp;L model, negotiation with the brand in Japanese</div>
+        <div class="tm-c"><span>Business management</span><b>Legal &amp; finance</b>Contract terms and financial detail</div>
+        <div class="tm-c"><span>Channel sales</span><b>Sales by channel</b>Checked that the P&amp;L assumptions were realistic for each channel</div>
       </div>
     </div>
 
@@ -316,185 +413,138 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
     </div>
   </div>
 
-  <!-- ── MARKET CONTEXT ──────────────────────────── -->
-  <div class="cs-section">
-    <div class="cs-section-label">Market Context</div>
-    <h2>China Cross-Border Color Care: A Category at Inflection</h2>
-
-    <p style="font-size:13px;color:#444;line-height:1.9;margin-bottom:1.2rem">The China cross-border color care shampoo category was in rapid growth at the time of the bid — but the competitive dynamics revealed structural risk. The Japanese pioneer brand that had entered early and held market leadership was losing share. Meanwhile, European challengers (Italian and Spanish brands) were scaling aggressively via heavy traffic investment, and a Hong Kong entrant was competing on price. The window for a well-resourced distributor to defend the brand's position was closing.</p>
-
-    <!-- Competitive share shift bar -->
-    <div class="share-section">
-      <div class="share-header">Competitive Share Direction — Cross-Border Color Care (Proportional, No Specific Figures)</div>
-      <div class="share-wrap">
-        <div class="share-row">
-          <div class="share-label">
-            <span class="brand-name">Japan Brand (Client) · Market Pioneer</span>
-            <span class="direction down">▼ Declining share</span>
+  <!-- ── 02 THE QUESTION ────────────────────────── -->
+  <div class="cs-section" id="s2">
+    <div class="cs-section-label">02 · The Question</div>
+    <h2>Was China Still Worth Fighting For, and Where?</h2>
+    <p class="art-intro">Before choosing a new partner, the brand needed one answer: could the lost share be won back at all? I started there, with sales and search data, and then defined where the brand could win.</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="art-bar"><span><b>Page 1</b> · Market check</span><span>Is it still winnable?</span></div>
+        <div class="art-slide">
+          <div class="art-h">The category was growing while the brand was shrinking</div>
+          <div class="art-sub">Compared using sales and search data</div>
+          <div class="mk">
+            <div class="mk-r"><div class="mk-k">Category search, year on year</div><div class="mk-v up">+25%</div></div>
+            <div class="mk-r"><div class="mk-k">Leading European competitor</div><div class="mk-v up">+77%</div></div>
+            <div class="mk-r"><div class="mk-k">New local brand, first months</div><div class="mk-v up">10×</div></div>
+            <div class="mk-r"><div class="mk-k">Our brand's market share</div><div class="mk-v dn">26% → 16%</div></div>
           </div>
-          <div class="share-bar-outer"><div class="share-bar-fill" style="width:52%;background:#3a4228"></div></div>
+          <div class="mk-c">No brand leads clearly yet, so <b>the lost share can be won back</b>.</div>
         </div>
-        <div class="share-row">
-          <div class="share-label">
-            <span class="brand-name">European Challenger A · Aggressive EC Growth</span>
-            <span class="direction up">▲ Fast growing</span>
-          </div>
-          <div class="share-bar-outer"><div class="share-bar-fill" style="width:28%;background:#5E6B2F"></div></div>
-        </div>
-        <div class="share-row">
-          <div class="share-label">
-            <span class="brand-name">European Challenger B · Mid-Market Entry</span>
-            <span class="direction up">▲ Growing</span>
-          </div>
-          <div class="share-bar-outer"><div class="share-bar-fill" style="width:13%;background:#8a9466"></div></div>
-        </div>
-        <div class="share-row">
-          <div class="share-label">
-            <span class="brand-name">Others incl. HK Price Entrant</span>
-            <span class="direction up">▲ Emerging</span>
-          </div>
-          <div class="share-bar-outer"><div class="share-bar-fill" style="width:7%;background:#e0cdb8"></div></div>
-        </div>
-        <p class="share-note">Bar widths are proportional estimates reflecting market direction. No specific GMV or unit figures disclosed.</p>
+        <div class="art-cap"><b>Why it mattered:</b> this evidence opened the conversation. A brand that believes the market is lost does not invest in a new partner.</div>
       </div>
-    </div>
-
-    <div class="insight-box">The competitive analysis built into the bid was not a neutral market report — it was a case for urgency. Without a committed, operationally capable general agent to rebuild distribution discipline and brand investment, the client's early-mover advantage would erode as the category commoditized.</div>
-  </div>
-
-  <!-- ── 4-STAGE APPROACH ───────────────────────── -->
-  <div class="cs-section">
-    <div class="cs-section-label">Approach — 4-Stage Bid Process</div>
-    <h2>From Market Intelligence to Executive Approval</h2>
-
-    <div class="process-flow">
-      <div class="proc-node">
-        <div class="proc-num">Stage 01</div>
-        <div class="proc-title">Market & Regulatory Investigation</div>
-        <div class="proc-sub">Category sizing, competitive landscape, regulatory scope (NMPA, cross-border import), distribution channel structure</div>
-      </div>
-      <div class="proc-node">
-        <div class="proc-num">Stage 02</div>
-        <div class="proc-title">Brand Positioning for China</div>
-        <div class="proc-sub">Target consumer definition, pricing tier placement, competitive differentiation vs. domestic and imported alternatives</div>
-      </div>
-      <div class="proc-node">
-        <div class="proc-num">Stage 03</div>
-        <div class="proc-title">Commercial Case & P&L Model</div>
-        <div class="proc-sub">Joint business model with revenue scenarios, margin simulation, pricing floors, multi-year P&L and cash-flow assumptions</div>
-      </div>
-      <div class="proc-node">
-        <div class="proc-num">Stage 04</div>
-        <div class="proc-title">Negotiation & Internal Approval</div>
-        <div class="proc-sub">Presentation and negotiation with senior client executives; aligned on commercial terms, distribution rights, and activation timeline</div>
-      </div>
-    </div>
-
-    <div class="insight-box">The differentiator in the bid was not just the market case — it was the <strong>commercial architecture specificity</strong>: price floors, controlled distribution logic, and a co-branded trade investment model. Generic market reports lose to structured commercial proposals.</div>
-  </div>
-
-  <!-- ── COMMERCIAL ARCHITECTURE ───────────────── -->
-  <div class="cs-section">
-    <div class="cs-section-label">Commercial Architecture</div>
-    <h2>Building the China Distribution Model from Zero</h2>
-
-    <!-- Channel tiers -->
-    <div class="ch-arch">
-      <div class="ch-arch-title">Distribution Architecture — 3 Tiers</div>
-      <div class="ch-tier">
-        <div class="ch-tier-label">Tier 1</div>
-        <div class="ch-tier-content">
-          <div class="ch-tier-name">Japan Principal (Brand Owner)</div>
-          <div class="ch-tier-desc">Product supply, brand guidelines, pricing policy, promotional calendar alignment with brand HQ</div>
+      <div class="mini">
+        <div class="mini-h"><span>Where to win</span>The position we proposed</div>
+        <div class="pos">
+          <div><span>Promise</span><b>Salon results at home</b>Keeps colour longer and repairs damage, between mass shampoos and salon treatments</div>
+          <div><span>Who</span><b>Women 18–30</b>In tier-1 and tier-2 cities, who colour their hair and buy online</div>
+          <div><span>Price</span><b>Premium, close to the leaders</b>Not a price fight with the distributors, but a brand worth paying for</div>
         </div>
       </div>
-      <div class="ch-tier highlight">
-        <div class="ch-tier-label">Tier 2</div>
-        <div class="ch-tier-content">
-          <div class="ch-tier-name">Exclusive General Agent — This Role</div>
-          <div class="ch-tier-desc">Distributor of record · commercial model ownership · sub-distributor management · channel P&L accountability · KAM between brand HQ and China operations</div>
-        </div>
-      </div>
-      <div class="ch-tier">
-        <div class="ch-tier-label">Tier 3</div>
-        <div class="ch-tier-content">
-          <div class="ch-tier-name">End Channels</div>
-          <div class="ch-tier-desc">Cross-border e-commerce (Tmall International, JD CBT) · offline specialty retail · professional channel (salon/trade)</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Commercial model grid -->
-    <div class="comm-grid">
-      <div class="comm-cell head"><div class="comm-dim">Commercial Lever</div><div class="comm-val">Design Element</div></div>
-      <div class="comm-cell head"><div class="comm-dim">Purpose</div><div class="comm-val">Role in Model</div></div>
-      <div class="comm-cell head"><div class="comm-dim">Ownership</div><div class="comm-val">Accountability</div></div>
-
-      <div class="comm-cell"><div class="comm-dim">Pricing Architecture</div><div class="comm-val">MSRP → price floors → channel discounts</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">Prevent channel conflict; protect brand equity; maintain brand headquarters' premium positioning</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">General Agent (this role) — enforced via contract terms with sub-distributors</div></div>
-
-      <div class="comm-cell"><div class="comm-dim">Distribution Control</div><div class="comm-val">Approved channel list, exclusivity clauses, gray-market prevention</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">Single accountable commercial window; prevents unauthorized importers undercutting price</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">General Agent sets and polices terms</div></div>
-
-      <div class="comm-cell"><div class="comm-dim">Trade Investment</div><div class="comm-val">Platform listing fees, KOL seeding, promotional depth calendar</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">Build brand awareness in China market; align promotional timing with Japan seasonal calendar</div></div>
-      <div class="comm-cell"><div class="comm-dim"></div><div class="comm-val">Joint contribution model: brand vs. agent co-investment</div></div>
     </div>
   </div>
 
-  <!-- ── KAM MANAGEMENT ──────────────────────────── -->
-  <div class="cs-section">
-    <div class="cs-section-label">Ongoing KAM — After the Win</div>
-    <h2>From Mandate to Account Ownership</h2>
+  <!-- ── 03 THE PLAN ────────────────────────────── -->
+  <div class="cs-section" id="s3">
+    <div class="cs-section-label">03 · The Plan</div>
+    <h2>A 3-Year Way In That Pays for Both Sides</h2>
+    <p class="art-intro">The answer was yes. So the proposal had to show three things: how we would win the share back step by step, how one team would run it between Tokyo and Shanghai, and what the deal would earn the brand and us.</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="art-bar"><span><b>Page 2</b> · 3-year entry plan</span><span>The way in</span></div>
+        <div class="art-slide">
+          <div class="art-h">Fix the base first, then add channels year by year</div>
+          <div class="art-sub">Each year builds on the one before</div>
+          <div class="road">
+            <div class="rd s1"><span>Year 1 · Fix</span><b>One price, clean channels</b>One price system for every channel; resellers brought into it; flagship store relaunched</div>
+            <div class="rd s2"><span>Year 2 · Expand</span><b>New platforms</b>Video and social commerce stores; platform-run stores; import registration for general trade</div>
+            <div class="rd s3"><span>Year 3 · Go offline</span><b>Stores and salons</b>Drugstore chains and salon chains across China</div>
+          </div>
+        </div>
+        <div class="art-cap"><b>Why it mattered:</b> the brand saw one partner growing the whole market step by step, not one more distributor chasing short-term sales.</div>
+      </div>
+      <div class="mini">
+        <div class="mini-h"><span>How it runs</span>One team between the brand and the market</div>
+        <div class="ops">
+          <div class="ops-n"><span>Tokyo</span><b>The brand's headquarters</b>Brand direction, product, approvals</div>
+          <div class="ops-link">⇄<small>weekly sync<br>regular report</small></div>
+          <div class="ops-n me"><span>Shanghai</span><b>Our market team</b>Stores, marketing, channel control</div>
+        </div>
+        <div class="ops-flow"><div><b>Brand</b>build trust in the name</div><i>→</i><div><b>Marketing</b>creators, content, CRM</div><i>→</i><div><b>Sales</b>one price, every channel</div></div>
+        <div class="mk-c">Every two weeks: sales, price and stock checked for each channel, plus counterfeits and grey market, in one report to the brand.</div>
+      </div>
 
-    <p style="font-size:13px;color:#444;line-height:1.9;margin-bottom:1.2rem">Winning the bid was the entry point. The real work was building a structured KAM relationship that made the Japan principal confident their brand was being managed strategically in China — not just distributed.</p>
-
-    <div class="kam-grid">
-      <div class="kam-card">
-        <div class="kam-icon"><i class="ti ti-calendar"></i></div>
-        <div class="kam-title">Regular Reporting Cadence</div>
-        <div class="kam-desc">Monthly sell-in / sell-out reports with China market commentary; quarterly business reviews aligning on channel performance, promotional ROI, and portfolio priorities with brand headquarters stakeholders.</div>
-      </div>
-      <div class="kam-card">
-        <div class="kam-icon"><i class="ti ti-chart-line"></i></div>
-        <div class="kam-title">Joint Business Planning</div>
-        <div class="kam-desc">Annual and seasonal JBP covering volume forecasts, promotional investment, channel activation calendar, and brand protection measures — co-developed with Japan brand team and internal operations.</div>
-      </div>
-      <div class="kam-card">
-        <div class="kam-icon"><i class="ti ti-building-store"></i></div>
-        <div class="kam-title">Channel Development</div>
-        <div class="kam-desc">Expanded from initial cross-border e-commerce entry into offline specialty retail and professional salon channels; prioritized placements that reinforced the brand's quality positioning vs domestic alternatives.</div>
-      </div>
-      <div class="kam-card">
-        <div class="kam-icon"><i class="ti ti-shield-check"></i></div>
-        <div class="kam-title">Brand Protection</div>
-        <div class="kam-desc">Monitored and acted on unauthorized importers; price-floor enforcement via sub-distributor agreements; escalated brand integrity issues to Japan principal with documented channel audits.</div>
+      <div class="art">
+        <div class="art-bar"><span><b>Page 3</b> · Price &amp; 3-year P&amp;L</span><span>Make it pay</span></div>
+        <div class="art-slide">
+          <div class="art-h">Where every unit of retail price goes, for both sides</div>
+          <div class="art-sub">Three years, two scenarios (proportions illustrative, figures not disclosed)</div>
+          <div class="wf">
+            <div class="wf-col"><div class="wf-bar" style="height:100%;background:var(--navy)"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:38%;background:#c8a27a;bottom:62%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:9%;background:#d9c1a4;bottom:53%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:8%;background:#d9c1a4;bottom:45%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:7%;background:#d9c1a4;bottom:38%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:12%;background:#d9c1a4;bottom:26%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:26%;background:var(--accent)"></div></div>
+          </div>
+          <div class="wf-lbls"><div>Retail price</div><div>Purchase price to the brand</div><div>Freight &amp; logistics</div><div>Platform &amp; payment fees</div><div>Cross-border tax</div><div>Promotion</div><div>Partner margin</div></div>
+          <div class="floor">One price system for every channel, with a floor no one can cross</div>
+          <div class="scen"><div><span>Scenario A</span>Base: current channels, steady price</div><div><span>Scenario B</span>Growth: new channels, price raised in two steps</div></div>
+        </div>
+        <div class="art-cap"><b>Why it mattered:</b> the brand could see what the deal earned each side. When it asked for a higher purchase price, this was the model we re-cut together.</div>
       </div>
     </div>
-
-    <div class="insight-box accent">The shift from bid winner to trusted KAM partner required consistent delivery against JBP commitments and transparent reporting — even when results required course correction. Client trust at the <strong>C-level principal relationship</strong> level was built through cadence and accountability, not just commercial outcomes.</div>
   </div>
+
+  <!-- ── 04 THE HARD MOMENT ─────────────────────── -->
+  <div class="cs-section" id="s4">
+    <div class="cs-section-label">04 · The Hard Moment</div>
+    <h2>The Brand Asked for a Higher Purchase Price</h2>
+    <div class="hard">
+      <p>During the talks, the brand's headquarters asked for a higher purchase price than our plan assumed. Instead of arguing for our margin, we went back to the 3-year plan and re-cut it with them: a step-by-step retail price rise, marketing phased in over time. The plan still worked for both sides, and the brand chose us over two established agencies.</p>
+    </div>
+  </div>
+
+  <!-- ── 05 FROM SIGNATURE TO FIRST ORDER ───────── -->
+  <div class="cs-section" id="s5">
+    <div class="cs-section-label">05 · After the Signature</div>
+    <h2>One Playbook Before the First Order</h2>
+    <p class="art-intro">A won contract is only a promise. Before the first shipment, we wrote one playbook so every team knew its part.</p>
+    <div class="pb">
+      <div class="pb-c"><span>01 · Goods</span><b>First shipment</b>Japan warehouse to China warehouse: timing and each step</div>
+      <div class="pb-c"><span>02 · Launch</span><b>Go-live date</b>First launch date and the sales forecast behind the first order</div>
+      <div class="pb-c"><span>03 · Money</span><b>Cash flow</b>Who pays whom, when, and how settlement works</div>
+      <div class="pb-c"><span>04 · Logistics</span><b>Delivery</b>Warehousing, delivery and stock checks</div>
+      <div class="pb-c"><span>05 · People</span><b>Owners</b>Who does what across sales, operations, logistics and finance</div>
+    </div>
+  </div>
+
+  <!-- ── 06 RESULT ──────────────────────────────── -->
+  <div class="cs-section" id="s6">
+    <div class="cs-section-label">06 · Result</div>
+    <h2>From Bid to a Running Partnership</h2>
+    <div class="outc">
+      <div><b>Exclusive mandate</b>Won against two established agencies, six months into the role.</div>
+      <div><b>First sell-in</b>Run from the playbook, from the Japan warehouse to the first launch.</div>
+      <div><b>Long-term account</b>Managed the brand as KAM afterwards, with twice-monthly channel checks.</div>
+    </div>
+  </div>
+
 
   <!-- ── OUTPUT ─────────────────────────────────── -->
   <div class="cs-section">
     <div class="cs-section-label">Output & Skills Demonstrated</div>
-    <h2>Competitive Win + Full-Cycle Account Ownership</h2>
-    <p style="font-size:13px;color:#444;line-height:1.9">This engagement demonstrates the full KAM and BD cycle: competitive intelligence and bid strategy → commercial architecture design → executive negotiation → ongoing account management and brand HQ relationship. The market entry case built here directly informed subsequent brand portfolio work across the wider account book.</p>
+    <h2>Skills Behind the Win</h2>
     <div class="skills-used">
       <span class="su">Competitive Bid Strategy</span>
-      <span class="su">China Market Entry Analysis</span>
-      <span class="su">Distribution Architecture Design</span>
-      <span class="su">P&L Modelling & Commercial Scenarios</span>
-      <span class="su">Pricing Architecture & Channel Control</span>
+      <span class="su">New Market Entry Analysis</span>
+      <span class="su">Partner Model Design</span>
+      <span class="su">Pricing &amp; Channel Control</span>
       <span class="su">Key Account Management (KAM)</span>
       <span class="su">Executive Negotiation (Japan C-level)</span>
-      <span class="su">Joint Business Planning</span>
-      <span class="su">Cross-border E-commerce (Tmall International)</span>
-      <span class="su">Regulatory & Compliance (NMPA, CBT)</span>
-      <span class="su">Brand Protection & Gray-Market Prevention</span>
-      <span class="su">Stakeholder Management (Brand HQ)</span>
+      <span class="su">Cross-border E-commerce</span>
     </div>
     <a class="btn1" href="contact.html">Work with Dan →</a>
   </div>
@@ -505,7 +555,7 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 <section class="team-block" id="for-your-team">
   <div class="tb-label">Partnerships &amp; Business Development · Market Entry &amp; Go-to-Market</div>
   <h3>What this means for your team</h3>
-  <ul><li>I can build the commercial case for a new partner or market: route-to-market, pricing and a multi-year P&L.</li><li>I negotiate directly with partner leadership and keep both sides' interests in one agreement.</li><li>After the deal, I run the account: plans, reviews and growth proposals, so the partnership lasts.</li></ul>
+  <ul><li>I build the case for a new market or partner: route to market, pricing and a 3-year P&amp;L.</li><li>I negotiate directly with partner leadership and keep both sides' interests in one agreement.</li><li>After the deal, I run the account: plans, reviews and growth proposals, so the partnership lasts.</li></ul>
   <a class="tb-more" href="projects.html">← All work</a>
 </section>
 <footer>

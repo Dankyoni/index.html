@@ -1,0 +1,57 @@
+/* about-theme.css — aligns case-study + portfolio pages with the About page (index.html):
+   soft white header, no heavy rules, rounded cards, olive accents, warm neutrals, no red. */
+header{position:sticky;top:0;height:56px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(229,225,219,.5)}
+.logo{font-size:1.05rem}
+.cs-hero,.pf-hero{border-top:none!important;background:var(--white)}
+.cs-eyebrow,.cs-section-label,.pf-kicker,.tb-label{color:var(--accent)!important}
+.cs-hero h1 em,.pf-hero h1 em{color:var(--accent)}
+
+/* cards and boxes: rounded, flat, light borders (like the About stat/quote cards) */
+.art,.ctx-strip,.bid-col,.bid1>div,.pf-index a,.pf-facts,.imap-col,.diag,.flow,.mx-q,.cad-c,.outc>div,.cmp,.gate-s,.scen div,.share-box,.insight-box,.cs-why{border-radius:12px!important;overflow:hidden}
+.art{box-shadow:none!important;border-color:rgba(229,225,219,.9)!important}
+.art-bar{background:rgba(94,107,47,.04);color:var(--accent)}
+.art-cap{background:rgba(94,107,47,.05)!important;border-top-color:rgba(94,107,47,.12)!important}
+.fs,.fg,.ml,.mc,.qd,.fix,.tbl{border-radius:8px!important}
+.pf-facts{border-top:1px solid var(--border)!important;margin-top:.6rem}
+.art .pf-facts{margin-top:0}
+
+/* chips and tags: pills, like the About buttons and "New essay" tag */
+.su,.imap-q span{border-radius:999px!important;background:rgba(94,107,47,.07)!important;border:1px solid rgba(94,107,47,.18)!important;color:#3d3a35}
+.fg{background:var(--accent)!important;border-radius:999px!important}
+.fg::before{color:#dfe3cf!important}
+
+/* colour: olive + warm neutrals only (no red / navy blocks) */
+.cmp th{border-bottom-color:rgba(94,107,47,.35)!important}
+.cmp td.bad{color:#8a8172!important}
+.cmp tr td:last-child{background:rgba(94,107,47,.06)!important}
+.mx-q.hot{background:rgba(94,107,47,.08)!important;border-color:rgba(94,107,47,.45)!important}
+.cad-c{border-top:3px solid rgba(94,107,47,.55)!important}
+.hard{border-left-color:var(--accent)!important}
+.team-block{border-left:none!important;border-radius:12px}
+.insight-box{border-left:none!important;background:rgba(94,107,47,.06)!important}
+
+/* team map (cs-kam-entry) */
+.team-map{margin:1.2rem 0 1.6rem}
+.tm-h{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+.tm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.tm-c{border:1px solid var(--border);border-radius:12px;background:var(--white);padding:.85rem .95rem;font-size:12.5px;line-height:1.5;color:#444}
+.tm-c span{display:block;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.tm-c b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;color:var(--ink);margin-bottom:.2rem}
+.tm-c.me{background:rgba(94,107,47,.08);border-color:rgba(94,107,47,.45)}
+.tm-c.me span{color:var(--accent)}
+@media(max-width:760px){.tm-grid{grid-template-columns:1fr 1fr}}
+
+/* shared story blocks */
+.hard{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1.1rem;font-size:13.5px;line-height:1.8;color:#333}
+.hard p+p{margin-top:.7rem}
+.outc{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem}
+.outc>div{border:1px solid var(--border);background:var(--white);padding:.9rem 1rem;font-size:12.5px;line-height:1.55}
+.outc b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;margin-bottom:.3rem}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1rem;counter-reset:s}
+.steps4>div,.pb-c{border:1px solid var(--border);border-radius:12px;background:var(--white);padding:.85rem .95rem;font-size:12.5px;line-height:1.5;color:#444}
+.steps4 span,.pb-c span{display:block;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+.steps4 b,.pb-c b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;color:var(--ink);margin-bottom:.2rem}
+.pb{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.pb-cap{margin-top:.8rem;border:1px solid rgba(94,107,47,.12);border-radius:12px}
+@media(max-width:760px){.outc,.steps4{grid-template-columns:1fr}.pb{grid-template-columns:1fr 1fr}}
+.floor{border-top-color:var(--accent)!important;color:var(--accent)!important}

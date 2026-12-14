@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dan Xu · Selected Work · Sales & Business Development</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#111;--muted:#777;--light:#f8f7f5;--white:#fff;
+  --border:#e5e1db;--tag:#eeebe6;--accent:#5E6B2F;--navy:#3a4228;
+  --serif:'Playfair Display',serif;--sans:'DM Sans',sans-serif;
+}
+body{font-family:var(--sans);background:var(--light);color:var(--ink);font-size:14px;line-height:1.65;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:stretch;padding:0 2.8rem;background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:30;height:58px}
+.logo{font-family:var(--serif);font-size:1.1rem;font-weight:400;display:flex;align-items:center;text-decoration:none;color:var(--ink);flex-shrink:0}
+.logo span{color:var(--muted);font-style:italic;font-size:.95rem}
+.header-nav{display:flex;align-items:stretch;overflow-x:auto}
+.tab{font-family:var(--sans);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:0 1.1rem;border:none;background:none;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;text-decoration:none;display:flex;align-items:center}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:500}
+
+/* HERO */
+.cs-hero{padding:3.5rem 2.8rem 3rem;border-bottom:1px solid var(--border);background:var(--white);border-top:3px solid var(--navy)}
+.cs-back{display:inline-flex;align-items:center;gap:.5rem;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;background:none;border:none;font-family:var(--sans);text-decoration:none}
+.cs-back:hover{color:var(--ink)}
+.cs-eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:.75rem;opacity:.7}
+.cs-hero h1{font-family:var(--serif);font-size:2.6rem;font-weight:400;line-height:1.15;max-width:720px;margin-bottom:1rem;color:var(--ink)}
+.cs-hero h1 em{font-style:italic;color:var(--accent)}
+.cs-meta{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.cs-meta-item{font-size:12px;color:var(--muted)}
+.cs-meta-item strong{color:#aaa;display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.25rem}
+.cs-disclaimer{display:inline-block;margin-top:1.5rem;font-size:11px;padding:.45rem 1rem;border:1px solid var(--border);color:var(--muted);letter-spacing:.06em}
+
+/* BODY */
+.cs-body{max-width:900px;margin:0 auto;padding:3rem 2.8rem}
+.cs-section{margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border)}
+.cs-section:last-child{border-bottom:none}
+.cs-section-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem;display:flex;align-items:center;gap:.6rem}
+.cs-section-label::after{content:'';width:24px;height:.5px;background:var(--border);display:inline-block}
+.cs-section h2{font-family:var(--serif);font-size:1.55rem;font-weight:400;margin-bottom:1.2rem;line-height:1.25}
+
+/* CONTEXT STRIP */
+.ctx-strip{border:1px solid var(--border);margin:1.2rem 0 1.6rem}
+.ctx-row{display:grid;grid-template-columns:96px 1fr;border-bottom:1px solid var(--border)}
+.ctx-row:last-child{border-bottom:none}
+.ctx-key{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:.9rem 1.1rem;background:var(--tag);border-right:1px solid var(--border);display:flex;align-items:center;line-height:1.4}
+.ctx-val{font-size:13px;color:#333;padding:.9rem 1.3rem;line-height:1.75}
+
+/* BID COMPETITION */
+.bid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin:1.5rem 0}
+.bid-col{background:var(--white);padding:1.3rem 1.2rem;text-align:center}
+.bid-col.loser{background:#fafaf9}
+.bid-col.winner{background:var(--navy)}
+.bid-icon{font-size:1.3rem;margin-bottom:.4rem;opacity:.35}
+.bid-col.winner .bid-icon{opacity:1;color:var(--accent)}
+.bid-label{font-size:11px;letter-spacing:.06em;color:var(--muted);margin-bottom:.4rem}
+.bid-col.winner .bid-label{color:rgba(255,255,255,.6)}
+.bid-name{font-family:var(--serif);font-size:.95rem;color:#bbb}
+.bid-col.winner .bid-name{color:var(--white);font-size:1.05rem}
+.bid-status{font-size:10px;letter-spacing:.08em;text-transform:uppercase;margin-top:.45rem;color:#ccc}
+.bid-col.winner .bid-status{color:var(--accent);font-weight:500}
+
+/* 4-STAGE PROCESS */
+.process-flow{display:flex;align-items:stretch;margin:1.5rem 0;border:1px solid var(--border);overflow:hidden;background:var(--white)}
+.proc-node{flex:1;padding:1.1rem 1rem;border-right:1px solid var(--border)}
+.proc-node:last-child{border-right:none}
+.proc-num{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
+.proc-title{font-family:var(--serif);font-size:.92rem;font-weight:400;color:var(--navy);margin-bottom:.35rem;line-height:1.25}
+.proc-sub{font-size:11px;color:var(--muted);line-height:1.55}
+
+/* CHANNEL ARCHITECTURE */
+.ch-arch{margin:1.5rem 0;border:1px solid var(--border);overflow:hidden}
+.ch-arch-title{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.8rem 1.3rem;border-bottom:1px solid var(--border);background:var(--tag)}
+.ch-tier{display:grid;grid-template-columns:120px 1fr;border-bottom:1px solid var(--border)}
+.ch-tier:last-child{border-bottom:none}
+.ch-tier-label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:.9rem 1.2rem;background:var(--white);border-right:1px solid var(--border);display:flex;align-items:center}
+.ch-tier-content{padding:.85rem 1.3rem;background:var(--white)}
+.ch-tier-name{font-size:12.5px;font-weight:500;color:var(--ink);margin-bottom:.2rem}
+.ch-tier-desc{font-size:11.5px;color:var(--muted);line-height:1.6}
+.ch-tier.highlight .ch-tier-label{background:var(--navy);color:rgba(255,255,255,.6);border-right-color:var(--navy)}
+.ch-tier.highlight .ch-tier-content{background:#f1f2ea}
+.ch-tier.highlight .ch-tier-name{color:var(--navy)}
+
+/* COMMERCIAL MODEL */
+.comm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin:1.5rem 0}
+.comm-cell{background:var(--white);padding:1.1rem 1.2rem}
+.comm-cell.head{background:var(--navy)}
+.comm-dim{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.comm-cell.head .comm-dim{color:rgba(255,255,255,.45)}
+.comm-val{font-size:12.5px;color:var(--ink);line-height:1.5}
+.comm-cell.head .comm-val{color:var(--white);font-weight:500}
+
+/* KAM ACTIVITIES */
+.kam-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin:1.5rem 0}
+.kam-card{border:1px solid var(--border);background:var(--white);padding:1.1rem 1.2rem}
+.kam-icon{font-size:1.1rem;margin-bottom:.5rem;color:var(--accent)}
+.kam-title{font-size:12.5px;font-weight:500;color:var(--ink);margin-bottom:.3rem}
+.kam-desc{font-size:11.5px;color:var(--muted);line-height:1.65}
+
+/* COMPETITIVE SHARE BAR */
+.share-section{margin:1.5rem 0;border:1px solid var(--border);background:var(--white);overflow:hidden}
+.share-header{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.9rem 1.3rem;border-bottom:1px solid var(--border);background:var(--tag)}
+.share-wrap{padding:1.4rem 1.3rem}
+.share-row{margin-bottom:1.1rem}
+.share-label{font-size:11px;color:var(--muted);margin-bottom:.3rem;display:flex;justify-content:space-between;align-items:center}
+.share-label .brand-name{font-weight:500;color:var(--ink)}
+.share-label .direction{font-size:10px;letter-spacing:.06em;color:var(--muted)}
+.share-label .direction.up{color:#4a7c5e}
+.share-label .direction.down{color:#a89f92}
+.share-bar-outer{height:20px;background:var(--tag);border-radius:1px;overflow:hidden}
+.share-bar-fill{height:100%;border-radius:1px;transition:width .3s}
+.share-note{font-size:11px;color:var(--muted);margin-top:.8rem;font-style:italic}
+/* INSIGHT */
+.insight-box{background:var(--light);border-left:3px solid var(--navy);padding:1rem 1.3rem;margin:1.2rem 0;font-size:13px;color:#333;line-height:1.75}
+.insight-box.accent{border-left-color:var(--accent)}
+
+/* SKILLS */
+.skills-used{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.su{font-size:11px;padding:.3rem .8rem;background:var(--tag)}
+.btn1{font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:.65rem 1.5rem;background:var(--ink);color:var(--white);border:none;cursor:pointer;transition:background .2s;text-decoration:none;display:inline-block;margin-top:1.5rem}
+.btn1:hover{background:#333}
+
+footer{padding:1.4rem 2.8rem;border-top:1px solid var(--border);background:var(--white);display:flex;justify-content:space-between;align-items:center}
+.fcopy{font-size:12px;color:var(--muted)}
+.ftop{background:none;border:none;font-size:12px;color:var(--muted);cursor:pointer;font-family:var(--sans)}
+
+@media(max-width:760px){
+  .cs-body{padding:2rem 1.4rem}
+  .cs-hero{padding:2.5rem 1.4rem 2rem}
+  .bid-grid,.process-flow,.comm-grid,.kam-grid{grid-template-columns:1fr}
+  .process-flow{flex-direction:column}
+  .proc-node{border-right:none;border-bottom:1px solid var(--border)}
+  .proc-node:last-child{border-bottom:none}
+  header{padding:0 1.4rem}
+  .cs-hero h1{font-size:1.9rem}
+}
+
+/* mobile-fix 2026-11-12 */
+img{max-width:100%;height:auto}
+@media(max-width:760px){
+  html,body{max-width:100%;overflow-x:hidden}
+  header{flex-wrap:wrap;height:auto;padding:.55rem 1.1rem 0;gap:.1rem}
+  .logo{font-size:1rem}
+  .header-nav{width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -.4rem}
+  .header-nav::-webkit-scrollbar{display:none}
+  .tab{height:42px;padding:0 .65rem;font-size:11px}
+  .btns{flex-wrap:wrap;gap:.6rem}
+  .btns a{flex:1 1 auto;justify-content:center;text-align:center}
+  .nr-inner{flex-wrap:wrap;gap:.5rem}
+  .nr-title{flex-basis:100%}
+  p,li,h1,h2,h3,.lead{overflow-wrap:break-word;word-break:normal}
+  table{display:block;max-width:100%;overflow-x:auto}
+  section,.section,.page-head,.about,.hero-panel{max-width:100vw}
+}
+
+/* readability + olive accent 2026-11-12 */
+:root{--olive:#5E6B2F;--muted:#625d55}
+body{font-size:15px}
+.hero-lead{font-size:16px;color:#2f2f2f;max-width:420px}
+.hero-sub,.hero-desc{font-size:14.5px;color:#5a554d;max-width:420px}
+.hero-origin{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--olive);margin:-0.6rem 0 1.4rem;max-width:420px;line-height:1.6}
+.about-p{font-size:15.5px;color:#333;line-height:1.95;max-width:500px}
+.page-head p{font-size:15px;color:#5a554d}
+.exp-right .desc{font-size:14.5px;color:#4a4640}
+.exp-right ul li{font-size:14.5px;color:#3d3a35}
+.exp-left .company{font-size:15px}
+.stop p{font-size:15.5px;color:#333}
+.step-d{font-size:13.5px;color:#5a554d}
+.takeaway{font-size:14px;border-left-color:var(--olive)}
+.takeaway b{color:var(--olive)}
+.lead{color:#222}
+.role-desc,.sw-desc,.dbody,.csg-desc,.div-band p,.ph-desc p{font-size:14.5px;color:#4a4640}
+.fact,.quote-box{border-left-color:var(--olive)}
+.fact-num{color:var(--olive)}
+.quote-text{font-size:1.05rem;color:#3d3a35}
+.lang-lv,.lang-level{font-size:12.5px}
+.about-p a,.exp-right a,.stop a,.foot-links a:hover{color:var(--olive)}
+.hero{min-height:min(100vh,860px)}
+footer{flex-wrap:wrap;gap:.8rem}
+.foot-links{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:12.5px}
+.foot-links a{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
+.foot-links a:hover{border-bottom-color:var(--olive)}
+
+/* art-pass-global 2026-11-12 */
+.btn1,.btn2,.btn{border-radius:999px!important}
+.sec-label,.about-label,.lang-title{font-family:var(--serif);font-style:italic;font-size:1rem!important;letter-spacing:0!important;text-transform:none!important;color:var(--olive)!important}
+.sec-label::after{background:var(--olive)!important;opacity:.35;width:60px!important}
+.page-head{background:linear-gradient(180deg,#fff 0%,var(--light) 100%)!important;border-bottom:none!important}
+.page-head h2{font-size:2.6rem!important}
+.page-head p{font-family:var(--serif);font-style:italic;font-size:1.1rem!important;line-height:1.7}
+.quote-box{border-left:none!important;background:rgba(94,107,47,.06)!important;border-radius:10px;padding:1.3rem 1.5rem!important}
+.quote-text{font-size:1.12rem!important}
+.fact{border-left:1px solid rgba(94,107,47,.45)!important}
+.exp-item{border-bottom-color:rgba(94,107,47,.12)!important}
+.exp-right .role{font-size:1.25rem!important}
+.exp-met{border-radius:999px;background:rgba(94,107,47,.07)!important;border-color:rgba(94,107,47,.18)!important}
+.lang-box{border-radius:0}
+img{border-radius:4px}
+.hero-photo img,.logo img{border-radius:0}
+
+/* unified-type 2026-11-12 (Journey = reference) */
+body :where(p,li,figcaption,blockquote,td,th,small,label,button,input){font-family:var(--sans)!important}
+body :where(h1,h2,h3,h4){font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.005em}
+body *:not(.verse):not(.hero-panel h1 em):not(.hero-panel h1 em *){font-style:normal!important}
+body :where(.sec-label,.about-label,.lang-title,.ph-label,.div-label,.place,.csg-eyebrow,.sw-tag,.dtag,.ci-label,.hi-eyebrow,.art-meta,.ameta){font-family:var(--sans)!important;font-size:11px!important;letter-spacing:.18em!important;text-transform:uppercase!important;color:var(--olive)!important}
+body :where(p,li){line-height:1.8}
+
+/* unified-design 2026-11-12 */
+:root{--accent:#5E6B2F}
+body :where(table,.cs-table,.sit-grid,.situation,.callout,.cs-disclaimer,.tag,.art-tag,.atag,.chip){border-radius:10px}
+body :where(.cs-disclaimer){border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
+body :where(hr){border-color:rgba(94,107,47,.15)}
+body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--olive)}
+
+/* detail-pass 2026-11-12 */
+.npd-disclaimer,.cs-disclaimer{border-radius:999px!important;border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
+.cs-why{max-width:none!important}
+body :where([class*=chip],[class*=pill],[class*=cat-],[class*=skill]){border-radius:999px}
+.cs-why{margin-top:1.4rem;max-width:640px;padding:1rem 1.2rem;background:rgba(94,107,47,.06);border-radius:10px;font-size:15px;line-height:1.7;color:#3a3a32}
+.cs-why b{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive);font-weight:500;margin-bottom:.3rem}
+
+@media(min-width:761px){.cs-hero,.npd-hero{padding-left:max(2.8rem,calc((100% - 810px)/2))!important;padding-right:max(2.8rem,calc((100% - 810px)/2))!important}}
+.cs-hero,.npd-hero{background:linear-gradient(180deg,#fff 0%,var(--light) 100%)!important;border-bottom:none!important}
+body :where(table){border-collapse:separate!important;border-spacing:0;overflow:hidden;border:1px solid rgba(94,107,47,.15)!important;border-radius:10px}
+body :where(th){background:rgba(94,107,47,.08)!important;color:var(--olive)!important}
+body :where(th) *{color:var(--olive)!important}
+body :where(td,th){border-color:rgba(94,107,47,.12)!important}
+.btn1{background:var(--olive)!important;border-color:var(--olive)!important;color:#fff!important;border-radius:999px!important}
+.btn1:hover{background:#4a5525!important}
+
+/* team-block 2026-11-18 */
+.team-block{max-width:810px;margin:0 auto 3.5rem;padding:1.6rem 1.8rem;background:rgba(94,107,47,.06);border-radius:12px;border-left:3px solid #5E6B2F}
+.team-block .tb-label{font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#5E6B2F;margin-bottom:.4rem}
+.team-block h3{font-size:1.35rem;margin-bottom:.8rem}
+.team-block ul{margin:0;padding-left:1.1rem}
+.team-block li{font-size:15px;color:#3d3a35;line-height:1.8;margin:.25rem 0}
+.team-block .tb-more{display:inline-block;margin-top:1rem;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:760px){.team-block{margin:2rem 1rem;padding:1.2rem 1.2rem}}
+/* === WORK ARTEFACTS (slide reproductions) === */
+.art-intro{font-size:13.5px;color:#444;max-width:none;margin-bottom:1.6rem}
+.art-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.art{background:var(--white);border:1px solid var(--border);box-shadow:0 1px 0 rgba(0,0,0,.02),0 10px 24px -18px rgba(0,0,0,.25)}
+.art-bar{display:flex;justify-content:space-between;align-items:center;padding:.55rem 1rem;border-bottom:1px solid var(--border);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.art-bar b{color:var(--navy);font-weight:500}
+.art-slide{padding:1.4rem 1.5rem 1.5rem}
+.art-h{font-family:var(--serif);font-size:1.15rem;font-weight:400;line-height:1.3;margin-bottom:.35rem}
+.art-sub{font-size:12px;color:var(--muted);margin-bottom:1.2rem}
+.art-cap{padding:.75rem 1rem;border-top:1px solid var(--border);background:#fbfaf8;font-size:12.5px;color:#444}
+.art-cap b{color:var(--ink);font-weight:500}
+/* price ladder */
+.ladder{display:grid;grid-template-columns:160px 1fr;row-gap:.7rem;column-gap:1rem;align-items:center}
+.ladder .lk{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right}
+.ladder .lk b{display:block;color:var(--ink);font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:500}
+.ladder .lb{height:26px;background:var(--tag);position:relative}
+.ladder .lf{height:100%;display:flex;align-items:center;padding-left:.6rem;font-size:11px;color:#fff;white-space:nowrap}
+.floor{margin-top:1rem;border-top:2px dashed #b9b0a2;padding-top:.45rem;font-size:11.5px;color:#b9b0a2}
+.steps{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.step{flex:1;min-width:150px;border:1px solid var(--border);padding:.6rem .75rem;font-size:12px}
+.step span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.2rem}
+/* P&L waterfall */
+.wf{display:flex;align-items:flex-end;gap:6px;height:170px;border-bottom:1px solid var(--border);padding:0 .2rem}
+.wf-col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
+.wf-gap{flex-shrink:0}
+.wf-bar{position:absolute;left:0;right:0;bottom:0}
+.wf-lbls{display:flex;gap:6px;padding:0 .2rem;margin-top:.45rem}
+.wf-lbls div{flex:1;font-size:10.5px;line-height:1.3;color:var(--muted);text-align:center}
+.scen{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.scen div{flex:1;min-width:150px;padding:.6rem .75rem;font-size:12px;border-left:3px solid var(--navy);background:#f6f5f1}
+.scen div:last-child{border-left-color:#c8a27a}
+.scen span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* control cycle */
+.cyc{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.cyc-n{border:1px solid var(--border);padding:.8rem .75rem;position:relative;font-size:12px;background:#fff}
+.cyc-n span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+.cyc-n b{display:block;font-weight:500;font-size:12.5px;margin-bottom:.2rem}
+.cyc-n:not(:last-child)::after{content:"→";position:absolute;right:-.55rem;top:50%;transform:translateY(-50%);color:var(--muted);background:var(--white);font-size:12px}
+.cyc-loop{margin-top:.8rem;font-size:11.5px;color:var(--muted);text-align:center;border:1px dashed var(--border);padding:.4rem}
+@media(max-width:760px){.cyc{grid-template-columns:1fr 1fr}.cyc-n:nth-child(2)::after{display:none}.ladder{grid-template-columns:96px 1fr}.art-slide{padding:1.1rem 1rem 1.2rem}.wf{height:140px}.wf-lbls div{font-size:9.5px}}
+
+/* === SALES PORTFOLIO === */
+.pf-hero{padding:3.5rem 2.8rem 2.6rem;background:var(--white);border-bottom:1px solid var(--border);border-top:3px solid var(--navy)}
+.pf-hero h1{font-family:var(--serif);font-size:2.5rem;font-weight:400;line-height:1.15;margin:.4rem 0 1rem;max-width:760px}
+.pf-hero h1 em{font-style:italic;color:var(--accent)}
+.pf-lead{font-size:14.5px;color:#444;max-width:680px}
+.pf-index{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem;margin-top:2rem}
+.pf-index a{display:block;border:1px solid var(--border);padding:.7rem .75rem;text-decoration:none;color:var(--ink);font-size:12px;line-height:1.35;background:var(--light)}
+.pf-index a span{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--accent);margin-bottom:.2rem}
+.pf-index a:hover{border-color:var(--accent)}
+.pf-body{max-width:900px;margin:0 auto;padding:3rem 2.8rem 4rem}
+.pf-move{margin-bottom:4rem}
+.pf-num{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--accent);opacity:.9}
+.pf-kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:.6rem 0 .3rem}
+.pf-move h2{font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1.2;margin-bottom:.4rem}
+.pf-jd{font-size:12px;color:var(--muted);margin-bottom:1.3rem}
+.pf-jd b{color:var(--navy);font-weight:500}
+.pf-facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-top:none;background:var(--white)}
+.pf-facts div{padding:.8rem 1rem;font-size:12.5px;color:#444;border-right:1px solid var(--border)}
+.pf-facts div:last-child{border-right:none}
+.pf-facts span{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.pf-team{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.9rem;font-size:13px}
+.pf-team i{font-style:normal;color:var(--accent);font-weight:500}
+.pf-team a{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;white-space:nowrap;font-weight:500}
+.pf-also{margin-top:.6rem;font-size:12px;color:var(--muted)}
+.pf-also a{color:var(--navy)}
+/* map */
+.map{display:grid;grid-template-columns:150px repeat(4,1fr);gap:4px;font-size:11.5px}
+.map .mh{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:.4rem .5rem;align-self:end}
+.map .ml{background:var(--navy);color:#fff;padding:.6rem .7rem;font-size:12px;display:flex;align-items:center}
+.map .mc{background:var(--tag);min-height:46px;padding:.45rem .5rem;color:#555}
+.map .mc.on{background:#dfe3cf;color:var(--ink)}
+.map-note{font-size:11px;color:var(--muted);margin-top:.7rem}
+/* bid one-pager */
+.bid1{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:.6rem}
+.bid1 > div{border:1px solid var(--border);padding:.9rem .9rem;font-size:12.5px;background:#fff}
+.bid1 span{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem;color:var(--muted)}
+.bid1 .pain{border-top:3px solid #b9b0a2}
+.bid1 .ans{border-top:3px solid var(--accent)}
+.bid1 .res{border-top:3px solid var(--navy);background:#f6f5f1}
+.bid1 ul{padding-left:1rem}
+.bid1 li{margin-bottom:.25rem}
+.big{font-family:var(--serif);font-size:1.6rem;line-height:1.1;color:var(--navy);margin:.2rem 0 .3rem}
+/* gates */
+.gates{display:flex;align-items:stretch;gap:0}
+.gate-s{flex:1;border:1px solid var(--border);background:#fff;padding:.75rem .7rem;font-size:12px}
+.gate-s span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.2rem}
+.gate-s b{display:block;font-weight:500;margin-bottom:.15rem}
+.gate-d{width:34px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.gate-d i{display:block;width:16px;height:16px;background:var(--navy);transform:rotate(45deg)}
+.gates-key{display:flex;gap:1.2rem;margin-top:.8rem;font-size:11px;color:var(--muted);flex-wrap:wrap}
+.gates-key i{display:inline-block;width:9px;height:9px;background:var(--navy);transform:rotate(45deg);margin-right:.4rem}
+.before{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.1rem}
+.before div{padding:.6rem .8rem;font-size:12px;border-left:3px solid #b9b0a2;background:#fbf6f3}
+.before div:last-child{border-left-color:var(--accent);background:#f4f5ee}
+.before span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* 2x2 + one table */
+.run{display:grid;grid-template-columns:1fr 1.15fr;gap:1.2rem;align-items:start}
+.run-map{grid-template-columns:200px 1fr}
+.q2{display:grid;grid-template-columns:22px 1fr 1fr;grid-template-rows:1fr 1fr 22px;gap:4px;height:230px}
+.q2 .ax{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center}
+.q2 .ay{writing-mode:vertical-rl;transform:rotate(180deg);grid-row:1/3}
+.q2 .axx{grid-column:2/4}
+.q2 .qd{padding:.55rem .6rem;font-size:11.5px;background:var(--tag)}
+.q2 .qd b{display:block;font-weight:500;font-size:12px}
+.q2 .qd.hi{background:var(--navy);color:#fff}
+.q2 .qd.mid{background:#dfe3cf}
+.tbl{width:100%;border-collapse:collapse;font-size:11.5px}
+.tbl th{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400;text-align:left;padding:.35rem .4rem;border-bottom:1px solid var(--border)}
+.tbl td{padding:.4rem .4rem;border-bottom:1px solid #f0ede8}
+.tbl .dot{display:inline-block;width:46px;height:7px;background:var(--tag);vertical-align:middle}
+.tbl .dot i{display:block;height:100%;background:var(--accent)}
+.tbl .warn i{background:#b9b0a2}
+.fix{margin-top:.8rem;font-size:12px;padding:.6rem .75rem;background:#f4f5ee;border-left:3px solid var(--accent)}
+/* 90 days */
+.d90{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.d90 > div{border:1px solid var(--border);background:#fff;padding:.85rem .85rem;font-size:12.5px}
+.d90 span{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.15rem}
+.d90 b{display:block;font-family:var(--serif);font-weight:400;font-size:1.15rem;margin-bottom:.4rem}
+.d90 ul{padding-left:1rem}.d90 li{margin-bottom:.2rem}
+@media(max-width:760px){
+ .pf-hero{padding:2.4rem 1.2rem 2rem}.pf-hero h1{font-size:1.9rem}
+ .pf-index{grid-template-columns:repeat(3,1fr)}
+ .pf-body{padding:2rem 1rem 3rem}
+ .pf-facts,.bid1,.d90,.run,.before{grid-template-columns:1fr}
+ .pf-facts div{border-right:none;border-bottom:1px solid var(--border)}
+ .map{grid-template-columns:96px repeat(4,1fr);font-size:10px}.map .ml{font-size:10.5px;padding:.45rem}.map .mh{font-size:8.5px;padding:.3rem .2rem}.map .mc{padding:.3rem;min-height:40px}
+ .gates{flex-direction:column}.gate-d{width:100%;height:26px}
+ .pf-team{flex-direction:column;align-items:flex-start}
+}
+
+</style>
+<link rel="stylesheet" href="about-theme.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">Dan Xu <span>· Personal Site</span></a>
+  <nav class="header-nav">
+    <a href="index.html" class="tab">About</a>
+    <a href="experience.html" class="tab">Experience</a>
+    <a href="journey.html" class="tab">Journey</a>
+    <a href="projects.html" class="tab on">Work</a>
+    <a href="articles.html" class="tab">Articles</a>
+    <a href="contact.html" class="tab">Contact</a>
+  </nav>
+</header>
+<div class="pf-hero">
+  <a class="cs-back" href="projects.html"><i class="ti ti-arrow-left"></i> All work</a>
+  <div class="cs-eyebrow">Selected Work · Sales &amp; Business Development · Asia ↔ Europe</div>
+  <h1>I open markets between a brand's headquarters and its partners abroad, <em>and make them pay.</em></h1>
+  <p class="pf-lead">Five pieces of work, in the order a market really opens: map it, win the partner, make the deal pay, launch through the channel, then run and grow it. Each one is the actual output I made: a map, a proposal page, a model, a process, a review table.</p>
+  <div class="cs-disclaimer">🔒 Client names removed. Figures hidden or shown as proportions.</div>
+  <div class="pf-index">
+    <a href="#m1"><span>01</span>Map the market</a>
+    <a href="#m2"><span>02</span>Win the partner</a>
+    <a href="#m3"><span>03</span>Make it pay</a>
+    <a href="#m4"><span>04</span>Launch</a>
+    <a href="#m5"><span>05</span>Run &amp; grow</a>
+    <a href="#m6"><span>→</span>Your first 90 days</a>
+  </div>
+</div>
+
+<div class="pf-body">
+
+  <!-- 01 -->
+  <div class="pf-move" id="m1">
+    <div class="pf-num">01</div>
+    <div class="pf-kicker">Map the market</div>
+    <h2>Map a new market and the partners worth talking to</h2>
+    <div class="pf-jd">In a sales JD: <b>"open new market potential"</b></div>
+    <div class="art">
+      <div class="art-bar"><span><b>Output</b> · Market &amp; partner map</span><span>Asia → Europe</span></div>
+      <div class="art-slide">
+        <div class="art-h">Asian EV players enter Europe in four ways, across three layers</div>
+        <div class="art-sub">Who enters how, and which partners they need</div>
+        <div class="run run-map">
+          <div>
+            <div class="map" style="grid-template-columns:1fr">
+              <div class="mh">3 ecosystem layers</div>
+              <div class="ml">EV makers</div>
+              <div class="ml" style="background:var(--accent)">Charging operators</div>
+              <div class="ml" style="background:#8a9466">Equipment suppliers</div>
+            </div>
+          </div>
+          <table class="tbl">
+            <tr><th>Entry route</th><th>Example</th><th>Partner it needs</th></tr>
+            <tr><td><b>Early, direct</b></td><td>EN+: in Europe since 2016, NL &amp; DE</td><td>Installers, local operators</td></tr>
+            <tr><td><b>Own subsidiaries</b></td><td>Autel: NL, UK, DE, FR, IT</td><td>Operators, distributors per country</td></tr>
+            <tr><td><b>Supplier to incumbents</b></td><td>Sinexcel: BP supplier list, ABB, Schneider</td><td>Large energy and equipment groups</td></tr>
+            <tr><td><b>Through an existing channel</b></td><td>Sungrow: 9 EU offices via solar</td><td>Existing solar / inverter partners</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="art-cap"><b>Why it mattered:</b> a global trading house needed to know where to enter and with whom. The map turned a crowded market into a short list of routes and partners.</div>
+    </div>
+    <div class="pf-facts">
+      <div><span>Context</span>Strategy consulting, for a global trading house</div>
+      <div><span>What I did</span>Market intelligence and partner mapping across Europe</div>
+      <div><span>Result</span>3 ecosystem layers · 4 entry models · partner short list</div>
+    </div>
+    <div class="pf-team"><div><i>For your team:</i> I can map a new market, its entry routes and the partners worth talking to.</div><a href="nev-europe.html">Full case →</a></div>
+    <div class="pf-also">Also: <a href="cs-consumer-study.html">Japan–China consumer study</a>, reading two markets through ~25,000 consumers.</div>
+  </div>
+
+  <!-- 02 -->
+  <div class="pf-move" id="m2">
+    <div class="pf-num">02</div>
+    <div class="pf-kicker">Win the partner</div>
+    <h2>Win the right partner, against the competition</h2>
+    <div class="pf-jd">In a sales JD: <b>"develop the distributor network" · "win new partners"</b></div>
+    <div class="art">
+      <div class="art-bar"><span><b>Output</b> · The bid on one page</span><span>Japan → China</span></div>
+      <div class="art-slide">
+        <div class="art-h">One proposal that answered the brand's problem, page by page</div>
+        <div class="art-sub">Exclusive distribution for a Japanese consumer brand, three bidders</div>
+        <div class="bid1">
+          <div class="pain"><span>The brand's problem</span><ul><li>Share fell from <b>~26% to ~16%</b></li><li>Several distributors <b>fought on price</b></li><li>Wanted <b>one partner</b> for all of China</li></ul></div>
+          <div class="ans"><span>Our answer</span><ul><li>Market, competitor and regulatory scan</li><li>Route to market: <b>one exclusive distributor</b></li><li><b>One price system</b> with a floor</li><li><b>3-year P&amp;L</b> in two scenarios</li><li>Negotiated with the brand's leadership, <b>in Japanese</b></li></ul></div>
+          <div class="res"><span>Result</span><div class="big">Exclusive mandate</div>over <b>2 agencies</b>, 6 months into the role, then onboarding to the <b>first sell-in</b></div>
+        </div>
+      </div>
+      <div class="art-cap"><b>Why it mattered:</b> the agencies offered reach. We offered control of price and brand, which was what the brand was afraid of losing.</div>
+    </div>
+    <div class="pf-facts">
+      <div><span>Context</span>Leading e-commerce group, Shanghai</div>
+      <div><span>What I did</span>Project lead on the bid, proposal to negotiation</div>
+      <div><span>Result</span>Long-term exclusive mandate won</div>
+    </div>
+    <div class="pf-team"><div><i>For your team:</i> I build the commercial case for a new partner, negotiate it and take it to the first order.</div><a href="cs-kam-entry.html">Full case →</a></div>
+  </div>
+
+  <!-- 03 -->
+  <div class="pf-move" id="m3">
+    <div class="pf-num">03</div>
+    <div class="pf-kicker">Make it pay</div>
+    <h2>Make the deal pay, for both sides</h2>
+    <div class="pf-jd">In a sales JD: <b>"negotiate terms" · "pricing" · "margin"</b></div>
+    <div class="art-grid">
+      <div class="art">
+        <div class="art-bar"><span><b>Output</b> · Channel price system</span><span>Price control</span></div>
+        <div class="art-slide">
+          <div class="art-h">One price system for every channel, with a floor no one can cross</div>
+          <div class="art-sub">Three price tiers instead of each distributor setting its own price</div>
+          <div class="ladder">
+            <div class="lk"><b>Everyday</b>most of the year</div>
+            <div class="lb"><div class="lf" style="width:100%;background:var(--navy)">Reference price</div></div>
+            <div class="lk"><b>A-event</b>platform campaigns</div>
+            <div class="lb"><div class="lf" style="width:86%;background:var(--accent)">Controlled discount</div></div>
+            <div class="lk"><b>S-event</b>major sales days</div>
+            <div class="lb"><div class="lf" style="width:74%;background:#8a9466">Deepest, pre-agreed</div></div>
+          </div>
+          <div class="floor">Price floor: no channel, reseller or event goes below it</div>
+          <div class="steps">
+            <div class="step"><span>Step 1</span>Stop the price war: one system, one floor</div>
+            <div class="step"><span>Step 2</span>Raise the price in two steps, checked against competitors</div>
+          </div>
+        </div>
+      </div>
+      <div class="art">
+        <div class="art-bar"><span><b>Output</b> · 3-year P&amp;L</span><span>The numbers</span></div>
+        <div class="art-slide">
+          <div class="art-h">Where every unit of retail price goes, for both sides</div>
+          <div class="art-sub">Three years, two scenarios (proportions illustrative, figures not disclosed)</div>
+          <div class="wf">
+            <div class="wf-col"><div class="wf-bar" style="height:100%;background:var(--navy)"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:38%;background:#c8a27a;bottom:62%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:9%;background:#d9c1a4;bottom:53%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:8%;background:#d9c1a4;bottom:45%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:7%;background:#d9c1a4;bottom:38%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:12%;background:#d9c1a4;bottom:26%"></div></div>
+            <div class="wf-col"><div class="wf-bar" style="height:26%;background:var(--accent)"></div></div>
+          </div>
+          <div class="wf-lbls"><div>Retail price</div><div>Purchase price to the brand</div><div>Freight &amp; logistics</div><div>Platform &amp; payment fees</div><div>Cross-border tax</div><div>Promotion</div><div>Partner margin</div></div>
+          <div class="scen"><div><span>Scenario A</span>Base: current channels, steady price</div><div><span>Scenario B</span>Growth: new channels, price raised in two steps</div></div>
+        </div>
+        <div class="art-cap"><b>Why it mattered:</b> when the brand asked for a higher purchase price than planned, the model was on the table. We re-cut it together and found a level that worked for both sides.</div>
+      </div>
+    </div>
+    <div class="pf-team"><div><i>For your team:</i> I protect the price and the margin, and I can show a partner exactly what a deal earns them.</div><a href="cs-kam-entry.html">Full case →</a></div>
+  </div>
+
+  <!-- 04 -->
+  <div class="pf-move" id="m4">
+    <div class="pf-num">04</div>
+    <div class="pf-kicker">Launch</div>
+    <h2>Launch through the channel, without price conflicts</h2>
+    <div class="pf-jd">In a sales JD: <b>"support partners on the ground" · "product launches" · "sales training"</b></div>
+    <div class="art">
+      <div class="art-bar"><span><b>Output</b> · Standard launch process</span><span>Medical devices</span></div>
+      <div class="art-slide">
+        <div class="art-h">One launch process with decision gates, for every channel</div>
+        <div class="art-sub">For a medical-device maker launching new blood-pressure monitors (simplified)</div>
+        <div class="before">
+          <div><span>Before</span>Online and offline launched separately: different line-ups, long lead times, <b>price conflicts</b></div>
+          <div><span>After</span>One shared line-up, clear proposal and approval rules, <b>one process for all channels</b></div>
+        </div>
+        <div class="gates">
+          <div class="gate-s"><span>1</span><b>Propose</b>Product, line-up, price</div>
+          <div class="gate-d"><i></i></div>
+          <div class="gate-s"><span>2</span><b>Prepare</b>Channel plan, dealers, sales training</div>
+          <div class="gate-d"><i></i></div>
+          <div class="gate-s"><span>3</span><b>Launch</b>Online and offline together</div>
+          <div class="gate-d"><i></i></div>
+          <div class="gate-s"><span>4</span><b>Review</b>KPIs for strategic products</div>
+        </div>
+        <div class="gates-key"><span><i></i>Decision gate: go / no-go before the next step</span><span>Built on interviews with department leaders + a market-leader benchmark</span></div>
+      </div>
+      <div class="art-cap"><b>Why it mattered:</b> in devices, the dealer, the price and the training decide whether a product sells. The process put all three in one place.</div>
+    </div>
+    <div class="pf-facts">
+      <div><span>Context</span>Strategy consulting, medical-device maker in China</div>
+      <div><span>What I did</span>Project lead: diagnosis, benchmark, process design</div>
+      <div><span>Result</span>Adopted by the client, follow-on project awarded</div>
+    </div>
+    <div class="pf-team"><div><i>For your team:</i> I connect product, sales and partners in one launch, so new products reach the market faster.</div><a href="cs-device-launch.html">Full case →</a></div>
+    <div class="pf-also">Also: <a href="cs-pap.html">Respiratory devices review</a> (after-sales as the bottleneck) · New sales channel: a 20+ step operating model with three approval gates.</div>
+  </div>
+
+  <!-- 05 -->
+  <div class="pf-move" id="m5">
+    <div class="pf-num">05</div>
+    <div class="pf-kicker">Run &amp; grow</div>
+    <h2>Run the partnerships, and grow them with margin</h2>
+    <div class="pf-jd">In a sales JD: <b>"sales planning" · "forecasts" · "reporting" · "grow existing partners"</b></div>
+    <div class="art">
+      <div class="art-bar"><span><b>Output</b> · Partner tiering + review table</span><span>8 brand partners</span></div>
+      <div class="art-slide">
+        <div class="art-h">Rank partners by revenue and profit, then check each tier at its own rhythm</div>
+        <div class="art-sub">Left: 8 partners by revenue &amp; profit potential × relationship, ranked A / B / C by GMV, gross profit and GP rate (simplified). Right: the review table (illustrative rows)</div>
+        <div class="run">
+          <div class="q2">
+            <div class="ax ay">Revenue &amp; profit potential →</div>
+            <div class="qd mid"><b>Build the relationship</b>Build trust, grow share step by step</div>
+            <div class="qd hi"><b>Grow together</b>Rank A · weekly check of ads, sales and stock</div>
+            <div class="qd"><b>Serve efficiently</b>Summary numbers only</div>
+            <div class="qd mid"><b>Keep and maintain</b>Protect the base</div>
+            <div class="ax axx">Relationship depth →</div>
+          </div>
+          <div>
+            <table class="tbl">
+              <tr><th>Partner</th><th>Revenue</th><th>Margin</th><th>Note</th></tr>
+              <tr><td>Brand A</td><td><span class="dot"><i style="width:85%"></i></span></td><td><span class="dot"><i style="width:70%"></i></span></td><td>On plan</td></tr>
+              <tr><td>Brand B</td><td><span class="dot"><i style="width:92%"></i></span></td><td><span class="dot warn"><i style="width:35%"></i></span></td><td><b>Revenue up, margin down</b></td></tr>
+              <tr><td>Brand C</td><td><span class="dot"><i style="width:60%"></i></span></td><td><span class="dot"><i style="width:62%"></i></span></td><td>Promotion next month</td></tr>
+              <tr><td>…</td><td colspan="3" style="color:var(--muted)">8 brands · Rank A checked weekly (ads, sales, stock) · smaller brands by summary</td></tr>
+            </table>
+            <div class="fix"><b>Found:</b> price gaps between channels were eating the margin. <b>Fixed:</b> price guardrails, promotion caps, and a new KPI: revenue <i>plus</i> margin by product group.</div>
+          </div>
+        </div>
+      </div>
+      <div class="art-cap"><b>Why it mattered:</b> sales and the brands had looked at different numbers. One table made the margin visible to both, and the teams aligned.</div>
+    </div>
+    <div class="pf-facts">
+      <div><span>Context</span>Leading e-commerce group, 8 Japanese brands in China</div>
+      <div><span>What I did</span>Plans with brand HQs, weekly and monthly reviews</div>
+      <div><span>Result</span><b>132%</b> of GMV and gross-profit targets</div>
+    </div>
+    <div class="pf-team"><div><i>For your team:</i> I rank partners by revenue and profit, give each tier the right attention, and keep long-term relationships while hitting the numbers.</div><a href="projects.html">Read more →</a></div>
+  </div>
+
+  <!-- NEXT -->
+  <div class="pf-move" id="m6">
+    <div class="pf-num">→</div>
+    <div class="pf-kicker">What I'd do for you</div>
+    <h2>Your first 90 days, if I opened a new market for you</h2>
+    <div class="pf-jd">The same five steps, applied to a new market</div>
+    <div class="art">
+      <div class="art-bar"><span><b>Plan</b> · First 90 days</span><span>Choose · build · grow</span></div>
+      <div class="art-slide">
+        <div class="d90">
+          <div><span>Days 1–30</span><b>Learn</b><ul><li>Products and training at HQ</li><li>Current partners, sellers and prices</li><li>Market facts: demand, rules, competitors</li></ul></div>
+          <div><span>Days 31–60</span><b>Choose</b><ul><li>Market priority and partner short list</li><li>Trade fairs and first visits</li><li>Proposal with price system and P&amp;L</li></ul></div>
+          <div><span>Days 61–90</span><b>Start</b><ul><li>First partner signed or in negotiation</li><li>Joint plan with targets</li><li>Monthly review: one table</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="pf-team"><div><i>Let's talk:</i> I work in English, Mandarin and Japanese, with German B2, and I'm happy to travel.</div><a href="contact.html">Contact →</a></div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="fcopy">© 2026 Dan Xu</div>
+  <div class="foot-links"><a href="mailto:xudankyotann@gmail.com">Email</a><a href="https://www.linkedin.com/in/xudankyoni/" target="_blank">LinkedIn</a><a href="https://kyoni.substack.com" target="_blank">Substack · Lifewriting</a><a href="journey.html">My Journey</a></div>
+  <button class="ftop" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</button>
+</footer>
+</body>
+</html>
