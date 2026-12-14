@@ -208,7 +208,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 .sw-tool-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:.5rem}
 .sw-tool p{font-size:14px;color:#4a4640;line-height:1.8}
 @media(max-width:760px){.wf{font-size:12px;padding:.45rem .8rem}.sw-item{grid-template-columns:1fr!important;gap:.6rem!important}.sw-left{display:flex;align-items:center;gap:.8rem}.sw-bar{margin-top:0;width:20px;height:2px}.sw-bottom{flex-wrap:wrap;gap:.8rem}}
-.pf-feature{display:block;margin:1.4rem 0 1.6rem;padding:1.3rem 1.5rem;border:1px solid rgba(94,107,47,.25);border-radius:12px;background:rgba(94,107,47,.06);text-decoration:none;color:var(--ink);transition:border-color .18s}.pf-feature:hover{border-color:var(--accent)}.pf-f-k{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}.pf-feature b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;margin-bottom:.4rem}.pf-f-d{display:block;font-size:.88rem;line-height:1.55;color:#444;margin-bottom:.6rem}.pf-f-cta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.ch{display:flex;gap:1.2rem;align-items:baseline;padding:2.6rem 0 .4rem;border-bottom:1px solid rgba(94,107,47,.18)}.ch>span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);white-space:nowrap;min-width:60px}.ch b{display:block;font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--ink);margin-bottom:.25rem}.ch div{font-size:.9rem;color:#555;padding-bottom:.9rem}@media(max-width:760px){.ch{flex-direction:column;gap:.3rem}}
 </style>
 </head>
 <body>
@@ -226,26 +226,52 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 
 <div class="page-head">
   <h2>Work</h2>
-  <p>Ten pieces of work from consulting, e-commerce and B2B SaaS, grouped by what they prove. Pick the capability you are hiring for, then open any piece for the full story.</p>
-  <a class="pf-feature" href="sales-portfolio.html">
-    <span class="pf-f-k">Start here · Sales &amp; Business Development</span>
-    <b>How I open a new market, in five moves</b>
-    <span class="pf-f-d">Map the market → win the partner → make it pay → launch through the channel → run and grow the partnerships. One page, with the real work behind each step.</span>
-    <span class="pf-f-cta">View the portfolio <i class="ti ti-arrow-right"></i></span>
-  </a>
-  <div class="wf-bar" role="tablist">
-    <button class="wf on" data-f="all">All</button>
-    <button class="wf" data-f="bd">Partnerships &amp; Business Development</button>
-    <button class="wf" data-f="gtm">Market Entry &amp; Go-to-Market</button>
-    <button class="wf" data-f="plan">Strategy &amp; Business Planning</button>
-  </div>
+  <p>My work, in the order I open and grow a market: map it, win the partner, launch through the channel, run the partnerships, and plan the business behind it.</p>
 </div>
 
 <div class="work-sec">
   <div class="sw-list">
 
-    <div class="sw-item" data-cat="bd gtm" onclick="location.href='cs-kam-entry.html'">
+    <div class="ch"><span>Chapter 01</span><div><b>Map the market</b>Read a new market, its rules and the partners worth talking to</div></div>
+
+    <div class="sw-item" data-cat="gtm bd" onclick="location.href='nev-europe.html'">
       <div class="sw-left"><div class="sw-num">01</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
+        <h3 class="sw-title">Asian EV Makers Entering Europe: Market &amp; Partner Map</h3>
+        <p class="sw-desc">Market intelligence and partnership mapping for a global trading house: how EV makers, charging operators and equipment suppliers enter Europe, across three ecosystem layers and four entry models.</p>
+        <p class="sw-team"><b>For your team:</b> I can map a new market, its entry routes and the partners worth talking to.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>3</strong><span>Ecosystem layers</span></div>
+            <div class="sw-fact"><strong>4</strong><span>Entry models</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="gtm plan" onclick="location.href='cs-consumer-study.html'">
+      <div class="sw-left"><div class="sw-num">02</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">Japan–China Consumer Study: One Brand, Two Markets</h3>
+        <p class="sw-desc">For a Japanese skincare brand: designed a two-stage online survey of about 25,000 consumers in Japan and China, analysed how they search, buy and see the brand, and wrote a global brand direction with a strategy for each market.</p>
+        <p class="sw-team"><b>For your team:</b> I turn customer voice into a clear brand, product and channel plan for each market.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>~25,000</strong><span>Respondents</span></div>
+            <div class="sw-fact"><strong>2</strong><span>Markets</span></div>
+          </div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ch"><span>Chapter 02</span><div><b>Win the partner and make it pay</b>Win against competitors, and set a price that works for both sides</div></div>
+
+    <div class="sw-item" data-cat="bd gtm" onclick="location.href='cs-kam-entry.html'">
+      <div class="sw-left"><div class="sw-num">03</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Partnerships &amp; BD</span><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">Exclusive Distributor Win: Consumer Brand Market Entry</h3>
@@ -261,25 +287,27 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="sw-item" data-cat="bd" onclick="od(0)">
-      <div class="sw-left"><div class="sw-num">02</div><div class="sw-bar"></div></div>
+    <div class="ch"><span>Chapter 03</span><div><b>Launch through the channel</b>One price and one process across every channel</div></div>
+
+    <div class="sw-item" data-cat="gtm" onclick="location.href='cs-device-launch.html'">
+      <div class="sw-left"><div class="sw-num">04</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-caps"><span>Partnerships &amp; BD</span></div>
-        <h3 class="sw-title">Partner Portfolio: 8 Brands, Tiered and Grown Together</h3>
-        <p class="sw-desc">Main contact for 8 consumer brands: a 2×2 of revenue &amp; profit potential against relationship depth, Rank A brands checked weekly (ads, sales, stock), and growth proposals for each partner.</p>
-        <p class="sw-team"><b>For your team:</b> I manage partners differently by potential, and keep long-term relationships while hitting the numbers.</p>
+        <div class="sw-caps"><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">Medical Device Launch: One Go-to-Market Process</h3>
+        <p class="sw-desc">Online and offline teams launched products separately, with long lead times and price conflicts. Interviewed department leaders, benchmarked a market leader, and designed a standard launch process with decision gates.</p>
+        <p class="sw-team"><b>For your team:</b> I connect product, sales and marketing in one launch process.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>8</strong><span>Brand partners</span></div>
-            <div class="sw-fact"><strong>132%</strong><span>GMV &amp; GP target</span></div>
+            <div class="sw-fact"><strong>Gates</strong><span>Decision process</span></div>
+            <div class="sw-fact"><strong>Adopted</strong><span>By the client</span></div>
           </div>
-          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
 
     <div class="sw-item" data-cat="gtm bd" onclick="od(1)">
-      <div class="sw-left"><div class="sw-num">03</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">05</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
         <h3 class="sw-title">New Sales Channel: From Business Case to Launch</h3>
@@ -291,40 +319,6 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
             <div class="sw-fact"><strong>~20%</strong><span>Sales up in pilot</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sw-item" data-cat="plan" onclick="od(2)">
-      <div class="sw-left"><div class="sw-num">04</div><div class="sw-bar"></div></div>
-      <div class="sw-right">
-        <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
-        <h3 class="sw-title">Planning Rhythm: Forecasts, KPI Tree &amp; Monthly Variance Reviews</h3>
-        <p class="sw-desc">Set one- and three-year plans and budgets with brand headquarters, tracked forecasts against stock and delivery lead times, and found why revenue grew while margin fell, then fixed it with pricing guardrails.</p>
-        <p class="sw-team"><b>For your team:</b> I build a planning rhythm people trust, and I turn variances into actions.</p>
-        <div class="sw-bottom">
-          <div class="sw-facts">
-            <div class="sw-fact"><strong>1 + 3</strong><span>Year plans</span></div>
-            <div class="sw-fact"><strong>Monthly</strong><span>Variance review</span></div>
-          </div>
-          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sw-item" data-cat="plan gtm" onclick="location.href='cs-cosmetics-steering.html'">
-      <div class="sw-left"><div class="sw-num">05</div><div class="sw-bar"></div></div>
-      <div class="sw-right">
-        <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
-        <h3 class="sw-title">Beauty Portfolio: Mid-Term Plan &amp; Growth Priorities</h3>
-        <p class="sw-desc">Two executive steering cycles for a global personal care manufacturer: market data by price segment, category and channel, strategic options, and portfolio, channel and resource priorities for the investment plan.</p>
-        <p class="sw-team"><b>For your team:</b> I turn market data into clear growth priorities that leadership can decide on.</p>
-        <div class="sw-bottom">
-          <div class="sw-facts">
-            <div class="sw-fact"><strong>2×</strong><span>Steering cycles</span></div>
-            <div class="sw-fact"><strong>Leadership</strong><span>Decision pack</span></div>
-          </div>
-          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
@@ -346,17 +340,55 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="sw-item" data-cat="gtm" onclick="location.href='cs-device-launch.html'">
+    <div class="ch"><span>Chapter 04</span><div><b>Run and grow the partnerships</b>Manage partners by their potential, and grow them with margin</div></div>
+
+    <div class="sw-item" data-cat="bd" onclick="od(0)">
       <div class="sw-left"><div class="sw-num">07</div><div class="sw-bar"></div></div>
       <div class="sw-right">
-        <div class="sw-caps"><span>Market Entry &amp; GTM</span></div>
-        <h3 class="sw-title">Medical Device Launch: One Go-to-Market Process</h3>
-        <p class="sw-desc">Online and offline teams launched products separately, with long lead times and price conflicts. Interviewed department leaders, benchmarked a market leader, and designed a standard launch process with decision gates.</p>
-        <p class="sw-team"><b>For your team:</b> I connect product, sales and marketing in one launch process.</p>
+        <div class="sw-caps"><span>Partnerships &amp; BD</span></div>
+        <h3 class="sw-title">Partner Portfolio: 8 Brands, Tiered and Grown Together</h3>
+        <p class="sw-desc">Main contact for 8 consumer brands: a 2×2 of revenue &amp; profit potential against relationship depth, Rank A brands checked weekly (ads, sales, stock), and growth proposals for each partner.</p>
+        <p class="sw-team"><b>For your team:</b> I manage partners differently by potential, and keep long-term relationships while hitting the numbers.</p>
         <div class="sw-bottom">
           <div class="sw-facts">
-            <div class="sw-fact"><strong>Gates</strong><span>Decision process</span></div>
-            <div class="sw-fact"><strong>Adopted</strong><span>By the client</span></div>
+            <div class="sw-fact"><strong>8</strong><span>Brand partners</span></div>
+            <div class="sw-fact"><strong>132%</strong><span>GMV &amp; GP target</span></div>
+          </div>
+          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ch"><span>Chapter 05</span><div><b>Plan and steer the business</b>Forecasts, KPIs and mid-term plans that management can act on</div></div>
+
+    <div class="sw-item" data-cat="plan" onclick="od(2)">
+      <div class="sw-left"><div class="sw-num">08</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
+        <h3 class="sw-title">Planning Rhythm: Forecasts, KPI Tree &amp; Monthly Variance Reviews</h3>
+        <p class="sw-desc">Set one- and three-year plans and budgets with brand headquarters, tracked forecasts against stock and delivery lead times, and found why revenue grew while margin fell, then fixed it with pricing guardrails.</p>
+        <p class="sw-team"><b>For your team:</b> I build a planning rhythm people trust, and I turn variances into actions.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>1 + 3</strong><span>Year plans</span></div>
+            <div class="sw-fact"><strong>Monthly</strong><span>Variance review</span></div>
+          </div>
+          <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sw-item" data-cat="plan gtm" onclick="location.href='cs-cosmetics-steering.html'">
+      <div class="sw-left"><div class="sw-num">09</div><div class="sw-bar"></div></div>
+      <div class="sw-right">
+        <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
+        <h3 class="sw-title">Beauty Portfolio: Mid-Term Plan &amp; Growth Priorities</h3>
+        <p class="sw-desc">Two executive steering cycles for a global personal care manufacturer: market data by price segment, category and channel, strategic options, and portfolio, channel and resource priorities for the investment plan.</p>
+        <p class="sw-team"><b>For your team:</b> I turn market data into clear growth priorities that leadership can decide on.</p>
+        <div class="sw-bottom">
+          <div class="sw-facts">
+            <div class="sw-fact"><strong>2×</strong><span>Steering cycles</span></div>
+            <div class="sw-fact"><strong>Leadership</strong><span>Decision pack</span></div>
           </div>
           <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
@@ -364,7 +396,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="gtm plan" onclick="location.href='npd.html'">
-      <div class="sw-left"><div class="sw-num">08</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">10</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
         <h3 class="sw-title">New Product Programme: From 20+ Concepts to a Launch Range</h3>
@@ -380,25 +412,8 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="sw-item" data-cat="gtm bd" onclick="location.href='nev-europe.html'">
-      <div class="sw-left"><div class="sw-num">09</div><div class="sw-bar"></div></div>
-      <div class="sw-right">
-        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
-        <h3 class="sw-title">Asian EV Makers Entering Europe: Market &amp; Partner Map</h3>
-        <p class="sw-desc">Market intelligence and partnership mapping for a global trading house: how EV makers, charging operators and equipment suppliers enter Europe, across three ecosystem layers and four entry models.</p>
-        <p class="sw-team"><b>For your team:</b> I can map a new market, its entry routes and the partners worth talking to.</p>
-        <div class="sw-bottom">
-          <div class="sw-facts">
-            <div class="sw-fact"><strong>3</strong><span>Ecosystem layers</span></div>
-            <div class="sw-fact"><strong>4</strong><span>Entry models</span></div>
-          </div>
-          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
-        </div>
-      </div>
-    </div>
-
     <div class="sw-item" data-cat="plan gtm" onclick="od(4)">
-      <div class="sw-left"><div class="sw-num">10</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">11</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">B2B SaaS Marketing Analytics: Which Channels Really Sell</h3>
@@ -410,23 +425,6 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
             <div class="sw-fact"><strong>Power BI</strong><span>Dashboards</span></div>
           </div>
           <div class="sw-cta">Read more <i class="ti ti-arrow-right"></i></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sw-item" data-cat="gtm plan" onclick="location.href='cs-consumer-study.html'">
-      <div class="sw-left"><div class="sw-num">11</div><div class="sw-bar"></div></div>
-      <div class="sw-right">
-        <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
-        <h3 class="sw-title">Japan–China Consumer Study: One Brand, Two Markets</h3>
-        <p class="sw-desc">For a Japanese skincare brand: designed a two-stage online survey of about 25,000 consumers in Japan and China, analysed how they search, buy and see the brand, and wrote a global brand direction with a strategy for each market.</p>
-        <p class="sw-team"><b>For your team:</b> I turn customer voice into a clear brand, product and channel plan for each market.</p>
-        <div class="sw-bottom">
-          <div class="sw-facts">
-            <div class="sw-fact"><strong>~25,000</strong><span>Respondents</span></div>
-            <div class="sw-fact"><strong>2</strong><span>Markets</span></div>
-          </div>
-          <div class="sw-cta">Full case study <i class="ti ti-arrow-right"></i></div>
         </div>
       </div>
     </div>
