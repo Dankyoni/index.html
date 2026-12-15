@@ -208,7 +208,9 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 .sw-tool-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:.5rem}
 .sw-tool p{font-size:14px;color:#4a4640;line-height:1.8}
 @media(max-width:760px){.wf{font-size:12px;padding:.45rem .8rem}.sw-item{grid-template-columns:1fr!important;gap:.6rem!important}.sw-left{display:flex;align-items:center;gap:.8rem}.sw-bar{margin-top:0;width:20px;height:2px}.sw-bottom{flex-wrap:wrap;gap:.8rem}}
-.ch{display:flex;gap:1.2rem;align-items:baseline;padding:2.6rem 0 .4rem;border-bottom:1px solid rgba(94,107,47,.18)}.ch>span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);white-space:nowrap;min-width:60px}.ch b{display:block;font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--ink);margin-bottom:.25rem}.ch div{font-size:.9rem;color:#555;padding-bottom:.9rem}@media(max-width:760px){.ch{flex-direction:column;gap:.3rem}}
+.ch{display:flex;gap:1.8rem;align-items:center;padding:1.8rem 2rem;margin:4rem 0 1rem;background:#ecebe0;border-left:5px solid var(--accent);border-radius:2px;scroll-margin-top:76px}.ch>span{display:flex;flex-direction:column;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);white-space:nowrap;min-width:92px;padding-right:1.6rem;border-right:1px solid rgba(94,107,47,.3)}.ch>span strong{font-family:var(--serif);font-weight:400;font-size:3.6rem;line-height:1;letter-spacing:0;color:var(--ink);margin-top:.35rem}.ch b{display:block;font-family:var(--serif);font-weight:400;font-size:2.1rem;line-height:1.15;color:var(--ink);margin-bottom:.4rem}.ch div{font-size:.95rem;color:#4a4a4a}
+.toc{margin-top:2.6rem;max-width:860px;border-top:1px solid var(--ink)}.toc-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);padding:.9rem 0 .3rem}.toc a{display:flex;align-items:baseline;gap:1.1rem;padding:.85rem 0;border-bottom:1px solid var(--border);color:var(--ink);text-decoration:none}.toc a:hover b{color:var(--accent)}.toc i{font-style:normal;font-family:var(--serif);font-size:1.5rem;color:var(--accent);min-width:2.2rem}.toc span{display:flex;flex-direction:column}.toc b{font-family:var(--serif);font-weight:400;font-size:1.25rem;transition:color .15s}.toc em{font-style:normal;font-size:.85rem;color:#666;margin-top:.15rem}.toc u{flex:1;border-bottom:1px dotted #bbb;text-decoration:none;align-self:center;min-width:1rem}.toc small{font-size:.8rem;color:#777;white-space:nowrap}
+@media(max-width:760px){.ch{flex-direction:column;align-items:flex-start;gap:.4rem;padding:1.3rem 1.2rem;margin-top:3rem}.ch>span{flex-direction:row;align-items:baseline;gap:.6rem;padding-right:0;border-right:none}.ch>span strong{font-size:2.4rem}.ch b{font-size:1.6rem}.toc u{display:none}.toc small{display:none}.toc i{font-size:1.25rem;min-width:1.8rem}}
 </style>
 </head>
 <body>
@@ -227,15 +229,23 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
 <div class="page-head">
   <h2>Work</h2>
   <p>My work, in the order I open and grow a market: map it, win the partner, launch through the channel, run the partnerships, and plan the business behind it.</p>
+  <nav class="toc" aria-label="Chapters">
+    <div class="toc-h">Contents</div>
+    <a href="#ch1"><i>01</i><span><b>Map the market</b><em>Read a new market, its rules and the partners worth talking to</em></span></a>
+    <a href="#ch2"><i>02</i><span><b>Win the partner and make it pay</b><em>Win against competitors, and set a price that works for both sides</em></span></a>
+    <a href="#ch3"><i>03</i><span><b>Launch through the channel</b><em>One price and one process across every channel</em></span></a>
+    <a href="#ch4"><i>04</i><span><b>Run and grow the partnerships</b><em>Manage partners by their potential, and grow them with margin</em></span></a>
+    <a href="#ch5"><i>05</i><span><b>Plan and steer the business</b><em>Forecasts, KPIs and mid-term plans that management can act on</em></span></a>
+  </nav>
 </div>
 
 <div class="work-sec">
   <div class="sw-list">
 
-    <div class="ch"><span>Chapter 01</span><div><b>Map the market</b>Read a new market, its rules and the partners worth talking to</div></div>
+    <div class="ch" id="ch1"><span>Chapter<strong>01</strong></span><div><b>Map the market</b>Read a new market, its rules and the partners worth talking to</div></div>
 
     <div class="sw-item" data-cat="gtm bd" onclick="location.href='nev-europe.html'">
-      <div class="sw-left"><div class="sw-num">01</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">1.1</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
         <h3 class="sw-title">Asian EV Makers Entering Europe: Market &amp; Partner Map</h3>
@@ -252,7 +262,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="gtm plan" onclick="location.href='cs-consumer-study.html'">
-      <div class="sw-left"><div class="sw-num">02</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">1.2</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
         <h3 class="sw-title">Japan–China Consumer Study: One Brand, Two Markets</h3>
@@ -268,10 +278,10 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="ch"><span>Chapter 02</span><div><b>Win the partner and make it pay</b>Win against competitors, and set a price that works for both sides</div></div>
+    <div class="ch" id="ch2"><span>Chapter<strong>02</strong></span><div><b>Win the partner and make it pay</b>Win against competitors, and set a price that works for both sides</div></div>
 
     <div class="sw-item" data-cat="bd gtm" onclick="location.href='cs-kam-entry.html'">
-      <div class="sw-left"><div class="sw-num">03</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">2.1</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Partnerships &amp; BD</span><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">Exclusive Distributor Win: Consumer Brand Market Entry</h3>
@@ -287,10 +297,10 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="ch"><span>Chapter 03</span><div><b>Launch through the channel</b>One price and one process across every channel</div></div>
+    <div class="ch" id="ch3"><span>Chapter<strong>03</strong></span><div><b>Launch through the channel</b>One price and one process across every channel</div></div>
 
     <div class="sw-item" data-cat="gtm" onclick="location.href='cs-device-launch.html'">
-      <div class="sw-left"><div class="sw-num">04</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">3.1</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">Medical Device Launch: One Go-to-Market Process</h3>
@@ -307,7 +317,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="gtm bd" onclick="od(1)">
-      <div class="sw-left"><div class="sw-num">05</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">3.2</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Partnerships &amp; BD</span></div>
         <h3 class="sw-title">New Sales Channel: From Business Case to Launch</h3>
@@ -324,7 +334,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="plan" onclick="location.href='cs-pap.html'">
-      <div class="sw-left"><div class="sw-num">06</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">3.3</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
         <h3 class="sw-title">Home Medical Device: Mid-Term Plan Review</h3>
@@ -340,10 +350,10 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="ch"><span>Chapter 04</span><div><b>Run and grow the partnerships</b>Manage partners by their potential, and grow them with margin</div></div>
+    <div class="ch" id="ch4"><span>Chapter<strong>04</strong></span><div><b>Run and grow the partnerships</b>Manage partners by their potential, and grow them with margin</div></div>
 
     <div class="sw-item" data-cat="bd" onclick="od(0)">
-      <div class="sw-left"><div class="sw-num">07</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">4.1</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Partnerships &amp; BD</span></div>
         <h3 class="sw-title">Partner Portfolio: 8 Brands, Tiered and Grown Together</h3>
@@ -359,10 +369,10 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
       </div>
     </div>
 
-    <div class="ch"><span>Chapter 05</span><div><b>Plan and steer the business</b>Forecasts, KPIs and mid-term plans that management can act on</div></div>
+    <div class="ch" id="ch5"><span>Chapter<strong>05</strong></span><div><b>Plan and steer the business</b>Forecasts, KPIs and mid-term plans that management can act on</div></div>
 
     <div class="sw-item" data-cat="plan" onclick="od(2)">
-      <div class="sw-left"><div class="sw-num">08</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">5.1</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Strategy &amp; Planning</span></div>
         <h3 class="sw-title">Planning Rhythm: Forecasts, KPI Tree &amp; Monthly Variance Reviews</h3>
@@ -379,7 +389,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="plan gtm" onclick="location.href='cs-cosmetics-steering.html'">
-      <div class="sw-left"><div class="sw-num">09</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">5.2</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">Beauty Portfolio: Mid-Term Plan &amp; Growth Priorities</h3>
@@ -396,7 +406,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="gtm plan" onclick="location.href='npd.html'">
-      <div class="sw-left"><div class="sw-num">10</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">5.3</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Market Entry &amp; GTM</span><span>Strategy &amp; Planning</span></div>
         <h3 class="sw-title">New Product Programme: From 20+ Concepts to a Launch Range</h3>
@@ -413,7 +423,7 @@ body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--
     </div>
 
     <div class="sw-item" data-cat="plan gtm" onclick="od(4)">
-      <div class="sw-left"><div class="sw-num">11</div><div class="sw-bar"></div></div>
+      <div class="sw-left"><div class="sw-num">5.4</div><div class="sw-bar"></div></div>
       <div class="sw-right">
         <div class="sw-caps"><span>Strategy &amp; Planning</span><span>Market Entry &amp; GTM</span></div>
         <h3 class="sw-title">B2B SaaS Marketing Analytics: Which Channels Really Sell</h3>
