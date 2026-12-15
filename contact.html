@@ -281,6 +281,9 @@ body :where(table,.cs-table,.sit-grid,.situation,.callout,.cs-disclaimer,.tag,.a
 body :where(.cs-disclaimer){border-color:rgba(94,107,47,.25)!important;background:rgba(94,107,47,.05)!important}
 body :where(hr){border-color:rgba(94,107,47,.15)}
 body a:where(:not(.tab):not(.btn1):not(.btn2):not(.btn):not(.logo)){color:var(--olive)}
+/* layout audit fixes (12-15) */
+.ci-val{overflow-wrap:anywhere}
+@media(max-width:760px){.cwrap{grid-template-columns:1fr!important;gap:2rem!important;padding:2.5rem 1.4rem 3rem!important}}
 </style>
 </head>
 <body>

@@ -253,3 +253,11 @@ header{position:sticky;top:0;height:56px;background:rgba(255,255,255,.88);backdr
 .pt-b{display:flex;height:24px;border-radius:3px;overflow:hidden}
 .pt-b i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:600;color:#222}
 @media(max-width:700px){.fn2,.fn-k{grid-template-columns:1fr}.pt-r{grid-template-columns:80px 1fr;font-size:11.5px}}
+/* layout audit fixes (12-15) */
+.ctx-row{grid-template-columns:132px 1fr!important}
+.ctx-key{padding:.9rem 1rem!important;white-space:nowrap}
+.flow-desc{overflow-wrap:break-word;hyphens:auto}
+.ci-val{overflow-wrap:anywhere}
+@media(max-width:640px){.ctx-row{grid-template-columns:1fr!important}.ctx-key{border-right:none!important;border-bottom:1px solid var(--border);padding:.55rem 1rem!important}.opt-table{min-width:0!important}}
+@media(max-width:760px){.cwrap{grid-template-columns:1fr!important;gap:2rem!important;padding:2.5rem 1.4rem 3rem!important}}
+@media(max-width:960px){.pm .gb{display:none}.pm.mx th:nth-child(6),.pm.mx td:nth-child(6){display:none}}
