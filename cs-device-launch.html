@@ -313,8 +313,10 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 .mx-q div{padding:.15rem 0}
 .mx-q.hot{background:#f1f3e8;border-color:var(--accent)}
 .mx-q.hot .mx-t{color:var(--accent)}
-.flow{display:grid;grid-template-columns:120px 1fr;gap:0;border:1px solid var(--border)}
-.flow-k{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:.8rem .7rem;background:var(--tag);border-bottom:1px solid var(--border);line-height:1.4}
+.flow{display:grid;grid-template-columns:minmax(140px,max-content) 1fr;gap:0;border:1px solid var(--border)}
+.flow-k{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:.8rem .7rem;background:var(--tag);border-bottom:1px solid var(--border);line-height:1.4;display:flex;align-items:center;justify-content:center;text-align:center}
+.flow-k{white-space:nowrap;padding-left:1.2rem;padding-right:1.2rem}
+@media(max-width:760px){.flow-k{justify-content:flex-start;text-align:left;white-space:normal}}
 .flow-v{display:flex;align-items:stretch;flex-wrap:wrap;gap:.35rem;padding:.7rem .8rem;border-bottom:1px solid var(--border)}
 .flow-k:nth-last-child(2),.flow-v:last-child{border-bottom:none}
 .fs{font-size:11.5px;padding:.45rem .6rem;border:1px solid var(--border);background:#fff;line-height:1.35;flex:1 1 96px}
