@@ -312,3 +312,17 @@ header{position:sticky;top:0;height:56px;background:rgba(255,255,255,.88);backdr
 .ox-st{display:grid;grid-template-columns:22px 1fr;gap:.45rem;align-items:start;font-size:12.5px;line-height:1.45;color:#333;margin-bottom:.6rem}
 .ox-st i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700}
 .ox-st i.ok{background:#2f3a12;color:#fff}.ox-st i.mid{background:#e7e5d8;color:#5e6b2f}.ox-st i.no{background:#f3e3dc;color:#a0442a}
+/* aroma one-pager: horizontal rows (12-16) */
+.oxr{border:1px solid rgba(94,107,47,.15);border-radius:10px;overflow:hidden}
+.oxr-r{display:grid;grid-template-columns:130px 1fr;border-bottom:1px solid rgba(94,107,47,.12)}
+.oxr-r:last-child{border-bottom:none}
+.oxr-k{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tag,#efede6);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);padding:.8rem .6rem}
+.oxr-v{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.9rem 1.8rem;padding:.9rem 1.1rem}
+.oxr-v .ox-g{flex:1 1 160px;min-width:0}
+.oxr-v .ox-l{margin-top:0}
+.oxr-v .ox-st{flex:1 1 200px;margin:0}
+.oxr-v .ox-tier{margin-bottom:.3rem}
+@media(max-width:700px){.oxr-r{grid-template-columns:1fr}.oxr-k{justify-content:flex-start;padding:.5rem .9rem}}
+.oxr-v{display:grid!important;grid-template-columns:var(--c,1fr 1fr 1fr);gap:1rem 1.4rem}
+.oxr-v .ox-st{align-items:start}
+@media(max-width:700px){.oxr-v{grid-template-columns:1fr!important}}
