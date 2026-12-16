@@ -364,6 +364,15 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 .bid-name{display:inline;font-size:.9rem!important}
 .bid-status{margin-top:.15rem!important;font-size:10px!important}
 .bid-col.loser .bid-name{color:#8f8f8a!important}.bid-col.loser .bid-status{color:#a5a5a0!important}.bid-col.winner .bid-status{color:#c9d4a0!important}
+.bridge{border:1px solid var(--border);border-radius:12px;background:#fff;padding:1.1rem 1.2rem;margin:1.6rem 0}
+.br-top{display:grid;grid-template-columns:1fr auto 1.15fr auto 1fr;gap:.5rem;align-items:stretch;margin-bottom:.9rem}
+.br-top .ops-link{align-self:center}
+.bridge .ops-flow{align-items:stretch}.bridge .ops-flow i{align-self:center}
+.br-sub{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:.2rem 0 .45rem}
+.br-sup{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:.7rem}
+.br-sup div{border:1px dashed var(--border);border-radius:10px;padding:.5rem .7rem;font-size:.74rem;color:#555;line-height:1.4}
+.br-sup span{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#888;margin-bottom:.15rem}
+@media(max-width:640px){.br-top{grid-template-columns:1fr}.br-sup{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="about-theme.css">
 </head>
@@ -429,15 +438,20 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
       </div>
     </div>
 
-    <!-- TEAM -->
-    <div class="team-map">
-      <div class="tm-h">The bid team · about 7 people</div>
-      <div class="tm-grid">
-        <div class="tm-c"><span>Project owners</span><b>My manager &amp; the CEO</b>Direction and final sign-off</div>
-        <div class="tm-c me"><span>Project lead</span><b>Me</b>Proposal, P&amp;L model, negotiation with the brand in Japanese</div>
-        <div class="tm-c"><span>Business management</span><b>Legal &amp; finance</b>Contract terms and financial detail</div>
-        <div class="tm-c"><span>Channel sales</span><b>Sales by channel</b>Checked that the P&amp;L assumptions were realistic for each channel</div>
+    <!-- MY ROLE: BRIDGE -->
+    <div class="bridge">
+      <div class="mini-h"><span>My role · bid team of about 7</span>The bridge between the brand in Tokyo and the market in&nbsp;China</div>
+      <div class="br-top">
+        <div class="ops-n"><span>Tokyo</span><b>The brand's headquarters</b>Brand direction, product, approvals</div>
+        <div class="ops-link">⇄<small>weekly sync</small></div>
+        <div class="ops-n me"><span>Project lead</span><b>Me</b>Proposal, P&amp;L model, negotiation with the brand in Japanese</div>
+        <div class="ops-link">⇄<small>one plan</small></div>
+        <div class="ops-n"><span>Shanghai</span><b>Our China market teams</b>Marketing, sales by channel, operations</div>
       </div>
+      <div class="br-sub">Inside the China market: one business chain</div>
+      <div class="ops-flow"><div><b>Brand</b>build trust in the name</div><i>→</i><div><b>Marketing</b>creators, content, CRM</div><i>→</i><div><b>Sales</b>one price, every channel</div><i>→</i><div><b>Operations</b>stock and logistics</div></div>
+      <div class="br-sup"><div><span>Owners</span>My manager &amp; the CEO · direction and final sign-off</div><div><span>Support</span>Legal &amp; finance · contract terms and financial detail</div></div>
+      <div class="mk-c">Every two weeks: sales, price and stock per channel, plus counterfeits and grey market, in one report to the brand.</div>
     </div>
 
     <!-- 3-way bid visual -->
@@ -514,17 +528,6 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
         </div>
         <div class="art-cap"><b>Why it mattered:</b> the brand saw one partner growing the whole market step by step, not one more distributor chasing short-term sales.</div>
       </div>
-      <div class="mini">
-        <div class="mini-h"><span>How it runs</span>One team between the brand and the market</div>
-        <div class="ops">
-          <div class="ops-n"><span>Tokyo</span><b>The brand's headquarters</b>Brand direction, product, approvals</div>
-          <div class="ops-link">⇄<small>weekly sync<br>regular report</small></div>
-          <div class="ops-n me"><span>Shanghai</span><b>Our market team</b>Stores, marketing, channel control</div>
-        </div>
-        <div class="ops-flow"><div><b>Brand</b>build trust in the name</div><i>→</i><div><b>Marketing</b>creators, content, CRM</div><i>→</i><div><b>Sales</b>one price, every channel</div></div>
-        <div class="mk-c">Every two weeks: sales, price and stock checked for each channel, plus counterfeits and grey market, in one report to the brand.</div>
-      </div>
-
       <div class="art">
         <div class="art-bar"><span><b>Page 3</b> · Price &amp; 3-year P&amp;L</span><span>Make it pay</span></div>
         <div class="art-slide">
