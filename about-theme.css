@@ -403,3 +403,18 @@ header{position:sticky;top:0;height:56px;background:rgba(255,255,255,.88);backdr
 .dv-body>:first-child>:first-child,.dv-body>:first-child>:first-child>:first-child{margin-top:0!important}
 .dv-body>:last-child>:last-child,.dv-body>:last-child>:last-child>:last-child{margin-bottom:0!important}
 @media(max-width:700px){.swl{display:flex!important;flex-direction:column;min-width:0;background:none;gap:.4rem}.swl .sh{display:none}.swl .st{margin:0}.swl .st::after{content:attr(data-lane);margin-left:auto;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);white-space:nowrap;padding-left:.5rem}.swl .st.hi::after{color:#dfe3cc}}
+/* ===== unified type scale 12-16 (one size per level) ===== */
+:root{--fs-h1:2.6rem;--fs-h2:1.55rem;--fs-h3:1.15rem;--fs-box:.95rem;--fs-body:15px;--fs-sec:13px;--fs-note:12px;--fs-lab:11.5px}
+.cs-hero h1,.npd-hero h1{font-size:var(--fs-h1)!important}
+.cs-section h2,.npd-section h2,.team-block h3{font-size:var(--fs-h2)!important}
+.dv-body .art-h,.dv-body .mini-h{font-family:'Playfair Display',serif!important;font-size:var(--fs-h3)!important;font-weight:400!important}
+.dv-body :is(.fw-title,.co-h,.mx-t,.ch-title,.arch-name,.eco-node-title,.bench-title,.finding-title,.sgm-h,.priority-title,.fn-h,.flow-title,.jtitle,.gap-title,h4,.cb-h){font-family:'Playfair Display',serif!important;font-size:var(--fs-box)!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important}
+.bridge,.cs-why,.npd-tagline,.team-block li,.cs-section>p:not(.dv-note),.npd-section>p:not(.dv-note){font-size:var(--fs-body)!important}
+.ctx-val,.insight-box,.dv-body :is(td,li,p,.art-intro,.ch-sub,.jsub,.arch-row,.flow-desc,.fw-sub,.eco-node-players,.bench-val,.gap-desc,.priority-items,.outcome-desc,.diag-c,.dm-t,.st-b,.st-x,.pb-c,.ops-n,.mk-c,.mb-k,.st,.dt-mid,.trn span:not(.trn-h),.sup div,.op-dd div,.sgm-i li,.sgm-m p,.ox-l,.cat-pill):not(.pm-n):not(.n):not(.art-sub):not(.dv-note){font-size:var(--fs-sec)!important}
+.pm-n,.dv-body p.n,.art-sub,.dv-note,.cs-meta-item,.bar-note,.dv-body td small{font-size:var(--fs-note)!important}
+.cs-section-label,.npd-section-label,.sec-label,.ctx-key,.dv-body th,.pq-h,.ch-num,.jnum,.arch-label,.gap-cat,.op-h,.priority-label,.fw-num,.eco-node-num,.finding-tag,.bench-tag,.swl .sh,.trn-h,.cs-eyebrow,.npd-eyebrow{font-size:var(--fs-lab)!important}
+@media(max-width:760px){:root{--fs-h1:1.9rem;--fs-h2:1.35rem}}
+.pm.mx td,.pm.mx th{padding-left:.3rem!important;padding-right:.3rem!important}
+.pm.mx .pr{font-size:11px!important;white-space:nowrap}
+.dv-body .flow-desc{overflow-wrap:normal;hyphens:none}
+.cs-section-label,.npd-section-label,.sec-label{text-transform:uppercase!important;letter-spacing:.06em!important}
