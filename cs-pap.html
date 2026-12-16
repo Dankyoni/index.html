@@ -337,12 +337,12 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
       <div class="ch-block active">
         <div class="ch-num">Chapter 01</div>
         <div class="ch-title">Market Data Analysis</div>
-        <div class="ch-sub">Overall market sizing · Tmall online market · Brand GMV concentration · Price band distribution · Consumer purchase journey</div>
+        <div class="ch-sub">Market size · Tmall sales · brand share · price bands · buying routes</div>
       </div>
       <div class="ch-block">
         <div class="ch-num">Chapter 02</div>
         <div class="ch-title">Leading Company Study</div>
-        <div class="ch-sub">3-brand competitive deep dive · Channel architecture · P&L & margin logic · KPI design · Distribution model · Service & after-sales · Client implications</div>
+        <div class="ch-sub">Three leaders: channels · margins · KPIs · distributors · service</div>
       </div>
     </div>
     </div></div>
@@ -370,18 +370,9 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
     <div class="insight-box">The ¥3–5k band is a third of all sales — <strong>the main fight between domestic challengers and the foreign leader.</strong></div>
 
     <!-- Consumer journey insight -->
-    <p style="font-size:13px;color:#444;line-height:1.9;margin:1.2rem 0 .6rem"><strong>Consumer Purchase Routes — Two Distinct Paths</strong></p>
-    <div class="journey-flow">
-      <div class="jnode active">
-        <div class="jnum">Route 01 · ~80%</div>
-        <div class="jtitle">Hospital Diagnosis</div>
-        <div class="jsub">Patient diagnosed with OSA by physician → doctor recommends PAP → patient purchases near-hospital retail or searches online for the recommended brand</div>
-      </div>
-      <div class="jnode">
-        <div class="jnum">Route 02 · ~20%</div>
-        <div class="jtitle">Market Discovery</div>
-        <div class="jsub">Consumer searches online for snoring solutions → discovers PAP category → researches brands via SNS (Redbook, Zhihu) → selects from top-visibility brands in-platform</div>
-      </div>
+    <div class="rt"><div class="pq-h">How patients buy</div>
+      <div class="rt-bar"><div style="flex:80"><b>~80%</b>&nbsp;Doctor first</div><div style="flex:20"><b>~20%</b>&nbsp;Self-search</div></div>
+      <div class="rt-l"><div>Diagnosed → doctor recommends PAP → buys near the hospital or searches that brand online</div><div>Searches snoring online → reads social reviews → picks a visible brand</div></div>
     </div>
     </div></div>
   </div>
@@ -393,91 +384,81 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 
     <p class="bridge">Then the leaders. I picked three brands, one for each way of winning, and looked past their sales at how they run channels, KPIs, distributors and service.</p>
 
-    <div class="dv"><div class="dv-bar"><span><b>Page 3</b> · Leading companies</span><span>Three ways to win</span></div><div class="dv-body">
-    <div class="arch-grid">
-      <div class="arch-card">
-        <div class="arch-head premium">
-          <div class="arch-label">Archetype A</div>
-          <div class="arch-name">Premium Foreign Specialist</div>
-        </div>
-        <div class="arch-body">
-          <div class="arch-row highlight">High-end brand equity built via hospital physician relationships</div>
-          <div class="arch-row">EC used primarily for traffic acquisition on entry-level APAP; high-margin BiPAP protected exclusively offline</div>
-          <div class="arch-row">Separate EC legal entity with dedicated pre-sales consultation (8–10 specialists) — brand education before purchase is the core conversion lever</div>
-          <div class="arch-row">Distributor profit protection as strategic priority: online channel kept minimal to protect offline margins; distributor KPIs include service capability and inventory management</div>
-          <div class="arch-row highlight">Post-purchase: 7-day intensive follow-up to overcome return window — "adherence" as the core retention metric</div>
-        </div>
-      </div>
-      <div class="arch-card">
-        <div class="arch-head ec-native">
-          <div class="arch-label">Archetype B</div>
-          <div class="arch-name">Domestic EC-Native Challenger</div>
-        </div>
-        <div class="arch-body">
-          <div class="arch-row highlight">EC-first build: heavy early-stage traffic investment to acquire market share rapidly</div>
-          <div class="arch-row">Full price-range lineup across APAP and BiPAP, supported by respiratory therapy as a dedicated company business unit</div>
-          <div class="arch-row">KPI priority: GMV and growth rate above margin — Sell-In to distributors as primary accountability metric</div>
-          <div class="arch-row">Consequence: price management historically weak — Sell-In pressure leads to inventory overload, triggering grey-market outflows</div>
-          <div class="arch-row highlight">Hospital channel attempted post-COVID but exited as product spec gaps became evident against clinical requirements</div>
-        </div>
-      </div>
-      <div class="arch-card">
-        <div class="arch-head value">
-          <div class="arch-label">Archetype C</div>
-          <div class="arch-name">Value Offline Specialist</div>
-        </div>
-        <div class="arch-body">
-          <div class="arch-row highlight">Low-price positioning enabled by OEM cost structure — strong production cost management</div>
-          <div class="arch-row">Offline-first distribution: exclusive distributor model with Sell-Out KPIs built into distributor agreements — tracks inventory turnover, not just Sell-In</div>
-          <div class="arch-row">Distributor profit protection: specific SKUs assigned exclusively to offline channel, preventing online undercutting</div>
-          <div class="arch-row">Hospital channel built systematically via physician education and dedicated service engineering at distributor level</div>
-          <div class="arch-row highlight">Channel management discipline as the core competency — not brand or product</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="insight-box accent">Brand trust and channel profit are linked: brands that break price discipline to chase volume lose both physician trust and distributor commitment.</div>
+    <div class="dv"><div class="dv-bar"><span><b>Page 3</b> · Leading companies</span><span>Positioning map</span></div><div class="dv-body">
+    <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.6rem">Three leaders, three ways to win</div>
+    <div class="pmap"><svg viewBox="0 0 900 470" role="img" aria-label="Positioning map: price level against channel focus">
+      <defs><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8a80"/></marker></defs>
+      <line class="ax" x1="40" y1="245" x2="862" y2="245" marker-end="url(#pa)"/>
+      <line class="ax" x1="450" y1="458" x2="450" y2="22" marker-end="url(#pa)"/>
+      <g class="el"><text x="450" y="14" text-anchor="middle">High-end</text><text x="450" y="470" text-anchor="middle" dy="-2"></text><text x="40" y="232">Multi-channel</text><text x="862" y="232" text-anchor="end">Online-focused</text><text x="442" y="236" text-anchor="end" class="t">RMB 2,500</text><text x="462" y="456">Low-end</text></g>
+      <circle class="b a" cx="358" cy="118" r="70"/><text class="bn" x="358" y="112" text-anchor="middle">A</text><text class="bp" x="358" y="134" text-anchor="middle">RMB 8,022</text>
+      <circle class="b" cx="615" cy="170" r="45"/><text class="bn" x="615" y="164" text-anchor="middle">B</text><text class="bp" x="615" y="186" text-anchor="middle">RMB 2,809</text>
+      <circle class="b" cx="150" cy="345" r="56"/><text class="bn" x="150" y="339" text-anchor="middle">C</text><text class="bp" x="150" y="361" text-anchor="middle">RMB 2,473</text>
+      <rect class="gb" x="610" y="305" width="200" height="80" rx="8"/><text class="gt" x="710" y="350" text-anchor="middle">Local all-round makers</text>
+      <g class="co"><rect x="40" y="40" width="240" height="96" rx="8"/><text x="54" y="66" class="h">A · Premium specialist</text><text x="54" y="90">Doctor education builds trust</text><text x="54" y="112">Strict prices protect partners</text></g>
+      <g class="co"><rect x="672" y="40" width="216" height="96" rx="8"/><text x="686" y="66" class="h">B · Domestic EC challenger</text><text x="686" y="90">Full range, low to high</text><text x="686" y="112">EC-first push for share</text></g>
+      <g class="co"><rect x="222" y="300" width="212" height="96" rx="8"/><text x="236" y="326" class="h">C · Value specialist</text><text x="236" y="350">Low price, cost control</text><text x="236" y="372">Distributors as partners</text></g>
+    </svg></div>
+    <p class="pm-n">Bubble size = Tmall sales, Jun 2022 – Jul 2024. Price = average Tmall selling price.</p>
+    <div class="pm-wrap"><table class="pm sw">
+      <thead><tr><th></th><th>Why it wins</th><th>Where it is weak</th></tr></thead>
+      <tbody>
+      <tr><td><b>A</b></td><td>Strong product and brand · doctors recommend it in hospitals</td><td>High price puts off general consumers</td></tr>
+      <tr><td><b>B</b></td><td>Trusted national medical brand · wide range · heavy early EC spend</td><td>~20% above C on price · prices slipped in the volume push</td></tr>
+      <tr><td><b>C</b></td><td>Low OEM cost · exclusive models and sell-out KPIs for distributors</td><td>–</td></tr>
+      </tbody></table></div>
     </div></div>
 
-    <p class="bridge">Then deeper into how the leaders run their channel: distributors, launches, price and training.</p>
+    
+<p class="bridge">Then deeper into how the leaders run their channel: distributors, launches, price and training.</p>
 
-    <div class="dv"><div class="dv-bar"><span><b>Page 4</b> · Distributor management</span><span>Archetype A</span></div><div class="dv-body">
+    <div class="dv"><div class="dv-bar"><span><b>Page 4</b> · Distributor management</span><span>Leader A</span></div><div class="dv-body">
     <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.8rem">Push stock through the channel, not just into it</div>
-    <div class="big"><div><b>~170</b>distributors (~70 online, ~100 offline)</div><div><b>90 days</b>target channel stock, recalculated on a rolling basis</div><div><b>Few online</b>online distributors kept minimal to protect offline margin</div></div>
-    <div class="pq">
-      <div class="pq-box"><div class="pq-h">Three tiers</div>
-        <div class="tier"><div>2–3 national service distributors</div><div>~20 distribution distributors</div><div>Small and mid-size distributors</div></div>
-        Each rank orders on the platform at its own price.</div>
-      <div class="pq-box"><div class="pq-h">How it is managed</div><ul>
-        <li>Orders + days to sell through → stock in the channel</li>
-        <li>Too much stock → joint selling, events, more exposure</li>
-        <li><b>Distributor KPIs:</b> order size, target and key-product achievement, number of engineers, yearly training pass rate</li>
-        <li>Moved away from one general distributor in 2021: the brand had too little control</li></ul></div>
+    <div class="dtree-wrap">
+      <div class="dtree">
+        <div class="dt-top">Brand A</div>
+        <div class="dt-row">
+          <div class="dt-ec"><b>EC distributors</b><span>2–3 national, kept apart from offline</span></div>
+          <div class="dt-off"><b>Offline distributors</b>
+            <div class="dt-3"><div><i>~70</i>service</div><div><i>~20</i>distribution</div><div><i>~100</i>small &amp; mid</div></div>
+          </div>
+        </div>
+        <div class="dt-mid">Hospital-side retail · general retail</div>
+        <div class="dt-top dt-bot">Patients</div>
+      </div>
+      <ul class="dt-notes">
+        <li><b>Channel stock</b> = orders + days to sell through · target ~90 days</li>
+        <li><b>Too much stock</b> → joint selling, events, more exposure</li>
+        <li><b>KPIs:</b> order size, key-product targets, engineers, training pass rate</li>
+        <li><b>Few online partners</b> to protect offline margin</li>
+      </ul>
     </div>
     </div></div>
 
-    <div class="dv"><div class="dv-bar"><span><b>Page 5</b> · Launch &amp; distributor education</span><span>Archetype A</span></div><div class="dv-body">
+    <div class="dv"><div class="dv-bar"><span><b>Page 5</b> · Launch &amp; distributor education</span><span>Leader A</span></div><div class="dv-body">
     <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.8rem">Every new product goes through the distributors' training first</div>
-    <div class="np">
-      <div><small>Global HQ</small>R&amp;D</div><i>→</i>
-      <div><small>Product team</small>Registration, materials, price</div><i>→</i>
-      <div><small>Marketing</small>Promotion, congress &amp; education plan</div><i>→</i>
-      <div><small>Sales</small>Sales plan by channel</div><i>→</i>
-      <div class="hi"><small>Before launch</small>Staff + distributor education</div><i>→</i>
-      <div><small>Go</small>Launch</div>
-    </div>
-    <div class="pq-h">Ongoing support for distributors · one lead per region</div>
-    <div class="sup">
-      <div><b>Doctor education</b>Joint hospital visits on request</div>
-      <div><b>Sales support</b>New stores, online guidance, demo units</div>
-      <div><b>Events</b>Medical congresses and consumer campaigns</div>
-      <div><b>Display</b>Store layout and branded corners</div>
-      <div><b>Training</b>New-product and day-to-day sales training</div>
-      <div><b>Service</b>Online after-sales cases passed to distributor engineers</div>
-    </div>
+    <div class="swl-wrap"><div class="swl">
+      <div class="sh">Global HQ</div><div class="sh">Product</div><div class="sh">Marketing</div><div class="sh">Sales</div>
+      <div class="st" data-lane="HQ" style="grid-column:1;grid-row:2"><i>1</i>R&amp;D</div>
+      <div class="st" data-lane="Product" style="grid-column:2;grid-row:2"><i>2</i>Registration</div>
+      <div class="st" data-lane="Product" style="grid-column:2;grid-row:3"><i>3</i>Price + materials</div>
+      <div class="st" data-lane="Marketing" style="grid-column:3;grid-row:3"><i>4</i>Promotion plan</div>
+      <div class="st" data-lane="Sales" style="grid-column:4;grid-row:3"><i>5</i>Launch plan: online APAP, offline BiPAP</div>
+      <div class="st" data-lane="Marketing" style="grid-column:3;grid-row:4"><i>6</i>Education &amp; congress plan</div>
+      <div class="st hi" data-lane="Sales" style="grid-column:4;grid-row:4"><i>7</i>Staff + distributor training</div>
+      <div class="st" data-lane="Sales" style="grid-column:4;grid-row:5"><i>8</i>Sales start</div>
+    </div></div>
+    <div class="pm-wrap" style="margin-top:1.2rem"><table class="pm sw">
+      <thead><tr><th>Support</th><th>Ongoing, with one lead per region</th></tr></thead>
+      <tbody>
+      <tr><td><b>Sales</b></td><td>Joint doctor visits · new stores · demo units</td></tr>
+      <tr><td><b>PR</b></td><td>Congress and consumer events · branded store corners</td></tr>
+      <tr><td><b>Service</b></td><td>Product training · online after-sales cases to distributor engineers</td></tr>
+      </tbody></table></div>
     </div></div>
 
-    <div class="dv"><div class="dv-bar"><span><b>Page 6</b> · Price structure</span><span>Archetype B</span></div><div class="dv-body">
+    
+<div class="dv"><div class="dv-bar"><span><b>Page 6</b> · Price structure</span><span>Leader B</span></div><div class="dv-body">
     <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.2rem">About a quarter of the retail price is left as margin online</div>
     <div style="font-size:12px;color:var(--muted);margin-bottom:.9rem">Direct online sales · index, retail price = 100 · before returns and staff cost</div>
     <div class="wf-pair">
@@ -493,22 +474,18 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
     </table>
     </div></div>
 
-    <div class="dv"><div class="dv-bar"><span><b>Page 7</b> · Training &amp; store network</span><span>Archetype B</span></div><div class="dv-body">
-    <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.8rem">Trainers in every region, and 1,000 partner stores</div>
-    <div class="pq">
-      <div class="pq-box"><div class="pq-h">Training system</div><ul>
-        <li>Training team separate from marketing; <b>one training lead per region</b></li>
-        <li><b>Daily:</b> sales staff visit stores with a phone app, log training, train store staff</li>
-        <li><b>Monthly:</b> group training for large key accounts</li>
-        <li><b>Live-stream</b> training from flagship stores</li>
-        <li>Linked to sales staff <b>KPIs</b></li></ul></div>
-      <div class="pq-box"><div class="pq-h">Support for ~1,000 partner stores</div><ul>
-        <li>Co-branded store signage</li>
-        <li>Dedicated corner and display stand</li>
-        <li>Product training by experienced trainers</li>
-        <li>Brand-only events in store</li></ul>
-        <div style="margin-top:.5rem;color:var(--muted);font-size:12px">About half of the medical devices sold in these stores are the brand's own.</div></div>
-    </div>
+    <div class="dv"><div class="dv-bar"><span><b>Page 7</b> · Store network &amp; training</span><span>Leader B</span></div><div class="dv-body">
+    <div class="art-h" style="font-family:var(--serif);font-size:1.15rem;margin-bottom:.8rem">13 own stores build the brand, 1,000 partner stores reach every town</div>
+    <div class="pm-wrap"><table class="pm sw st2">
+      <thead><tr><th></th><th>Own stores</th><th>Partner stores</th></tr></thead>
+      <tbody>
+      <tr><td><b>Number</b></td><td class="big2">13</td><td class="big2">~1,000</td></tr>
+      <tr><td><b>Cities</b></td><td>Tier 1–2</td><td>Tier 3–4</td></tr>
+      <tr><td><b>Where</b></td><td>Next to top hospitals</td><td>Next to busy hospitals</td></tr>
+      <tr><td><b>Sells</b></td><td>All brand categories</td><td>~Half of devices are the brand's · branded corner</td></tr>
+      <tr><td><b>Purpose</b></td><td>Try, buy, service → brand image</td><td>From cities down to every town</td></tr>
+      </tbody></table></div>
+    <div class="trn"><span class="trn-h">Training</span><span>Separate from marketing</span><span>1 trainer per region</span><span>Daily store visits via app</span><span>Monthly key-account sessions</span><span>Live-stream</span><span>Tied to sales KPIs</span></div>
     </div></div>
 
   </div>

@@ -250,13 +250,13 @@ a.hcta{text-decoration:none}
 /* Priority */
 .priority-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--border);margin:1.2rem 0}
 .priority-card{padding:1.4rem;background:var(--white)}
-.priority-card.dark{background:#2a1a0e;color:var(--white)}
+.priority-card.dark{background:#3a4228;color:var(--white)}
 .priority-label{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.5rem;color:var(--muted)}
-.priority-card.dark .priority-label{color:#888}
+.priority-card.dark .priority-label{color:rgba(255,255,255,.6)}
 .priority-title{font-size:14px;font-weight:500;margin-bottom:.6rem}
 .priority-card.dark .priority-title{color:var(--white)}
 .priority-items{font-size:12px;color:var(--muted);line-height:1.85}
-.priority-card.dark .priority-items{color:#bbb}
+.priority-card.dark .priority-items{color:rgba(255,255,255,.8)}
 
 /* Outcome numbers */
 .outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin:1.2rem 0}
@@ -507,31 +507,14 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 
     <p class="bridge">Then one page per category. Aroma, the top priority, as an example:</p>
     <div class="dv"><div class="dv-bar"><span><b>Page 3</b> · Category one-pager: aroma</span><span>Market · rivals · consumers · client → direction</span></div><div class="dv-body">
-    <div class="oxr">
-      <div class="oxr-r"><div class="oxr-k">Market</div><div class="oxr-v" style="--c:1fr 1.1fr 1fr">
-        <div class="ox-g"><div class="ox-kpi"><b>RMB 3.3bn</b><span class="ox-up">+15% a year</span></div><div class="ox-s">Tmall sales</div></div>
-        <div class="ox-g"><div class="ox-l">Avg price, RMB</div>
-          <div class="ox-bar"><span>Candles</span><i style="width:100%"></i><em>146</em></div>
-          <div class="ox-bar"><span>Reed sticks</span><i style="width:47%"></i><em>69</em></div>
-          <div class="ox-bar"><span>Oils</span><i style="width:27%"></i><em>40</em></div></div>
-        <div class="ox-g"><div class="ox-l">Drivers</div><div class="ox-tags"><span>Better homes</span><span>Quality of life</span><span>Small self-rewards</span></div></div>
-      </div></div>
-      <div class="oxr-r"><div class="oxr-k">Competitors</div><div class="oxr-v" style="--c:1.3fr 1fr">
-        <div class="ox-g"><div class="ox-l">Price tiers</div><div class="ox-tier"><b class="hi">Premium</b>Own scents · candles · oil + stone</div><div class="ox-tier"><b>Mass</b>Reed sticks around RMB 50</div></div>
-        <div class="ox-g"><div class="ox-l">Winning stories</div><div class="ox-tags"><span>Eastern scent</span><span>Gift box</span><span>Minimalism</span><span>Hotel scent</span></div></div>
-      </div></div>
-      <div class="oxr-r"><div class="oxr-k">Consumers</div><div class="oxr-v" style="--c:1.15fr 1fr 1fr 1fr">
-        <div class="ox-g"><div class="ox-l">Top scents</div><ol class="ox-rank"><li>Floral</li><li>Tea</li><li>Wood</li><li>Hotel / perfume</li></ol></div>
-        <div class="ox-g"><div class="ox-l">Top formats</div><ol class="ox-rank"><li>Sticks</li><li>Candles</li><li>Oil + stone</li></ol></div>
-        <div class="ox-g"><div class="ox-l">Rooms</div><div class="ox-tags"><span>Bedroom</span><span>Car</span><span>Toilet</span><span>Closet</span></div></div>
-        <div class="ox-g"><div class="ox-l">They want</div><div class="ox-tags"><span>Long-lasting</span><span>Décor</span><span>Better sleep</span></div></div>
-      </div></div>
-      <div class="oxr-r"><div class="oxr-k">Client today</div><div class="oxr-v" style="--c:1fr 1fr 1fr">
-        <div class="ox-st"><i class="ok">✓</i>Premium aroma line is its store best‑seller</div>
-        <div class="ox-st"><i class="mid">◐</i>Floral scents, sticks and stands only</div>
-        <div class="ox-st"><i class="no">✕</i>Little PR on scent technology or décor</div>
-      </div></div>
-    </div>
+    <div class="pm-wrap"><table class="pm oxt">
+<thead><tr><th>Market</th><th>Competitors</th><th>Consumers</th><th>Client today</th></tr></thead>
+<tbody><tr>
+<td><ul><li><b>RMB 3.3bn</b> Tmall sales</li><li><b>+15%</b> a year</li><li>Avg price: candles <b>146</b>, reed sticks <b>69</b>, oils <b>40</b></li><li>Driven by better homes and small self-rewards</li></ul></td>
+<td><ul><li><b>Premium:</b> own scents, candles, oil + stone</li><li><b>Mass:</b> reed sticks around RMB 50</li><li>Winning stories: Eastern scent, hotel scent, gift box, minimalism</li></ul></td>
+<td><ul><li>Scents: <b>floral</b> › tea › wood › hotel</li><li>Formats: <b>sticks</b> › candles › oil + stone</li><li>Rooms: bedroom, car, toilet, closet</li><li>Want: long-lasting, décor, <b>better sleep</b></li></ul></td>
+<td><ul class="ck"><li class="ok">Premium aroma line is its store best-seller</li><li class="mid">Floral scents, sticks and stands only</li><li class="no">Little PR on scent technology or décor</li></ul></td>
+</tr></tbody></table></div>
     <div class="op-d"><div class="op-h">Direction</div>
       <div class="op-dd"><div><b>① Upgrade the existing line</b>New trending scents · candle and oil + stone formats · premium packaging · RMB 60–100</div><div><b>② New premium line</b>Own forest scent + sleep benefit · new formats · RMB 100–300 · message: air-care expert + premium</div></div>
     </div>
@@ -539,19 +522,35 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 
     <p class="bridge">The brand map showed where the two directions sit against the market.</p>
     <div class="dv"><div class="dv-bar"><span><b>Page 4</b> · Brand map: aroma</span><span>Price × scent type</span></div><div class="dv-body">
-    <div class="bm">
-      <div class="bm-y"><span>Lower price</span><span>Higher price</span></div>
-      <div class="bm-p">
-        <div class="bm-z z1" style="left:8%;top:36%;width:40%;height:30%"><b>② New premium line</b>forest scent + sleep · RMB 100–300</div>
-        <div class="bm-z z2" style="left:50%;top:64%;width:47%;height:33%"><b>① Upgraded existing line</b>trending scents · RMB 60–100</div>
-        <i class="bm-d" style="left:14%;top:8%;--s:34px">745</i><i class="bm-d" style="left:30%;top:10%;--s:40px">668</i><i class="bm-d" style="left:66%;top:14%;--s:44px">577</i>
-        <i class="bm-d" style="left:52%;top:28%;--s:30px">365</i><i class="bm-d" style="left:74%;top:30%;--s:42px">310</i><i class="bm-d" style="left:88%;top:31%;--s:34px">300</i>
-        <i class="bm-d" style="left:60%;top:52%;--s:24px">188</i>
-        <i class="bm-d" style="left:58%;top:85%;--s:44px">63</i><i class="bm-d" style="left:71%;top:86%;--s:38px">60</i><i class="bm-d" style="left:83%;top:84%;--s:42px">62</i><i class="bm-d" style="left:93%;top:90%;--s:28px">36</i>
-      </div>
-      <div></div><div class="bm-x"><span>Niche scents (fewer sales)</span><span>Eastern · forest · perfume · hotel · wood · tea · floral</span><span>Mass scents (more sales)</span></div>
-    </div>
-    <p class="pm-n">Each bubble = a leading brand, labelled with its average price in RMB; size = its Tmall aroma sales. Positions simplified from the original map.</p>
+    <div class="bm2"><svg viewBox="0 0 900 525" role="img" aria-label="Aroma brand map: price against scent type">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8a80"/></marker></defs>
+      <g class="b">
+        <circle cx="278" cy="56" r="27"/><circle cx="349" cy="71" r="27"/><circle cx="284" cy="91" r="27"/>
+        <circle cx="115" cy="153" r="36"/><circle cx="727" cy="176" r="31"/><circle cx="501" cy="244" r="14"/>
+        <circle cx="217" cy="330" r="15"/><circle cx="477" cy="405" r="46"/><circle cx="590" cy="412" r="37"/>
+        <circle cx="722" cy="402" r="8"/><circle cx="679" cy="472" r="30"/>
+      </g>
+      <line class="ax" x1="60" y1="330" x2="866" y2="330" marker-end="url(#ar)"/>
+      <line class="ax" x1="417" y1="505" x2="417" y2="24" marker-end="url(#ar)"/>
+      <g class="tk"><circle cx="417" cy="180" r="4"/><circle cx="417" cy="425" r="4"/></g>
+      <g class="sc"><circle cx="122" cy="330" r="5"/><circle cx="217" cy="330" r="5"/><circle cx="312" cy="330" r="5"/><circle cx="525" cy="330" r="5"/><circle cx="627" cy="330" r="5"/><circle cx="729" cy="330" r="5"/></g>
+      <g class="tl" text-anchor="end"><text x="409" y="176">RMB 300</text><text x="409" y="322">100</text><text x="409" y="421">50</text></g>
+      <g class="sl" text-anchor="middle"><text x="122" y="352">Eastern</text><text x="217" y="352" class="hi">Forest</text><text x="312" y="352">Perfume</text><text x="447" y="352">Hotel</text><text x="525" y="352">Wood</text><text x="627" y="352">Tea</text><text x="729" y="352">Floral</text></g>
+      <g class="el"><text x="417" y="14" text-anchor="middle">Higher price</text><text x="417" y="522" text-anchor="middle">Lower price</text><text x="60" y="398">← Niche scents (fewer sales)</text><text x="866" y="300" text-anchor="end">Mass scents (more sales) →</text></g>
+      <g class="bl" text-anchor="middle">
+        <text x="244" y="52" text-anchor="end">Global luxury ×3</text><text x="244" y="68" text-anchor="end" class="p">RMB 577–745</text>
+        <text x="115" y="104">Local premium</text><text x="115" y="158" class="p">365</text>
+        <text x="727" y="226">Local gift brand</text><text x="727" y="181" class="p">310</text>
+        <text x="522" y="240" text-anchor="start">Global home</text><text x="501" y="248" class="p s">188</text>
+        <text x="217" y="374">Japanese lifestyle · 100</text>
+        <text x="480" y="403">Local aroma</text><text x="480" y="422" class="p">63</text><text x="590" y="410">Local brand</text><text x="590" y="429" class="p">60</text><text x="679" y="470">Value</text><text x="679" y="489" class="p">36</text><text x="736" y="407" text-anchor="start">Japanese · 62</text>
+      </g>
+      <rect class="z" x="140" y="186" width="160" height="128" rx="10"/>
+      <g class="zt"><text x="152" y="210">② New premium</text><text x="152" y="232" class="n">forest scent</text><text x="152" y="252" class="n">+ sleep benefit</text><text x="152" y="272" class="n">RMB 100–300</text></g>
+      <rect class="z f" x="490" y="356" width="285" height="30" rx="8"/>
+      <text class="zt1" x="632" y="376" text-anchor="middle">① Upgrade existing line · RMB 60–100</text>
+    </svg></div>
+    <p class="pm-n">Bubble size = Tmall aroma sales. Labels = brand type and average price in RMB. Redrawn from the original map.</p>
     </div></div>
   </div>
 
@@ -611,7 +610,7 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
       <span class="su">4P Strategic Framing</span>
     </div>
     <div style="margin-top:1.5rem">
-      <a href="contact.html" style="text-decoration:none;display:inline-block;font-family:var(--sans);font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:.65rem 1.5rem;background:var(--ink);color:var(--white)">Work with Dan →</a>
+      <a href="contact.html" class="btn1">Work with Dan →</a>
     </div>
   </div>
 
