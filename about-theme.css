@@ -291,3 +291,24 @@ header{position:sticky;top:0;height:56px;background:rgba(255,255,255,.88);backdr
 @media(max-width:640px){.cb-row{flex-direction:column;align-items:stretch;gap:.4rem}.cb-row>.cb-box{flex:none}.cb-row>.pm-n{max-width:none}}
 .mv td{vertical-align:middle!important}.mv td:first-child{text-align:center}
 .mx th{white-space:nowrap!important;vertical-align:bottom}.mx th small{display:block!important;font-size:10.5px;margin-top:.1rem}
+/* NPD aroma one-pager visuals (12-16) */
+.ox-kpi{display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem}
+.ox-kpi b{font-size:20px;font-weight:600;color:var(--ink);line-height:1.2}
+.ox-up{font-size:10.5px;font-weight:600;color:#fff;background:#5e6b2f;border-radius:999px;padding:.1rem .5rem}
+.ox-s{font-size:11px;color:var(--muted);margin-top:.1rem}
+.ox-l{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:.75rem 0 .35rem}
+.ox-bar{display:grid;grid-template-columns:64px 1fr 24px;align-items:center;gap:.4rem;font-size:11.5px;color:#333;margin-bottom:.25rem}
+.ox-bar i{display:block;height:8px;background:#5e6b2f;border-radius:2px;opacity:.85}
+.ox-bar em{font-style:normal;font-weight:600;text-align:right}
+.ox-tags{display:flex;flex-wrap:wrap;gap:.3rem}
+.ox-tags span{font-size:11px;line-height:1.3;padding:.18rem .5rem;border-radius:999px;background:rgba(94,107,47,.09);color:#3d4520;white-space:nowrap}
+.ox-tier{font-size:12px;line-height:1.45;color:#333;padding:.5rem .6rem;border-radius:6px;background:#f6f5f0;margin-bottom:.35rem}
+.ox-tier b{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#8f9579;border-radius:3px;padding:.05rem .4rem;margin-right:.4rem}
+.ox-tier b.hi{background:#2f3a12}
+.ox-rank{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem;counter-reset:r}
+.ox-rank li{counter-increment:r;font-size:11.5px;display:flex;align-items:center;gap:.25rem;padding:.15rem .5rem .15rem .2rem;border:1px solid rgba(94,107,47,.2);border-radius:999px;background:#fff;white-space:nowrap}
+.ox-rank li::before{content:counter(r);display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;background:#2f3a12;color:#fff;font-size:9.5px;font-weight:600}
+.ox-rank li:nth-child(n+2)::before{background:#8f9579}
+.ox-st{display:grid;grid-template-columns:22px 1fr;gap:.45rem;align-items:start;font-size:12.5px;line-height:1.45;color:#333;margin-bottom:.6rem}
+.ox-st i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700}
+.ox-st i.ok{background:#2f3a12;color:#fff}.ox-st i.mid{background:#e7e5d8;color:#5e6b2f}.ox-st i.no{background:#f3e3dc;color:#a0442a}
