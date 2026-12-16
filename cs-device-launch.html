@@ -384,6 +384,25 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 @media(max-width:700px){.kp,.dm,.tr,.tpl ol{grid-template-columns:1fr}.tr-link{grid-column:1}.lu{grid-template-columns:44px 1fr 1fr}}
 </style>
 <link rel="stylesheet" href="about-theme.css">
+<style>/* p4 follows source deck (12-16) */
+.stk.stk-src{height:320px;gap:0}
+.stk-src .stk-link{width:3.4rem;height:100%;flex:none;overflow:visible}
+.stk-src .stk-link line{stroke:#5E6B2F;stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.stk-src .col{width:128px}
+.stk-src .col div{font-size:11.5px;flex-direction:column}
+.stk-src .pgap{font-size:12px;font-style:italic;color:var(--accent);font-weight:600;text-align:right;margin:0 -.4rem .5rem 0;line-height:1.25}
+.stk-src-l{gap:3.4rem}.stk-src-l div{width:128px}
+@media(max-width:700px){.stk-src .col,.stk-src-l div{width:112px}.stk-src .stk-link{width:2.6rem}.stk-src-l{gap:2.6rem}}
+.stair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;align-items:start;margin-top:.3rem}
+.st.s1{padding-top:3.4rem}.st.s2{padding-top:1.7rem}
+.st-b{border:1px solid #c9cdb4;border-radius:4px;padding:.45rem .5rem;text-align:center;font-size:12px;line-height:1.35}
+.st-b b{display:block;font-size:15px;margin-top:.1rem}
+.s1 .st-b{background:#dfe3cc}.s2 .st-b{background:#eef0e2}.s3 .st-b{background:#fff}
+.st-n{margin:.5rem 0 0;padding-left:1rem;font-size:12px;line-height:1.45}
+.st-n ul{padding-left:.9rem;margin:.15rem 0 0;list-style:'› '}.st-n li{white-space:nowrap}.st-n b{font-size:13px}
+.st-x{margin-top:.9rem;padding:.55rem .7rem;background:var(--bg,#f6f5f1);border-radius:4px;font-size:12px;line-height:1.5}
+@media(max-width:700px){.st-b{font-size:11px;padding:.4rem .3rem}.st-b b{font-size:13.5px}.st-n{font-size:11.5px}.st.s1{padding-top:3rem}.st.s2{padding-top:1.5rem}}
+</style>
 </head>
 <body>
 <header>
@@ -523,20 +542,22 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
           <div class="art-sub">How the market leader builds its online and offline price, with cheaper-built online models (schematic)</div>
           <div class="stk-wrap">
             <div>
-              <div class="stk">
-                <div style="display:flex;flex-direction:column;justify-content:flex-end;height:100%"><div class="gp">Brand gross margin 30–45%</div><div class="col" style="height:66%">
-                  <div style="height:30%;background:#8a8f78;color:#fff">Production</div><div style="height:18%;background:#3a4228;color:#fff">Factory margin</div><div style="height:14%;background:#5E6B2F;color:#fff">Dealers / KA</div><div style="height:14%;background:#c9b48f;color:#222">Sales &amp; admin</div><div style="height:24%;background:#b9bd9f;color:#222">Profit</div></div></div>
-                <div style="display:flex;flex-direction:column;justify-content:flex-end;height:100%"><div class="gp">Brand gross margin 40–55%</div><div class="col" style="height:100%">
-                  <div style="height:24%;background:#8a8f78;color:#fff">Production</div><div style="height:16%;background:#3a4228;color:#fff">Factory margin</div><div style="height:16%;background:#5E6B2F;color:#fff">Dealers / KA</div><div style="height:14%;background:#c9b48f;color:#222">Sales &amp; admin</div><div style="height:30%;background:#b9bd9f;color:#222">Profit</div></div></div>
+              <div class="stk stk-src">
+                <div style="display:flex;flex-direction:column;justify-content:flex-end;height:100%"><div class="pgap">Price gap<br>≈ 1.5×</div><div class="col" style="height:72%"><div style="height:16.3%;background:#8a8f78;color:#fff">Production</div><div style="height:9.3%;background:#3a4228;color:#fff">Factory margin</div><div style="height:28%;background:#5E6B2F;color:#fff"><span>Dealers / KA /</span><span>wholesalers</span></div><div style="height:11.7%;background:#c9b48f;color:#222">Sales &amp; admin</div><div style="height:34.7%;background:#b9bd9f;color:#222"><span>Profit</span><span style="font-weight:500">gross margin</span><span style="font-weight:500;white-space:nowrap">~30–45%</span></div></div></div>
+                <svg class="stk-link" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="28" x2="100" y2="0"/><line x1="0" y1="53" x2="100" y2="36"/><line x1="0" y1="61.4" x2="100" y2="41.5"/><line x1="0" y1="81.6" x2="100" y2="75.7"/><line x1="0" y1="88.3" x2="100" y2="82.5"/></svg>
+                <div style="display:flex;flex-direction:column;justify-content:flex-end;height:100%"><div class="col" style="height:100%"><div style="height:17.5%;background:#8a8f78;color:#fff">Production</div><div style="height:6.8%;background:#3a4228;color:#fff">Factory margin</div><div style="height:34.2%;background:#5E6B2F;color:#fff"><span>Dealers / KA /</span><span>wholesalers</span></div><div style="height:5.5%;background:#c9b48f;color:#222">Sales &amp; admin</div><div style="height:36%;background:#b9bd9f;color:#222"><span>Profit</span><span style="font-weight:500">gross margin</span><span style="font-weight:500;white-space:nowrap">~40–55%</span></div></div></div>
               </div>
-              <div class="stk-l"><div>Online price</div><div>Offline price</div></div>
-              <div style="font-size:12px;color:var(--accent);font-weight:600;margin:.4rem 0 0 .5rem">Price gap ≈ 1.5×</div>
+              <div class="stk-l stk-src-l"><div>Online price</div><div>Offline price</div></div>
             </div>
-            <div class="co"><div class="co-h">Example · a ¥199 offline monitor</div><ul>
-              <li>Price to the dealer: <b>¥95–105</b>. Of each ¥100, about <b>¥45 pays the factory</b> (making the device), and about <b>¥55 is the brand's gross margin</b></li>
-              <li>Dealer's price to the store: <b>≤ ¥135</b></li>
-              <li>Store's margin: about <b>¥40–50</b></li>
-              <li>Online models are built cheaper from the design stage, so even low-price traffic models keep <b>~40%</b> gross margin</li></ul></div>
+            <div class="co"><div class="co-h">Example · a ¥199 offline monitor</div>
+              <div class="stair">
+                <div class="st s1"><div class="st-b">Price to the dealer<b>¥95–105</b></div>
+                  <ul class="st-n"><li>At ¥100:<ul><li>Factory <b>~¥45</b></li><li>Brand <b>~¥55</b></li></ul></li></ul></div>
+                <div class="st s2"><div class="st-b">Dealer's price to the store<b>≤ ¥135</b></div>
+                  <ul class="st-n"><li>Dealer's margin <b>≤ ~¥35</b></li><li>Store's profit <b>~¥40–50</b></li></ul></div>
+                <div class="st s3"><div class="st-b">Retail price<b>¥199</b></div></div>
+              </div>
+              <div class="st-x"><b>Online models are built cheaper</b> from the design stage, so even low-price traffic models keep <b>~40%</b> gross margin.</div></div>
           </div>
         </div>
         <div class="art-cap"><b>Why it mattered:</b> the client's online and offline prices were far apart with no plan behind them. This showed a price gap is fine, as long as the same model isn't sold at two ex-factory prices and every step of the chain still earns its share.</div>
