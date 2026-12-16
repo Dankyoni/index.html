@@ -402,6 +402,31 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 .st-n ul{padding-left:.9rem;margin:.15rem 0 0;list-style:'› '}.st-n li{white-space:nowrap}.st-n b{font-size:13px}
 .st-x{margin-top:.9rem;padding:.55rem .7rem;background:var(--bg,#f6f5f1);border-radius:4px;font-size:12px;line-height:1.5}
 @media(max-width:700px){.st-b{font-size:11px;padding:.4rem .3rem}.st-b b{font-size:13.5px}.st-n{font-size:11.5px}.st.s1{padding-top:3rem}.st.s2{padding-top:1.5rem}}
+.p8{display:grid;grid-template-columns:1.15fr 1fr;gap:1.4rem;align-items:start;margin-top:.6rem}
+.lu2{display:grid;grid-template-columns:34px 1fr;row-gap:.35rem}
+.lu2-ax{position:relative;height:330px;font-size:11px;color:#6b6b60}
+.lu2-ax span{position:absolute;right:6px;transform:translateY(-50%)}.lu2-ax .u{font-size:9.5px;letter-spacing:.04em}
+.lu2-plot{position:relative;height:330px;border-left:1.5px solid #3a4228;border-bottom:1.5px solid #3a4228}
+.lu2-plot .gl{position:absolute;left:0;right:0;border-top:1px dotted #9a9d86;z-index:2}
+.lb{position:absolute;box-sizing:border-box}
+.lb.sh{background:#c9cfb0}.lb.df{background:#e3e6d4;display:flex;align-items:flex-start;justify-content:center;padding-top:.45rem;text-align:center;font-size:11.5px;color:#3a4228;line-height:1.3}
+.lb.bs{background:#eef0e4}.lb.of{background:#dfe3cc}
+.sh-t{position:absolute;left:6%;top:9%;font-size:12px;line-height:1.35;color:#2b3120}.sh-t b{display:block;font-size:13.5px}
+.el{position:absolute;z-index:3;border:1.5px dashed #6b5a3a;border-radius:50%;background:#efe2c8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:11px;line-height:1.2;color:#3b2f1a}
+.el b{font-size:11.5px}.el span{font-size:10px}
+.ci{position:absolute;z-index:3;width:30px;height:30px;margin-left:-0px;border:1.5px dashed #3a4228;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:600;color:#3a4228}
+.ci.new{background:#3a4228;color:#fff;border-style:solid}
+.arr{position:absolute;inset:0;width:100%;height:100%;z-index:2;overflow:visible}
+.arr line{stroke:#3a4228;stroke-width:1.6;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}
+.arr-t{position:absolute;z-index:3;font-size:10.5px;font-style:italic;color:#4a5230;line-height:1.3;text-align:left}
+.lu2-x{display:grid;grid-template-columns:49% 49%;justify-content:space-between}
+.lu2-x span{background:#e6e4dc;text-align:center;font-size:12px;font-weight:600;padding:.3rem 0;color:#333}
+.tpl2{border:1px solid var(--border);border-radius:8px;padding:.8rem .9rem;background:#fff;font-size:12px;line-height:1.45}
+.tpl2 .tpl-h{font-size:11.5px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5rem}
+.tp{background:#f3f4ec;border-radius:4px;padding:.45rem .6rem;margin-bottom:.45rem}.tp b{font-size:12px;color:#2b3120}
+.tp ul{margin:.2rem 0 0;padding-left:1rem}.tp2{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}.tp2 .tp{margin-bottom:.45rem}
+@media(max-width:900px){.p8{grid-template-columns:1fr}}
+@media(max-width:700px){.lu2-ax,.lu2-plot{height:300px}.sh-t{font-size:11px}.sh-t b{font-size:12.5px}.el b{font-size:10.5px}.el span{font-size:9.5px}.arr-t{font-size:9.5px}.tp2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -671,17 +696,31 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
         <div class="art-bar"><span><b>Page 8</b> · Line-up by price band</span><span>Plan the range</span></div>
         <div class="art-slide">
           <div class="art-h">Online and offline decide the range together, band by band</div>
-          <div class="art-sub">Target line-up (simplified) · RMB price bands</div>
-          <div class="lu">
-            <div></div><div class="hd">Online</div><div class="hd">Offline</div>
-            <div class="ax">300–500</div><div class="b sh"><b>Shared models</b>Same product, same price · decided jointly · clear successor when a model is replaced</div>
-            <div class="ax">200–300</div><div class="b df"><b>Online version</b>Different functions</div><div class="b df"><b>Offline version</b>Different functions</div>
-            <div class="ax">&lt; 200</div><div class="b lo"><b>New: traffic model</b>Brings shoppers to the store</div><div class="b lo"><b>New: strategic model</b>Low price, low margin, for share</div>
-          </div>
-          <div class="tpl"><div class="tpl-h">Price proposal template · one per new model</div>
-            <ol><li>Why switch, target, selling points</li><li>Market, sales, share</li><li>Feedback from users and dealers</li><li>Price by region and model vs. competitors</li><li>Margin and dealer rebate, old vs. new</li></ol></div>
+          <div class="art-sub">Target line-up by price band (schematic) · and one price proposal per new model</div>
+          <div class="p8"><div class="lu2">
+            <div class="lu2-ax"><span style="top:9.09%">500</span><span style="top:27.27%">400</span><span style="top:45.45%">300</span><span style="top:63.64%">200</span><span style="top:81.82%">100</span><span class="u" style="top:100%">RMB</span></div>
+            <div class="lu2-plot">
+              <i class="gl" style="top:45.45%"></i><i class="gl" style="top:63.64%"></i><i class="gl" style="top:81.82%"></i>
+              <div class="lb sh" style="left:0%;top:0%;width:100%;height:45.45%"><div class="sh-t"><b>Shared models</b>same product, same price<br>→ decided jointly</div></div>
+              <div class="lb df" style="left:0%;top:45.45%;width:49%;height:18.19%"><span>Differentiated model<br>(different functions)</span></div>
+              <div class="lb bs" style="left:0%;top:63.64%;width:49%;height:36.36%"></div>
+              <div class="lb of" style="left:51%;top:45.45%;width:49%;height:18.19%"></div>
+              <div class="el tr" style="left:6%;top:56.64%;width:37%;height:14%"><b>New: traffic model</b></div>
+              <div class="el st" style="left:63%;top:47.55%;width:36%;height:14%"><b>New: strategic model</b><span>low margin, for share</span></div>
+              <div class="ci old" style="left:52.5%;top:50.05%">Old</div>
+              <div class="ci new" style="left:90.5%;top:10.05%">New</div>
+              <svg class="arr" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="58.5" y1="50.55" x2="90" y2="17.55"/></svg>
+              <div class="arr-t" style="right:27%;top:26%;text-align:right;white-space:nowrap">successor model<br>makes the switch clear</div>
+            </div>
+            <div></div><div class="lu2-x"><span>Online</span><span>Offline</span></div>
+          </div><div class="tpl2"><div class="tpl-h">Price proposal for a new model · one per switch</div>
+            <div class="tp"><b>1 · Basic direction</b><ul><li>Why switch to the new model</li><li>Target customer</li><li>Selling points</li></ul></div>
+            <div class="tp2"><div class="tp"><b>2 · Market and sales</b><ul><li>Market, volume and share trend</li><li>Progress vs. profit target</li></ul></div>
+            <div class="tp"><b>3 · Current-product feedback</b><ul><li>What users want</li><li>What dealers and stores say</li></ul></div></div>
+            <div class="tp"><b>4 · Price proposal</b><ul><li>What changes, old → new</li><li>Price by region and model</li><li>Position vs. current and competitors</li><li>Price over the model life</li><li>Volume forecast after the switch</li></ul></div>
+            <div class="tp"><b>5 · Profit plan</b><ul><li>Standard cost and margin, old vs. new</li><li>Dealer margin and rebate, old vs. new</li><li>Profit over the model life</li></ul></div></div></div>
         </div>
-        <div class="art-cap"><b>Why it mattered:</b> it ended the "same model, two prices" problem and filled the empty entry band both teams were asking for.</div>
+        <div class="art-cap"><b>Why it mattered:</b> one price per model across channels removes the reason for leakage, and the new bands fill the entry price range the teams were missing.</div>
       </div>
 
       <div class="art">
