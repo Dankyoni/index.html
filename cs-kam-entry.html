@@ -373,6 +373,14 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 .br-sup div{border:1px dashed var(--border);border-radius:10px;padding:.5rem .7rem;font-size:.74rem;color:#555;line-height:1.4}
 .br-sup span{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#888;margin-bottom:.15rem}
 @media(max-width:640px){.br-top{grid-template-columns:1fr}.br-sup{grid-template-columns:1fr}}
+/* three parties (12-18): leadership node above "Me" */
+.br-lead{display:grid;grid-template-columns:1fr auto 1.15fr auto 1fr;gap:.5rem;margin-bottom:.5rem}
+.br-lead>.ops-n{grid-column:3;grid-row:1}
+.br-lead>.ph{visibility:hidden;grid-row:1;height:0;overflow:hidden}.br-lead>.ph:first-child{grid-column:2}.br-lead>.ph:nth-child(3){grid-column:4}
+.br-lead>.ops-link:not(.ph){grid-column:3;grid-row:2;margin-top:.1rem}
+.rolebox .ops-n q{display:block;font-family:var(--serif);font-style:italic;color:var(--accent);margin-bottom:.2rem;quotes:"\201C" "\201D"}
+.br-sup.one{grid-template-columns:1fr}
+@media(max-width:640px){.br-lead{grid-template-columns:1fr}.br-lead>.ops-n,.br-lead>.ops-link:not(.ph){grid-column:1}.br-lead>.ops-link:not(.ph){grid-row:2}.br-lead>.ph{display:none}}
 </style>
 <link rel="stylesheet" href="about-theme.css">
 </head>
@@ -440,17 +448,23 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
 
     <!-- MY ROLE: BRIDGE -->
     <div class="rolebox">
-      <div class="mini-h"><span>My role · bid team of about 7</span>The bridge between the brand in Tokyo and the market in&nbsp;China</div>
+      <div class="mini-h"><span>My role · bid team of about 7</span>One case, three parties: our leadership, the brand in Tokyo and the market in&nbsp;China</div>
+      <div class="br-lead">
+        <div class="ops-link ph" aria-hidden="true">⇄<small>weekly sync</small></div>
+        <div class="ops-n"><span>Our leadership</span><b>My manager &amp; the CEO</b><q>Is it worth it?</q>Direction and final sign-off</div>
+        <div class="ops-link ph" aria-hidden="true">⇄<small>one plan</small></div>
+        <div class="ops-link">⇅<small>P&amp;L · approval</small></div>
+      </div>
       <div class="br-top">
-        <div class="ops-n"><span>Tokyo</span><b>The brand's headquarters</b>Brand direction, product, approvals</div>
+        <div class="ops-n"><span>Tokyo</span><b>The brand's headquarters</b><q>Why us?</q>Brand direction, product, approvals</div>
         <div class="ops-link">⇄<small>weekly sync</small></div>
         <div class="ops-n me"><span>Project lead</span><b>Me</b>Proposal, P&amp;L model, negotiation with the brand in Japanese</div>
         <div class="ops-link">⇄<small>one plan</small></div>
-        <div class="ops-n"><span>Shanghai</span><b>Our China market teams</b>Marketing, sales by channel, operations</div>
+        <div class="ops-n"><span>Shanghai</span><b>Our China market teams</b><q>Can we run it?</q>Marketing, sales by channel, operations</div>
       </div>
       <div class="br-sub">Inside the China market: one business chain</div>
       <div class="ops-flow"><div><b>Brand</b>build trust in the name</div><i>→</i><div><b>Marketing</b>creators, content, CRM</div><i>→</i><div><b>Sales</b>one price, every channel</div><i>→</i><div><b>Operations</b>stock and logistics</div></div>
-      <div class="br-sup"><div><span>Owners</span>My manager &amp; the CEO · direction and final sign-off</div><div><span>Support</span>Legal &amp; finance · contract terms and financial detail</div></div>
+      <div class="br-sup one"><div><span>Support</span>Legal &amp; finance · contract terms and financial detail</div></div>
       <div class="mk-c">Every two weeks: sales, price and stock per channel, plus counterfeits and grey market, in one report to the brand.</div>
     </div>
 
@@ -491,7 +505,7 @@ body :where(td,th){border-color:rgba(94,107,47,.12)!important}
   <div class="cs-section" id="s3">
     <div class="cs-section-label">03 · The Plan</div>
     <h2>A 3-Year Way In That Pays for Both Sides</h2>
-    <p class="art-intro">The answer was yes. The proposal then showed how to win share back, how one Tokyo–Shanghai team would run it, and what the deal would earn both sides.</p>
+    <p class="art-intro">The answer was yes. The proposal then showed how to win share back, how one Tokyo–Shanghai team would run it, and what the deal would earn both sides: the numbers our CEO signed off&nbsp;on.</p>
     <div class="art-grid">
       <div class="art">
         <div class="art-bar"><span><b>Page 2</b> · 3-year entry plan</span><span>The way in</span></div>
